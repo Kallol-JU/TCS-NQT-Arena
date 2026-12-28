@@ -1,0 +1,9 @@
+@import "tailwindcss";
+body { background:#f5f5f5; color:#222; font-family:Arial,Helvetica,sans-serif; }
+@layer components {
+  .btn { @apply border border-[#8a9bb0] bg-[#e8edf3] px-3 py-1.5 text-sm cursor-pointer rounded-sm disabled:opacity-50; }
+  .primary { @apply bg-[#2b6cb0] border-[#1f5185] text-white; }
+  .box { @apply bg-white border border-[#999] p-4; }
+  .field { @apply border border-[#999] bg-white px-2 py-1; }
+  td, th { @apply border border-[#bbb] px-2 py-1 text-left; }
+}
