@@ -1,0 +1,1246 @@
+{
+  "id": "mock-01",
+  "mockId": "mock-01",
+  "title": "TCS NQT 2027 Full Mock 1",
+  "isSmokeTest": false,
+  "sections": {
+    "numerical": [
+      {
+        "id": "num-1",
+        "topic": "Number System",
+        "difficulty": "easy",
+        "question": "Find the LCM of 24, 36 and 60.",
+        "options": [
+          "720",
+          "240",
+          "360",
+          "180"
+        ],
+        "correctIndex": 2,
+        "solution": "24 = 2^3 × 3, 36 = 2^2 × 3^2, 60 = 2^2 × 3 × 5. LCM = 2^3 × 3^2 × 5 = 360."
+      },
+      {
+        "id": "num-2",
+        "topic": "Number System",
+        "difficulty": "medium",
+        "question": "What is the greatest number that divides 376, 448 and 556 leaving the same remainder in each case?",
+        "options": [
+          "48",
+          "24",
+          "36",
+          "18"
+        ],
+        "correctIndex": 2,
+        "solution": "Required number = HCF(|448 − 376|, |556 − 448|) = HCF(72, 108) = 36."
+      },
+      {
+        "id": "num-3",
+        "topic": "Number System",
+        "difficulty": "medium",
+        "question": "How many trailing zeros are there in 320! ?",
+        "options": [
+          "80",
+          "79",
+          "76",
+          "78"
+        ],
+        "correctIndex": 3,
+        "solution": "Factors of 5 in 320! = ⌊320/5⌋ + ⌊320/25⌋ + ⌊320/125⌋ = 64 + 12 + 2 = 78."
+      },
+      {
+        "id": "num-4",
+        "topic": "Simplification & Surds",
+        "difficulty": "medium",
+        "question": "Find the value of 1/(√1 + √2) + 1/(√2 + √3) + ... + 1/(√143 + √144).",
+        "options": [
+          "11",
+          "10",
+          "13",
+          "12"
+        ],
+        "correctIndex": 0,
+        "solution": "Rationalise each term: 1/(√r + √(r+1)) = √(r+1) − √r. The telescoping sum equals √144 − √1 = 12 − 1 = 11."
+      },
+      {
+        "id": "num-5",
+        "topic": "Percentages",
+        "difficulty": "easy",
+        "question": "A product price is increased by 25% and then decreased by 20%. What is the net percentage change?",
+        "options": [
+          "5% decrease",
+          "5% increase",
+          "4% decrease",
+          "0% (no change)"
+        ],
+        "correctIndex": 3,
+        "solution": "Net change = a + b + ab/100 = 25 − 20 − (25×20)/100 = 5 − 5 = 0%."
+      },
+      {
+        "id": "num-6",
+        "topic": "Percentages",
+        "difficulty": "medium",
+        "question": "In an election between two candidates, the winner received 58% of the valid votes and won by 960 votes. How many valid votes were cast in total?",
+        "options": [
+          "6000",
+          "5600",
+          "4800",
+          "6400"
+        ],
+        "correctIndex": 0,
+        "solution": "Margin = 58% − 42% = 16% of total = 960. Total = 960 × 100 / 16 = 6000."
+      },
+      {
+        "id": "num-7",
+        "topic": "Profit & Loss",
+        "difficulty": "medium",
+        "question": "A dishonest shopkeeper claims to sell rice at cost price, but uses a weight of 800 g instead of 1 kg. What is his gain percentage?",
+        "options": [
+          "20%",
+          "25%",
+          "22.5%",
+          "30%"
+        ],
+        "correctIndex": 1,
+        "solution": "Gain% = (1000 − 800) / 800 × 100 = 200 / 800 × 100 = 25%."
+      },
+      {
+        "id": "num-8",
+        "topic": "Profit & Loss",
+        "difficulty": "medium",
+        "question": "A merchant buys an article for Rs. 1,800. He wants to earn a 15% profit after allowing a 10% discount on the marked price. What should the marked price be?",
+        "options": [
+          "Rs. 2,300",
+          "Rs. 2,250",
+          "Rs. 2,200",
+          "Rs. 2,350"
+        ],
+        "correctIndex": 0,
+        "solution": "SP = 1800 × 1.15 = 2070. MP = 2070 / 0.90 = Rs. 2,300."
+      },
+      {
+        "id": "num-9",
+        "topic": "SI & CI",
+        "difficulty": "medium",
+        "question": "Find the difference between compound interest (compounded annually) and simple interest on Rs. 10,000 for 3 years at 8% per annum.",
+        "options": [
+          "Rs. 186.50",
+          "Rs. 192.00",
+          "Rs. 197.12",
+          "Rs. 201.40"
+        ],
+        "correctIndex": 2,
+        "solution": "For 3 years, CI − SI = P(R/100)^2 × (3 + R/100) = 10000 × (0.08)^2 × 3.08 = 64 × 3.08 = Rs. 197.12."
+      },
+      {
+        "id": "num-10",
+        "topic": "Ratio & Mixtures",
+        "difficulty": "medium",
+        "question": "A 60-litre mixture contains milk and water in the ratio 3:1. How many litres of water must be added to make the ratio 3:2?",
+        "options": [
+          "20 L",
+          "10 L",
+          "15 L",
+          "12 L"
+        ],
+        "correctIndex": 2,
+        "solution": "Milk = 45 L, water = 15 L. Keeping milk constant: 45/(15 + x) = 3/2 ⇒ 15 + x = 30 ⇒ x = 15 L."
+      },
+      {
+        "id": "num-11",
+        "topic": "Averages",
+        "difficulty": "medium",
+        "question": "A batsman scores 114 runs in his 17th innings and thereby raises his batting average by 4. What is his average after the 17th innings?",
+        "options": [
+          "52",
+          "46",
+          "50",
+          "54"
+        ],
+        "correctIndex": 2,
+        "solution": "16A + 114 = 17(A + 4) ⇒ A = 114 − 68 = 46. New average = 46 + 4 = 50."
+      },
+      {
+        "id": "num-12",
+        "topic": "Time & Work",
+        "difficulty": "easy",
+        "question": "Pipe A can fill a tank in 36 minutes and Pipe B can fill it in 12 minutes. If both pipes are opened together, how long will they take to fill the tank?",
+        "options": [
+          "11 min",
+          "10 min",
+          "8 min",
+          "9 min"
+        ],
+        "correctIndex": 3,
+        "solution": "Together time = (36 × 12) / (36 + 12) = 432 / 48 = 9 minutes."
+      },
+      {
+        "id": "num-13",
+        "topic": "Time, Speed & Distance",
+        "difficulty": "medium",
+        "question": "A 180 m long train travelling at 72 km/h crosses a platform of length 270 m. How much time does it take to cross completely?",
+        "options": [
+          "25 s",
+          "20 s",
+          "18 s",
+          "22.5 s"
+        ],
+        "correctIndex": 3,
+        "solution": "Speed = 72 × 5/18 = 20 m/s. Total distance = 180 + 270 = 450 m. Time = 450 / 20 = 22.5 s."
+      },
+      {
+        "id": "num-14",
+        "topic": "Time, Speed & Distance",
+        "difficulty": "easy",
+        "question": "A car drives from City P to City Q at 40 km/h and returns along the same route at 60 km/h. What is the average speed for the entire round trip?",
+        "options": [
+          "46 km/h",
+          "52 km/h",
+          "50 km/h",
+          "48 km/h"
+        ],
+        "correctIndex": 3,
+        "solution": "Average speed for equal distances = 2xy / (x + y) = (2 × 40 × 60) / 100 = 48 km/h."
+      },
+      {
+        "id": "num-15",
+        "topic": "Statistics",
+        "difficulty": "medium",
+        "question": "For a moderately skewed distribution, the mean is 42 and the median is 48. Estimate the mode using the empirical relationship.",
+        "options": [
+          "54",
+          "58",
+          "60",
+          "64"
+        ],
+        "correctIndex": 2,
+        "solution": "Mode = 3 × Median − 2 × Mean = 3(48) − 2(42) = 144 − 84 = 60."
+      },
+      {
+        "id": "num-16",
+        "topic": "Mensuration",
+        "difficulty": "easy",
+        "question": "Find the volume of a right circular cone of radius 14 cm and height 9 cm. (Use π = 22/7)",
+        "options": [
+          "1,648 cm³",
+          "1,948 cm³",
+          "1,848 cm³",
+          "2,048 cm³"
+        ],
+        "correctIndex": 2,
+        "solution": "V = (1/3)πr^2h = (1/3) × (22/7) × 14 × 14 × 9 = 22 × 28 × 3 = 1,848 cm³."
+      },
+      {
+        "id": "num-17",
+        "topic": "Clocks",
+        "difficulty": "easy",
+        "question": "What is the smaller angle between the hour and minute hands of a clock at 4:30?",
+        "options": [
+          "55°",
+          "40°",
+          "45°",
+          "30°"
+        ],
+        "correctIndex": 2,
+        "solution": "θ = |30H − 5.5M| = |30(4) − 5.5(30)| = |120 − 165| = 45°."
+      },
+      {
+        "id": "num-18",
+        "topic": "Data Interpretation",
+        "difficulty": "easy",
+        "question": "Study the table below showing monthly units sold (in thousands) by a consumer electronics brand:\n\nYear | Laptops | Phones | Tablets\n2021 | 180     | 320    | 140\n2022 | 240     | 400    | 200\n2023 | 210     | 500    | 260\n2024 | 300     | 480    | 220\n2025 | 360     | 450    | 280\n\nWhat is the total number of Laptops sold across all five years (in thousands)?",
+        "options": [
+          "1,320",
+          "1,260",
+          "1,290",
+          "1,230"
+        ],
+        "correctIndex": 2,
+        "solution": "Total Laptops = 180 + 240 + 210 + 300 + 360 = 1,290 thousand."
+      },
+      {
+        "id": "num-19",
+        "topic": "Data Interpretation",
+        "difficulty": "medium",
+        "question": "Study the table below showing monthly units sold (in thousands) by a consumer electronics brand:\n\nYear | Laptops | Phones | Tablets\n2021 | 180     | 320    | 140\n2022 | 240     | 400    | 200\n2023 | 210     | 500    | 260\n2024 | 300     | 480    | 220\n2025 | 360     | 450    | 280\n\nWhat was the percentage change in Tablet sales from 2023 to 2024?",
+        "options": [
+          "-15.38%",
+          "-18.18%",
+          "-23.08%",
+          "-21.42%"
+        ],
+        "correctIndex": 0,
+        "solution": "Change = (220 − 260) / 260 × 100 = −40 / 260 × 100 = −15.38%."
+      },
+      {
+        "id": "num-20",
+        "topic": "Data Interpretation",
+        "difficulty": "easy",
+        "question": "Study the table below showing monthly units sold (in thousands) by a consumer electronics brand:\n\nYear | Laptops | Phones | Tablets\n2021 | 180     | 320    | 140\n2022 | 240     | 400    | 200\n2023 | 210     | 500    | 260\n2024 | 300     | 480    | 220\n2025 | 360     | 450    | 280\n\nWhat is the average number of units sold per product category in 2025 (rounded to 1 decimal place, in thousands)?",
+        "options": [
+          "348.5",
+          "371.2",
+          "356.7",
+          "363.3"
+        ],
+        "correctIndex": 3,
+        "solution": "Total in 2025 = 360 + 450 + 280 = 1,090. Average = 1090 / 3 = 363.3 thousand."
+      }
+    ],
+    "verbal": [
+      {
+        "id": "ver-1",
+        "topic": "Reading Comprehension",
+        "difficulty": "easy",
+        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nAccording to the passage, what is the main advantage of continuous integration?",
+        "options": [
+          "It removes all intermittent failures automatically",
+          "It catches regressions within minutes of a code commit",
+          "It eliminates the need for production code reviews",
+          "It replaces end-to-end testing completely"
+        ],
+        "correctIndex": 1,
+        "solution": "The passage states that continuous integration catches regressions within minutes rather than weeks."
+      },
+      {
+        "id": "ver-2",
+        "topic": "Reading Comprehension",
+        "difficulty": "medium",
+        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhat happens when a test suite becomes flaky over time?",
+        "options": [
+          "Unit tests stop executing on commits",
+          "Developers start ignoring alerts and lose trust in the pipeline",
+          "Ship cycles slow down immediately to zero",
+          "Teams rewrite the entire application from scratch"
+        ],
+        "correctIndex": 1,
+        "solution": "It explicitly states developers begin ignoring red alerts, eroding confidence in the entire pipeline."
+      },
+      {
+        "id": "ver-3",
+        "topic": "Reading Comprehension",
+        "difficulty": "medium",
+        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhat does the word 'brittle' most nearly mean in the context of the passage?",
+        "options": [
+          "Fast and reliable",
+          "Expensive to license",
+          "Fragile and easily broken",
+          "Strictly documented"
+        ],
+        "correctIndex": 2,
+        "solution": "'Brittle checks' refers to fragile tests that break easily on minor changes."
+      },
+      {
+        "id": "ver-4",
+        "topic": "Reading Comprehension",
+        "difficulty": "easy",
+        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhich of the following best describes the author's tone?",
+        "options": [
+          "Balanced and practical",
+          "Alarmist",
+          "Nostalgic",
+          "Sarcastic"
+        ],
+        "correctIndex": 0,
+        "solution": "The passage weighs the benefit of automated testing against flakiness and recommends a disciplined approach."
+      },
+      {
+        "id": "ver-5",
+        "topic": "Error Spotting",
+        "difficulty": "easy",
+        "question": "Identify the part with a grammatical error:\n(A) Neither the manager / (B) nor his assistants / (C) was informed / (D) about the deadline shift.",
+        "options": [
+          "No error",
+          "Part A",
+          "Part C",
+          "Part B"
+        ],
+        "correctIndex": 2,
+        "solution": "With 'neither...nor', the verb agrees with the nearer subject ('assistants', plural). It should be 'were informed'."
+      },
+      {
+        "id": "ver-6",
+        "topic": "Error Spotting",
+        "difficulty": "easy",
+        "question": "Identify the part with a grammatical error:\n(A) The number of / (B) applicants for the Prime track / (C) have risen sharply / (D) this year.",
+        "options": [
+          "Part C",
+          "No error",
+          "Part A",
+          "Part B"
+        ],
+        "correctIndex": 0,
+        "solution": "'The number of' always takes a singular verb: 'has risen sharply'."
+      },
+      {
+        "id": "ver-7",
+        "topic": "Error Spotting",
+        "difficulty": "medium",
+        "question": "Identify the part with a grammatical error:\n(A) Hardly had the server restarted / (B) than a sudden spike / (C) in traffic brought it / (D) down again.",
+        "options": [
+          "Part B",
+          "No error",
+          "Part C",
+          "Part A"
+        ],
+        "correctIndex": 0,
+        "solution": "'Hardly/Scarcely' pairs with 'when' (not 'than'). It should be 'when a sudden spike'."
+      },
+      {
+        "id": "ver-8",
+        "topic": "Error Spotting",
+        "difficulty": "easy",
+        "question": "Identify the part with a grammatical error:\n(A) The furniture / (B) in the new conference room / (C) were delivered / (D) yesterday morning.",
+        "options": [
+          "No error",
+          "Part A",
+          "Part B",
+          "Part C"
+        ],
+        "correctIndex": 3,
+        "solution": "'Furniture' is uncountable and takes a singular verb: 'was delivered'."
+      },
+      {
+        "id": "ver-9",
+        "topic": "Error Spotting",
+        "difficulty": "medium",
+        "question": "Identify the part with a grammatical error:\n(A) She is senior / (B) than her colleague / (C) by three years / (D) in the analytics team.",
+        "options": [
+          "No error",
+          "Part C",
+          "Part A",
+          "Part B"
+        ],
+        "correctIndex": 3,
+        "solution": "Latin comparatives like senior, junior, prior, superior take 'to', not 'than': 'senior to her colleague'."
+      },
+      {
+        "id": "ver-10",
+        "topic": "Error Spotting",
+        "difficulty": "medium",
+        "question": "Identify the part with a grammatical error:\n(A) Despite of / (B) the heavy rain, / (C) the campus drive started / (D) on schedule.",
+        "options": [
+          "Part B",
+          "No error",
+          "Part C",
+          "Part A"
+        ],
+        "correctIndex": 3,
+        "solution": "'Despite' is never followed by 'of'. Use 'Despite the heavy rain' or 'In spite of the heavy rain'."
+      },
+      {
+        "id": "ver-11",
+        "topic": "Fill in the Blanks",
+        "difficulty": "easy",
+        "question": "We are looking forward to ______ your team at the hackathon next week.",
+        "options": [
+          "meeting",
+          "meet",
+          "have met",
+          "met"
+        ],
+        "correctIndex": 0,
+        "solution": "The phrase 'look forward to' takes a gerund (-ing form): 'meeting'."
+      },
+      {
+        "id": "ver-12",
+        "topic": "Fill in the Blanks",
+        "difficulty": "medium",
+        "question": "The architect insisted ______ the database schema before writing any API routes.",
+        "options": [
+          "for finalise",
+          "on finalising",
+          "to finalise",
+          "in finalising"
+        ],
+        "correctIndex": 1,
+        "solution": "Correct collocation is 'insist on + gerund': 'on finalising'."
+      },
+      {
+        "id": "ver-13",
+        "topic": "Fill in the Blanks",
+        "difficulty": "medium",
+        "question": "If she ______ the edge cases earlier, the patch would not have failed in production.",
+        "options": [
+          "would check",
+          "had checked",
+          "checked",
+          "checks"
+        ],
+        "correctIndex": 1,
+        "solution": "Third conditional structure: 'If + past perfect (had checked), would have + V3'."
+      },
+      {
+        "id": "ver-14",
+        "topic": "Fill in the Blanks",
+        "difficulty": "easy",
+        "question": "The new browser extension is fully ______ with both Chrome and Edge.",
+        "options": [
+          "comparable",
+          "compulsory",
+          "competent",
+          "compatible"
+        ],
+        "correctIndex": 3,
+        "solution": "'Compatible with' means able to work together smoothly."
+      },
+      {
+        "id": "ver-15",
+        "topic": "Fill in the Blanks",
+        "difficulty": "medium",
+        "question": "The witness refused to ______ to the rumour during the press briefing.",
+        "options": [
+          "elude",
+          "illude",
+          "delude",
+          "allude"
+        ],
+        "correctIndex": 3,
+        "solution": "'Allude to' means refer indirectly. 'Elude' = escape; 'delude' = deceive."
+      },
+      {
+        "id": "ver-16",
+        "topic": "Sentence Improvement",
+        "difficulty": "easy",
+        "question": "Choose the best replacement for the underlined part:\n'I am knowing him since our first semester.'",
+        "options": [
+          "was knowing",
+          "No improvement",
+          "knew",
+          "have known"
+        ],
+        "correctIndex": 3,
+        "solution": "'Know' is a stative verb not used in continuous tense. With 'since', use present perfect: 'have known'."
+      },
+      {
+        "id": "ver-17",
+        "topic": "Sentence Improvement",
+        "difficulty": "medium",
+        "question": "Choose the best replacement for the underlined part:\n'We discussed about the deployment plan for an hour.'",
+        "options": [
+          "No improvement",
+          "discussed the deployment plan",
+          "discussed on the deployment plan",
+          "discussed over the deployment plan"
+        ],
+        "correctIndex": 1,
+        "solution": "'Discuss' is transitive and takes no preposition."
+      },
+      {
+        "id": "ver-18",
+        "topic": "Sentence Improvement",
+        "difficulty": "easy",
+        "question": "Choose the best replacement for the underlined part:\n'Please return back the signed offer letter by Friday.'",
+        "options": [
+          "return the signed offer letter",
+          "give return the signed offer letter",
+          "No improvement",
+          "return again the signed offer letter"
+        ],
+        "correctIndex": 0,
+        "solution": "'Return back' is redundant because 'return' already means give back."
+      },
+      {
+        "id": "ver-19",
+        "topic": "Synonyms",
+        "difficulty": "medium",
+        "question": "Choose the word closest in meaning to PRAGMATIC.",
+        "options": [
+          "Practical",
+          "Theoretical",
+          "Idealistic",
+          "Emotional"
+        ],
+        "correctIndex": 0,
+        "solution": "'Pragmatic' means dealing with problems sensibly and realistically — practical."
+      },
+      {
+        "id": "ver-20",
+        "topic": "Synonyms",
+        "difficulty": "medium",
+        "question": "Choose the word closest in meaning to TENACIOUS.",
+        "options": [
+          "Hesitant",
+          "Careless",
+          "Persistent",
+          "Fragile"
+        ],
+        "correctIndex": 2,
+        "solution": "'Tenacious' means holding firmly to a purpose — persistent."
+      },
+      {
+        "id": "ver-21",
+        "topic": "Antonyms",
+        "difficulty": "easy",
+        "question": "Choose the word opposite in meaning to AMBIGUOUS.",
+        "options": [
+          "Obscure",
+          "Uncertain",
+          "Precise",
+          "Vague"
+        ],
+        "correctIndex": 2,
+        "solution": "'Ambiguous' means unclear or open to multiple interpretations; its opposite is 'precise'."
+      },
+      {
+        "id": "ver-22",
+        "topic": "Antonyms",
+        "difficulty": "medium",
+        "question": "Choose the word opposite in meaning to FRUGAL.",
+        "options": [
+          "Thrifty",
+          "Cautious",
+          "Economical",
+          "Extravagant"
+        ],
+        "correctIndex": 3,
+        "solution": "'Frugal' means sparing with money; its opposite is 'extravagant'."
+      },
+      {
+        "id": "ver-23",
+        "topic": "Idioms",
+        "difficulty": "easy",
+        "question": "What does the idiom 'to burn the midnight oil' mean?",
+        "options": [
+          "To waste money needlessly",
+          "To fix a mechanical fault",
+          "To start a heated argument",
+          "To work or study late into the night"
+        ],
+        "correctIndex": 3,
+        "solution": "It means working or studying late into the night."
+      },
+      {
+        "id": "ver-24",
+        "topic": "Para Jumbles",
+        "difficulty": "medium",
+        "question": "Arrange the sentences to form a coherent paragraph:\nP: As a result, downtime dropped by nearly 40%.\nQ: Legacy servers required manual patching every weekend.\nR: These updates often introduced unexpected outages.\nS: Last year, the engineering team migrated to managed cloud containers.",
+        "options": [
+          "RQSP",
+          "SQPR",
+          "QRSP",
+          "QSRP"
+        ],
+        "correctIndex": 2,
+        "solution": "Q introduces the legacy issue, R describes the outages caused by 'These updates', S states the migration fix, and P gives the result ('As a result'). Order: QRSP."
+      },
+      {
+        "id": "ver-25",
+        "topic": "Para Jumbles",
+        "difficulty": "medium",
+        "question": "Arrange the sentences to form a coherent paragraph:\nP: However, reading long-form books builds deep concentration.\nQ: Short-form videos make quick learning effortless.\nR: Students should therefore schedule both into their daily routine.\nS: Without that depth, tackling complex technical problems becomes harder.",
+        "options": [
+          "SQPR",
+          "QPSR",
+          "QPRS",
+          "PQRS"
+        ],
+        "correctIndex": 1,
+        "solution": "Q opens with short-form videos, P contrasts ('However'), S explains 'that depth', and R concludes ('therefore'). Order: QPSR."
+      }
+    ],
+    "reasoning": [
+      {
+        "id": "rea-1",
+        "topic": "Number Series",
+        "difficulty": "easy",
+        "question": "Find the next term in the series: 8, 15, 24, 35, 48, ?",
+        "options": [
+          "65",
+          "62",
+          "63",
+          "61"
+        ],
+        "correctIndex": 2,
+        "solution": "Pattern: n^2 − 1 for n = 3, 4, 5, 6, 7, 8 → 8^2 − 1 = 63 (differences are +7, +9, +11, +13, +15)."
+      },
+      {
+        "id": "rea-2",
+        "topic": "Number Series",
+        "difficulty": "medium",
+        "question": "Find the wrong term in the series: 19, 29, 41, 49, 59, 69, 79",
+        "options": [
+          "59",
+          "79",
+          "41",
+          "29"
+        ],
+        "correctIndex": 2,
+        "solution": "Each term increases by +10: 19, 29, 39, 49, 59, 69, 79. So 41 is wrong."
+      },
+      {
+        "id": "rea-3",
+        "topic": "Number Series",
+        "difficulty": "medium",
+        "question": "Find the next term in the series: 2, 6, 14, 30, 62, ?",
+        "options": [
+          "126",
+          "130",
+          "128",
+          "124"
+        ],
+        "correctIndex": 0,
+        "solution": "Rule: ×2 + 2. Next term = 62 × 2 + 2 = 126."
+      },
+      {
+        "id": "rea-4",
+        "topic": "Letter Series",
+        "difficulty": "easy",
+        "question": "Find the next group: BCE, DEG, FGI, HIK, ?",
+        "options": [
+          "IJL",
+          "JKM",
+          "KLN",
+          "JLM"
+        ],
+        "correctIndex": 1,
+        "solution": "Each group's first letter shifts +2 (B, D, F, H, J); within a group the offsets are +1, +2 → J, K, M."
+      },
+      {
+        "id": "rea-5",
+        "topic": "Coding-Decoding",
+        "difficulty": "medium",
+        "question": "In a certain code, PRIME is written as GOKTR. How is LOGIC written in that same code?",
+        "options": [
+          "EKJQN",
+          "DKIQM",
+          "EKIQO",
+          "EKIQN"
+        ],
+        "correctIndex": 3,
+        "solution": "Reverse the word and shift each letter +2 forward. LOGIC reversed → CIGOL → EKIQN."
+      },
+      {
+        "id": "rea-6",
+        "topic": "Coding-Decoding",
+        "difficulty": "easy",
+        "question": "If CLOUD = 55 in a code where A = 1, B = 2, ..., Z = 26, what is the code for SMART?",
+        "options": [
+          "71",
+          "73",
+          "70",
+          "68"
+        ],
+        "correctIndex": 0,
+        "solution": "S(19) + M(13) + A(1) + R(18) + T(20) = 71."
+      },
+      {
+        "id": "rea-7",
+        "topic": "Direction Sense",
+        "difficulty": "medium",
+        "question": "Ananya walks 12 m South, turns right and walks 9 m, turns right and walks 24 m. What is her shortest distance from the starting point?",
+        "options": [
+          "18 m",
+          "21 m",
+          "15 m",
+          "12 m"
+        ],
+        "correctIndex": 2,
+        "solution": "Net displacement: East-West = −9 m (West), North-South = +12 m (North). Shortest distance = √(9^2 + 12^2) = 15 m."
+      },
+      {
+        "id": "rea-8",
+        "topic": "Direction Sense",
+        "difficulty": "easy",
+        "question": "One evening just before sunset, Vikram stands facing North. On which side of him does his shadow fall?",
+        "options": [
+          "To his left",
+          "To his right",
+          "Behind him",
+          "In front of him"
+        ],
+        "correctIndex": 1,
+        "solution": "In the evening the sun is in the West, so shadows fall toward the East. Facing North, East is to his right."
+      },
+      {
+        "id": "rea-9",
+        "topic": "Ranking & Order",
+        "difficulty": "easy",
+        "question": "In a row of students, Riya is 17th from the left end and 26th from the right end. How many students are in the row?",
+        "options": [
+          "44",
+          "41",
+          "42",
+          "43"
+        ],
+        "correctIndex": 2,
+        "solution": "Total = left + right − 1 = 17 + 26 − 1 = 42."
+      },
+      {
+        "id": "rea-10",
+        "topic": "Blood Relations",
+        "difficulty": "medium",
+        "question": "Pointing to a photograph, Kabir says, 'She is the daughter of the only son of my grandfather.' How is the person in the photograph related to Kabir?",
+        "options": [
+          "Cousin",
+          "Aunt",
+          "Mother",
+          "Sister"
+        ],
+        "correctIndex": 3,
+        "solution": "Only son of Kabir's grandfather = Kabir's father. Daughter of his father = Kabir's sister."
+      },
+      {
+        "id": "rea-11",
+        "topic": "Syllogisms",
+        "difficulty": "medium",
+        "question": "Statements:\n1. Some laptops are tablets.\n2. All tablets are gadgets.\nConclusions:\nI. Some laptops are gadgets.\nII. All gadgets are tablets.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "correctIndex": 0,
+        "solution": "The laptops that are tablets must also be gadgets (I follows). II reverses 'All tablets are gadgets', which is not guaranteed."
+      },
+      {
+        "id": "rea-12",
+        "topic": "Syllogisms",
+        "difficulty": "medium",
+        "question": "Statements:\n1. No rose is a lily.\n2. Some lilies are tulips.\nConclusions:\nI. Some tulips are not roses.\nII. All roses being tulips is a possibility.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Tulips that are lilies cannot be roses (I follows). Nothing prevents all roses from lying inside the non-lily part of tulips (II follows)."
+      },
+      {
+        "id": "rea-13",
+        "topic": "Data Sufficiency",
+        "difficulty": "medium",
+        "question": "Question: What is the value of integer x?\nStatement I: x + y = 14\nStatement II: 3x + 3y = 42",
+        "options": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both statements together are needed",
+          "Both statements together are not sufficient"
+        ],
+        "correctIndex": 3,
+        "solution": "Statement II is just Statement I multiplied by 3, so there is only 1 independent equation in 2 unknowns."
+      },
+      {
+        "id": "rea-14",
+        "topic": "Visual Reasoning",
+        "difficulty": "easy",
+        "question": "How many squares of all sizes are there in a standard 4 × 4 grid?",
+        "options": [
+          "30",
+          "16",
+          "32",
+          "24"
+        ],
+        "correctIndex": 0,
+        "solution": "Total squares = 1^2 + 2^2 + 3^2 + 4^2 = 1 + 4 + 9 + 16 = 30."
+      },
+      {
+        "id": "rea-15",
+        "topic": "Visual Reasoning",
+        "difficulty": "easy",
+        "question": "A triangle has 3 straight lines drawn from the top vertex to distinct points on the base. How many triangles are formed in total?",
+        "options": [
+          "10",
+          "12",
+          "6",
+          "8"
+        ],
+        "correctIndex": 0,
+        "solution": "There are 5 rays from the apex (2 outer sides + 3 inner lines). Triangles = C(5, 2) = 10."
+      },
+      {
+        "id": "rea-16",
+        "topic": "Statement & Assumption",
+        "difficulty": "medium",
+        "question": "Statement: 'Book your mock slot early to avoid last-minute server delays.' — an exam portal banner.\nAssumptions:\nI. Heavy traffic near the deadline can slow down the server.\nII. Every student books on the final day.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither I nor II is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "I is directly assumed by warning about delays; II is an extreme generalization ('every student')."
+      },
+      {
+        "id": "rea-17",
+        "topic": "Course of Action",
+        "difficulty": "easy",
+        "question": "Statement: Several bugs escaped into production after the Friday release.\nCourses of Action:\nI. Add automated regression tests to the CI pipeline before release.\nII. Shut down the company's software service permanently.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "correctIndex": 0,
+        "solution": "Adding regression tests is practical and addresses the cause; shutting down permanently is extreme."
+      },
+      {
+        "id": "rea-18",
+        "topic": "Linear Seating",
+        "difficulty": "medium",
+        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nWho sits third from the left end?",
+        "options": [
+          "F",
+          "D",
+          "B",
+          "E"
+        ],
+        "correctIndex": 1,
+        "solution": "Unique order (left → right): A – B – D – E – F – C. Position 3 is D."
+      },
+      {
+        "id": "rea-19",
+        "topic": "Linear Seating",
+        "difficulty": "medium",
+        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nWho are the immediate neighbours of E?",
+        "options": [
+          "F and C",
+          "D and F",
+          "B and F",
+          "A and F"
+        ],
+        "correctIndex": 1,
+        "solution": "Unique order (left → right): A – B – D – E – F – C. E is at position 4, between D and F."
+      },
+      {
+        "id": "rea-20",
+        "topic": "Linear Seating",
+        "difficulty": "medium",
+        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nHow many people sit between B and F?",
+        "options": [
+          "3",
+          "2",
+          "0",
+          "1"
+        ],
+        "correctIndex": 1,
+        "solution": "Unique order (left → right): A – B – D – E – F – C. B is at 2 and F is at 5, so 2 people (D and E) sit between them."
+      }
+    ],
+    "advanced_qr": [
+      {
+        "id": "adv-1",
+        "topic": "Modular Arithmetic",
+        "difficulty": "medium",
+        "question": "Find the remainder when 3^47 is divided by 7.",
+        "options": [
+          "3",
+          "2",
+          "6",
+          "5"
+        ],
+        "correctIndex": 3,
+        "solution": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7). 47 = 6×7 + 5, so 3^47 ≡ 3^5 = 243 ≡ 5 (mod 7)."
+      },
+      {
+        "id": "adv-2",
+        "topic": "Mixtures & Replacement",
+        "difficulty": "medium",
+        "question": "A container holds 80 litres of pure milk. 8 litres are removed and replaced with water, and this process is repeated 3 times in total. How much milk remains?",
+        "options": [
+          "60.48 L",
+          "64.80 L",
+          "56.00 L",
+          "58.32 L"
+        ],
+        "correctIndex": 3,
+        "solution": "Milk left = V(1 − x/V)^n = 80 × (1 − 8/80)^3 = 80 × (0.9)^3 = 58.32 L."
+      },
+      {
+        "id": "adv-3",
+        "topic": "Cubic Equations",
+        "difficulty": "hard",
+        "question": "If p, q, r are the roots of x^3 − 11x^2 + 36x − 36 = 0, find the value of p^2 + q^2 + r^2.",
+        "options": [
+          "45",
+          "55",
+          "49",
+          "51"
+        ],
+        "correctIndex": 2,
+        "solution": "By Vieta's formulas, p+q+r = 11 and pq+qr+rp = 36. Therefore p^2+q^2+r^2 = 11^2 − 2(36) = 121 − 72 = 49."
+      },
+      {
+        "id": "adv-4",
+        "topic": "Quadratic Comparison",
+        "difficulty": "medium",
+        "question": "Solve and compare:\nI. x^2 − 9x + 20 = 0\nII. y^2 − 5y + 4 = 0",
+        "options": [
+          "x ≥ y",
+          "x < y",
+          "Relationship cannot be established",
+          "x > y"
+        ],
+        "correctIndex": 0,
+        "solution": "I: (x−4)(x−5)=0 ⇒ x = 4, 5. II: (y−1)(y−4)=0 ⇒ y = 1, 4. Every x is greater than or equal to every y, so x ≥ y."
+      },
+      {
+        "id": "adv-5",
+        "topic": "Permutation & Combination",
+        "difficulty": "medium",
+        "question": "In how many distinct ways can the letters of the word ARRANGE be arranged?",
+        "options": [
+          "840",
+          "1,260",
+          "2,520",
+          "5,040"
+        ],
+        "correctIndex": 1,
+        "solution": "7 letters with A×2 and R×2. Distinct arrangements = 7! / (2! × 2!) = 5040 / 4 = 1,260."
+      },
+      {
+        "id": "adv-6",
+        "topic": "Probability",
+        "difficulty": "medium",
+        "question": "A bag contains 6 red and 4 blue balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+        "options": [
+          "9/25",
+          "1/3",
+          "2/5",
+          "3/10"
+        ],
+        "correctIndex": 1,
+        "solution": "P = C(6,2) / C(10,2) = 15 / 45 = 1/3."
+      },
+      {
+        "id": "adv-7",
+        "topic": "Time, Speed & Distance",
+        "difficulty": "medium",
+        "question": "Walking at 6 km/h, a student arrives 12 minutes late. Walking at 8 km/h, he arrives 6 minutes early. What is the distance to his college?",
+        "options": [
+          "9.6 km",
+          "8.0 km",
+          "7.2 km",
+          "6.4 km"
+        ],
+        "correctIndex": 2,
+        "solution": "Time diff = 18 min = 0.3 h. Distance = (s1×s2)/(s2−s1) × Δt = (48/2) × 0.3 = 7.2 km."
+      },
+      {
+        "id": "adv-8",
+        "topic": "Relative Speed",
+        "difficulty": "medium",
+        "question": "Two trains of lengths 180 m and 170 m travel in the same direction at 72 km/h and 54 km/h on parallel tracks. How long does the faster train take to overtake the slower one?",
+        "options": [
+          "50 s",
+          "80 s",
+          "70 s",
+          "60 s"
+        ],
+        "correctIndex": 2,
+        "solution": "Relative speed = 72 − 54 = 18 km/h = 5 m/s. Total distance = 350 m. Time = 350 / 5 = 70 s."
+      },
+      {
+        "id": "adv-9",
+        "topic": "Statistics",
+        "difficulty": "medium",
+        "question": "A dataset has mean 28 and standard deviation 6. Every value is multiplied by 3 and then increased by 10. What are the new mean and standard deviation?",
+        "options": [
+          "Mean 94, SD 18",
+          "Mean 94, SD 28",
+          "Mean 84, SD 18",
+          "Mean 38, SD 6"
+        ],
+        "correctIndex": 0,
+        "solution": "Multiplying scales both mean and SD; adding shifts only the mean. New mean = 3×28 + 10 = 94; new SD = 3×6 = 18."
+      },
+      {
+        "id": "adv-10",
+        "topic": "Races",
+        "difficulty": "hard",
+        "question": "In a 1,000 m race, A beats B by 50 m and B beats C by 40 m. By how many metres does A beat C?",
+        "options": [
+          "92 m",
+          "86 m",
+          "90 m",
+          "88 m"
+        ],
+        "correctIndex": 3,
+        "solution": "When A runs 1000, B runs 950. When B runs 1000, C runs 960, so when B runs 950, C runs 950×960/1000 = 912 m. Margin = 1000 − 912 = 88 m."
+      },
+      {
+        "id": "adv-11",
+        "topic": "Pipes & Cisterns",
+        "difficulty": "medium",
+        "question": "Pipes A and B can fill a tank in 10 hours and 15 hours respectively. Due to a leak at the bottom, all three together take 12 hours to fill the tank. How long would the leak alone take to empty a full tank?",
+        "options": [
+          "10 hrs",
+          "12 hrs",
+          "18 hrs",
+          "15 hrs"
+        ],
+        "correctIndex": 1,
+        "solution": "1/10 + 1/15 − 1/L = 1/12 ⇒ 1/6 − 1/12 = 1/L ⇒ L = 12 hours."
+      },
+      {
+        "id": "adv-12",
+        "topic": "Compound Interest",
+        "difficulty": "medium",
+        "question": "A sum amounts to Rs. 7,200 in 2 years and Rs. 8,280 in 3 years at compound interest (compounded annually). Find the annual rate of interest.",
+        "options": [
+          "18%",
+          "14%",
+          "15%",
+          "12%"
+        ],
+        "correctIndex": 2,
+        "solution": "3rd-year interest = 8280 − 7200 = 1080 earned on 7200. Rate = 1080 / 7200 × 100 = 15%."
+      },
+      {
+        "id": "adv-13",
+        "topic": "Circular Seating",
+        "difficulty": "hard",
+        "question": "Directions: Eight friends — Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh — sit around a circular table facing the centre.\n• Arun sits opposite Esha, and Bhavna sits immediately to the left of Arun.\n• Chetan sits second to the right of Arun, and Bhavna sits opposite Farhan.\n• Divya is an immediate neighbour of Esha.\n• Gita is not an immediate neighbour of Arun.\n\nWho sits immediately to the right of Gita?",
+        "options": [
+          "Bhavna",
+          "Divya",
+          "Arun",
+          "Chetan"
+        ],
+        "correctIndex": 0,
+        "solution": "Unique clockwise order: Arun → Bhavna → Gita → Divya → Esha → Farhan → Chetan → Harsh. Facing centre, right is anticlockwise → immediately right of Gita is Bhavna."
+      },
+      {
+        "id": "adv-14",
+        "topic": "Circular Seating",
+        "difficulty": "hard",
+        "question": "Directions: Using the same circular seating arrangement as the previous question, who sits exactly opposite Chetan?",
+        "options": [
+          "Harsh",
+          "Farhan",
+          "Divya",
+          "Gita"
+        ],
+        "correctIndex": 3,
+        "solution": "Unique clockwise order: Arun → Bhavna → Gita → Divya → Esha → Farhan → Chetan → Harsh. Opposite Chetan (4 seats away) is Gita."
+      },
+      {
+        "id": "adv-15",
+        "topic": "Circular Seating",
+        "difficulty": "hard",
+        "question": "Directions: Using the same circular seating arrangement as the previous question, who sits second to the left of Divya?",
+        "options": [
+          "Arun",
+          "Farhan",
+          "Esha",
+          "Bhavna"
+        ],
+        "correctIndex": 1,
+        "solution": "Unique clockwise order: Arun → Bhavna → Gita → Divya → Esha → Farhan → Chetan → Harsh. Facing centre, left is clockwise → 2 seats clockwise from Divya is Farhan."
+      }
+    ],
+    "coding": [
+      {
+        "id": "code-1",
+        "title": "Smart Parking Lot Billing",
+        "difficulty": "easy-medium",
+        "statement": "An automated parking plaza charges vehicles based on vehicle type and duration parked.\nYou are given a vehicle type code ('B' for Bike, 'C' for Car, 'T' for Truck), an entry time in minutes from midnight, and an exit time in minutes from midnight.\n\nBilling rules:\n1. Validate input: vehicle type must be 'B', 'C', or 'T', both times must lie in [0, 1439], and exit >= entry. Otherwise print exactly INVALID INPUT.\n2. Duration = exit - entry minutes. Any partial hour is rounded UP to the next full hour (0 minutes = 0 hours).\n3. Hourly slab rates:\n   - Bike ('B'):  First 2 hrs Rs 15/hr, next 3 hrs (3-5) Rs 20/hr, beyond 5 hrs Rs 25/hr\n   - Car ('C'):   First 2 hrs Rs 30/hr, next 3 hrs (3-5) Rs 40/hr, beyond 5 hrs Rs 55/hr\n   - Truck ('T'): First 2 hrs Rs 60/hr, next 3 hrs (3-5) Rs 80/hr, beyond 5 hrs Rs 100/hr\n\nPrint the billed hours and total fee using the exact output format shown below (note spaces around the colon).",
+        "inputFormat": "A single line containing three space-separated values: <vehicle_type> <entry_min> <exit_min>",
+        "outputFormat": "If valid, print two lines:\nHOURS : <hrs>\nTOTAL FEE : <fee>\n\nIf invalid, print one line:\nINVALID INPUT",
+        "constraints": "-1000 <= entry_min, exit_min <= 2000\nvehicle_type is a single token (uppercase letter or invalid token).",
+        "sampleCases": [
+          {
+            "input": "C 60 210",
+            "output": "HOURS : 3\nTOTAL FEE : 100"
+          },
+          {
+            "input": "X 100 200",
+            "output": "INVALID INPUT"
+          }
+        ],
+        "hiddenCases": [
+          {
+            "input": "B 0 0",
+            "output": "HOURS : 0\nTOTAL FEE : 0"
+          },
+          {
+            "input": "B 100 220",
+            "output": "HOURS : 2\nTOTAL FEE : 30"
+          },
+          {
+            "input": "C 120 480",
+            "output": "HOURS : 6\nTOTAL FEE : 235"
+          },
+          {
+            "input": "T 0 1439",
+            "output": "HOURS : 24\nTOTAL FEE : 2260"
+          },
+          {
+            "input": "C 500 400",
+            "output": "INVALID INPUT"
+          },
+          {
+            "input": "T 10 71",
+            "output": "HOURS : 2\nTOTAL FEE : 120"
+          },
+          {
+            "input": "B 0 1440",
+            "output": "INVALID INPUT"
+          },
+          {
+            "input": "C 15 136",
+            "output": "HOURS : 3\nTOTAL FEE : 100"
+          }
+        ],
+        "referenceSolution": "import sys\ntokens = sys.stdin.read().strip().split()\nif len(tokens) != 3 or tokens[0] not in ('B', 'C', 'T'):\n    print('INVALID INPUT')\n    sys.exit(0)\nvt = tokens[0]\nen, ex = int(tokens[1]), int(tokens[2])\nif en < 0 or ex > 1439 or ex < en:\n    print('INVALID INPUT')\n    sys.exit(0)\ndur = ex - en\nhrs = (dur + 59) // 60 if dur > 0 else 0\nr1, r2, r3 = {'B': (15, 20, 25), 'C': (30, 40, 55), 'T': (60, 80, 100)}[vt]\nif hrs <= 2:\n    fee = hrs * r1\nelif hrs <= 5:\n    fee = 2 * r1 + (hrs - 2) * r2\nelse:\n    fee = 2 * r1 + 3 * r2 + (hrs - 5) * r3\nprint(f'HOURS : {hrs}')\nprint(f'TOTAL FEE : {fee}')"
+      },
+      {
+        "id": "code-2",
+        "title": "Longest Subarray with Sum Divisible by K",
+        "difficulty": "medium-hard",
+        "statement": "Given an array of N integers (which may include negative values and zeros) and a positive integer K, find the length of the longest contiguous subarray whose sum is completely divisible by K.\nIf no non-empty subarray has a sum divisible by K, print 0.",
+        "inputFormat": "First line: two space-separated integers N and K.\nSecond line: N space-separated integers a[0], a[1], ..., a[N-1].",
+        "outputFormat": "A single integer representing the maximum length of a contiguous subarray whose sum is divisible by K.",
+        "constraints": "1 <= N <= 10^5\n1 <= K <= 10^9\n-10^9 <= a[i] <= 10^9\n(Use 64-bit integers in C++/Java to avoid overflow, and handle negative modulo properly.)",
+        "sampleCases": [
+          {
+            "input": "6 3\n2 7 6 1 4 5",
+            "output": "4"
+          },
+          {
+            "input": "5 6\n-2 2 -5 12 -11",
+            "output": "2"
+          }
+        ],
+        "hiddenCases": [
+          {
+            "input": "1 5\n5",
+            "output": "1"
+          },
+          {
+            "input": "1 5\n3",
+            "output": "0"
+          },
+          {
+            "input": "4 7\n1 2 3 4",
+            "output": "2"
+          },
+          {
+            "input": "6 5\n4 5 0 -2 -3 1",
+            "output": "6"
+          },
+          {
+            "input": "7 4\n-1 -2 -3 -4 -5 -6 -7",
+            "output": "7"
+          },
+          {
+            "input": "5 1\n13 -7 2 9 -100",
+            "output": "5"
+          },
+          {
+            "input": "8 10\n1 3 6 4 2 8 5 5",
+            "output": "6"
+          },
+          {
+            "input": "6 9\n1000000000 -1000000000 9 -9 18 0",
+            "output": "6"
+          }
+        ],
+        "referenceSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int n;\n    long long k;\n    cin >> n >> k;\n    unordered_map<long long, int> first;\n    first[0] = -1;\n    long long prefix = 0;\n    int best = 0;\n    for (int i = 0; i < n; i++) {\n        long long x;\n        cin >> x;\n        prefix += x;\n        long long rem = ((prefix % k) + k) % k;\n        auto it = first.find(rem);\n        if (it != first.end()) best = max(best, i - it->second);\n        else first[rem] = i;\n    }\n    cout << best << '\\n';\n    return 0;\n}"
+      }
+    ]
+  }
+}
