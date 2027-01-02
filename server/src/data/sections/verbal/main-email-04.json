@@ -1,0 +1,41 @@
+{
+  "id": "verbal-main-email-04",
+  "title": "Email Writing — Mock 4 (Training Registration Approval)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Email Writing",
+  "chapterOrder": 3,
+  "mockNumber": 4,
+  "durationSec": 540,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Email Writing format (540s / 9 min, 100–150 words), Drive Email Writing PDF & PrepInsta scenarios.",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-em4-01",
+        "type": "email_writing",
+        "durationSec": 540,
+        "scenario": "You are Ananya, a junior cloud analyst. Your company offers sponsorship for a two-day Cloud Security Fundamentals workshop next month costing Rs. 6,000. Write to your department head, Ms. Mehta, requesting nomination and fee approval, explaining how the workshop benefits your current client project.",
+        "prompt": "Write a formal email to Ms. Mehta requesting approval to attend the Cloud Security Fundamentals workshop, including cost, dates, and project value. (100–150 words)",
+        "requiredPhrases": [
+          "Cloud Security Fundamentals",
+          "approval",
+          "Rs. 6,000",
+          "client project",
+          "share learnings"
+        ],
+        "minWords": 100,
+        "maxWords": 150,
+        "keyPoints": [
+          "Clear subject & workshop details",
+          "Exact cost mentioned",
+          "Direct benefit to current project",
+          "Commitment to share learnings with team"
+        ],
+        "referenceSolution": "Subject: Approval Request for Cloud Security Fundamentals Workshop\n\nDear Ms. Mehta,\n\nI would like to request your approval to register for the two-day Cloud Security Fundamentals workshop scheduled for the 18th and 19th of next month. The total registration fee is Rs. 6,000, which falls within the annual team learning budget.\n\nThe curriculum covers identity management, encryption standards, and audit compliance—areas directly relevant to our ongoing client project migration. Attending this program will help me strengthen our deployment checklists and reduce manual review cycles.\n\nFollowing the workshop, I will organize a short session to share learnings and practical templates with the rest of the team. Please let me know if I have your approval to proceed with the registration.\n\nSincerely,\nAnanya",
+        "hinglishSolution": "Approval/budget email mein 3 details miss mat karna: Workshop ka naam + exact dates, exact cost (Rs. 6,000), aur company ko kya fayda hoga ('share learnings with team'). Yeh approval milne ke chances double kar deta hai.",
+        "trick": "ROI Trick for Approvals: Cost + Project Benefit + 'I will share learnings with team'."
+      }
+    ]
+  }
+}

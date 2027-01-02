@@ -1,0 +1,84 @@
+{
+  "id": "verbal-main-pr-02",
+  "title": "Passage Recall — Mock 2 (Environment & Society)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Passage Recall",
+  "chapterOrder": 2,
+  "mockNumber": 2,
+  "durationSec": 480,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 new Verbal pattern (30s reading, passage hidden, 90s writing per recall item).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-pr2-01",
+        "type": "passage_recall",
+        "groupLabel": "Passage 1 of 4 · Environment & Society",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Plastics transformed modern packaging because they are lightweight, durable, and inexpensive to produce. Yet that very durability creates long-term waste problems when single-use containers end up in rivers and oceans. Expanding collection networks, improving mechanical recycling, and switching to reusable alternatives are all needed to curb plastic pollution.",
+        "prompt": "Explain the paradox of plastic durability and recall the three solutions mentioned.",
+        "keyPoints": [
+          "Durable/lightweight/cheap caused widespread use",
+          "Durability creates lasting river and ocean pollution",
+          "Collection networks, recycling, and reusable alternatives"
+        ],
+        "referenceAnswer": "Plastic became popular because it is lightweight, cheap, and durable, but that durability causes persistent pollution in rivers and oceans. Curbing this waste requires better collection networks, improved recycling, and a shift toward reusable packaging.",
+        "hinglishSolution": "Paradox (ulta asar) yeh hai ki jis durability (majbooti) ki wajah se plastic famous hua, wahi durability rivers/oceans mein pollution khatam nahi hone deti. 3 solutions: collection networks, recycling, reusable alternatives.",
+        "trick": "List of 3 items hamesha count karke yaad rakho: Collection + Recycling + Reusable."
+      },
+      {
+        "id": "v-pr2-02",
+        "type": "passage_recall",
+        "groupLabel": "Passage 2 of 4 · Environment & Society",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Digital payment platforms have expanded financial inclusion for millions of small shopkeepers across India. By accepting instant QR-code transfers directly into bank accounts, merchants avoid cash-handling risks and build verifiable transaction histories that help them qualify for formal business loans.",
+        "prompt": "State how QR-based digital payments help small merchants in two concrete ways.",
+        "keyPoints": [
+          "Instant transfers straight to bank accounts",
+          "Reduces cash-handling risks",
+          "Builds transaction history for formal loans"
+        ],
+        "referenceAnswer": "Digital payments expand financial inclusion by letting small shopkeepers receive instant QR transfers into their bank accounts. This lowers the risks of handling cash and creates verifiable transaction records that help merchants qualify for formal loans.",
+        "hinglishSolution": "2 concrete fayde likhne hain: (1) QR payments se cash handling ka risk khatam hota hai, (2) transaction history banti hai jisse formal bank loans milne mein help hoti hai.",
+        "trick": "Merchant benefits trick: Cash risk kam AND Loan eligibility zyada."
+      },
+      {
+        "id": "v-pr2-03",
+        "type": "passage_recall",
+        "groupLabel": "Passage 3 of 4 · Environment & Society",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Sleep deprivation silently undermines both memory consolidation and decision-making speed. Adults who consistently sleep fewer than six hours a night often underestimate how tired they are while making more careless errors at work. Establishing a fixed bedtime and limiting bright screens before sleep can gradually restore alertness.",
+        "prompt": "Recall the effects of getting fewer than six hours of sleep and the two habits suggested to improve it.",
+        "keyPoints": [
+          "Hurts memory and slows decision-making",
+          "People underestimate fatigue and make more errors",
+          "Fixed bedtime and fewer screens before sleep"
+        ],
+        "referenceAnswer": "Sleeping under six hours regularly impairs memory and decision speed, leading people to make more errors while underestimating their fatigue. Setting a consistent bedtime and reducing bright screen exposure beforehand helps restore alertness.",
+        "hinglishSolution": "6 ghante se kam sone ke 2 nuksaan: memory + decision speed weak hoti hai aur careless errors badhte hain. 2 habits fix ke liye: fixed bedtime aur sone se pehle bright screens kam karo.",
+        "trick": "Number anchor pakdo: '<6 hours sleep' -> Errors zyada | Fix: Fixed bedtime + Less screen time."
+      },
+      {
+        "id": "v-pr2-04",
+        "type": "passage_recall",
+        "groupLabel": "Passage 4 of 4 · Environment & Society",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Public libraries are evolving beyond quiet bookshelves into community learning hubs. Many branches now provide free high-speed internet, resume workshops, and coding clubs for students who lack quiet study space or computers at home. As a result, libraries remain vital gateways to education and career mobility.",
+        "prompt": "Explain how public libraries are changing and identify two new services they offer.",
+        "keyPoints": [
+          "Shifting from bookshelves to community learning hubs",
+          "Free internet, resume workshops, coding clubs",
+          "Supports students lacking quiet space or computers"
+        ],
+        "referenceAnswer": "Public libraries are becoming community learning hubs rather than just book repositories. By offering free internet, resume workshops, and coding clubs, they support students without home computers or quiet study areas, aiding education and career growth.",
+        "hinglishSolution": "Libraries sirf books ki jagah se ab 'community learning hubs' ban rahi hain. 2–3 nayi services: free internet, resume workshops, coding clubs—un students ke liye jinke ghar PC ya quiet space nahi.",
+        "trick": "Shift pattern: 'From [old] -> To [new]' (Bookshelves -> Learning hubs) + examples."
+      }
+    ]
+  }
+}

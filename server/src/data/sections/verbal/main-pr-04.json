@@ -1,0 +1,84 @@
+{
+  "id": "verbal-main-pr-04",
+  "title": "Passage Recall — Mock 4 (Science, Education & Economy)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Passage Recall",
+  "chapterOrder": 2,
+  "mockNumber": 4,
+  "durationSec": 480,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 new Verbal pattern (30s reading, passage hidden, 90s writing per recall item).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-pr4-01",
+        "type": "passage_recall",
+        "groupLabel": "Passage 1 of 4 · Science, Education & Economy",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Cold-chain logistics plays a crucial role in reducing agricultural waste across warm climates. When fresh produce is chilled immediately after harvest and transported in insulated trucks, spoilage rates drop dramatically. Farmers then earn better prices because more of their crop reaches distant markets in sellable condition.",
+        "prompt": "Explain how cold-chain logistics reduces waste and benefits farmers financially.",
+        "keyPoints": [
+          "Immediate post-harvest chilling and insulated trucks",
+          "Lowers spoilage sharply",
+          "More sellable produce reaches distant markets for better prices"
+        ],
+        "referenceAnswer": "Cold-chain logistics cuts agricultural waste by chilling crops right after harvest and moving them in insulated vehicles. This sharply lowers spoilage, allowing more produce to reach distant markets and earn farmers better prices.",
+        "hinglishSolution": "Cold-chain ka matlab: harvest ke turant baad produce ko chill karke insulated trucks mein bhejna. Result: spoilage kam hota hai aur farmers ko door ke markets mein better price milta hai.",
+        "trick": "Chain order: Chill immediately -> Insulated trucks -> Less spoilage -> Better price."
+      },
+      {
+        "id": "v-pr4-02",
+        "type": "passage_recall",
+        "groupLabel": "Passage 2 of 4 · Science, Education & Economy",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Spaced repetition is one of the most reliable learning techniques supported by cognitive science. Instead of cramming facts the night before an exam, learners review key concepts at gradually increasing intervals. Each retrieval effort strengthens long-term memory and reduces the total study hours required over a semester.",
+        "prompt": "Recall how spaced repetition differs from cramming and state two benefits mentioned.",
+        "keyPoints": [
+          "Review at increasing intervals instead of cramming",
+          "Strengthens long-term memory",
+          "Reduces total study hours over a semester"
+        ],
+        "referenceAnswer": "Unlike cramming right before an exam, spaced repetition schedules reviews at gradually wider intervals. Each recall strengthens long-term memory retention and cuts down the overall time needed to study across a semester.",
+        "hinglishSolution": "Cramming (ratta marna) ke bajay spaced repetition mein badhte intervals pe revision hota hai. 2 benefits: long-term memory strong hoti hai aur overall study hours kam lagte hain.",
+        "trick": "Compare trick: Cramming (ek raat pehle) vs Spaced Repetition (badhte gaps) -> Memory up, Hours down."
+      },
+      {
+        "id": "v-pr4-03",
+        "type": "passage_recall",
+        "groupLabel": "Passage 3 of 4 · Science, Education & Economy",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Electric buses are gradually replacing diesel fleets in dense metropolitan corridors because they produce zero tailpipe emissions and operate much more quietly. Although their upfront purchase price remains higher, city transit agencies recover the difference over several years through lower electricity costs and simpler mechanical maintenance.",
+        "prompt": "State two environmental benefits of electric buses and explain how cities offset their higher upfront cost.",
+        "keyPoints": [
+          "Zero tailpipe emissions and quieter operation",
+          "Higher upfront purchase price",
+          "Recovered via cheaper electricity and lower maintenance"
+        ],
+        "referenceAnswer": "Cities are adopting electric buses for their zero tailpipe emissions and quieter rides. Although they cost more upfront than diesel buses, lower fuel/electricity expenses and simpler maintenance recover that extra cost over several years.",
+        "hinglishSolution": "2 environment benefits: zero tailpipe emissions aur kam noise (quieter). Higher upfront cost kaise recover hoti hai: sasti electricity aur simpler maintenance ke through kuch saalon mein.",
+        "trick": "Cost vs Recovery: High upfront price, but recovered via Cheaper power + Easy maintenance."
+      },
+      {
+        "id": "v-pr4-04",
+        "type": "passage_recall",
+        "groupLabel": "Passage 4 of 4 · Science, Education & Economy",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Active listening during customer support calls often resolves issues faster than jumping straight to scripted troubleshooting. When agents paraphrase the caller's concern before suggesting fixes, customers feel heard and confirm missing details earlier. This simple habit improves both first-call resolution rates and overall satisfaction scores.",
+        "prompt": "Recall what active listening looks like in support calls and its two measurable outcomes.",
+        "keyPoints": [
+          "Paraphrase concern before scripted troubleshooting",
+          "Surfaces missing details earlier",
+          "Improves first-call resolution and customer satisfaction"
+        ],
+        "referenceAnswer": "Active listening involves paraphrasing a caller's issue before rushing into scripted steps, which helps uncover missing details sooner. As a result, support teams achieve higher first-call resolution rates and better customer satisfaction.",
+        "hinglishSolution": "Active listening ka matlab: fix batane se pehle caller ki problem apne shabdon mein repeat (paraphrase) karna. 2 outcomes: first-call resolution rate aur customer satisfaction dono badhte hain.",
+        "trick": "Formula: Paraphrase first -> Missing details early -> Resolution & Satisfaction dono up."
+      }
+    ]
+  }
+}

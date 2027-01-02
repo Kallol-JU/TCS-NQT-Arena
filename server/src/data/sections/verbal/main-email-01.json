@@ -1,0 +1,41 @@
+{
+  "id": "verbal-main-email-01",
+  "title": "Email Writing — Mock 1 (Deadline Extension)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Email Writing",
+  "chapterOrder": 3,
+  "mockNumber": 1,
+  "durationSec": 540,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Email Writing format (540s / 9 min, 100–150 words), Drive Email Writing PDF & PrepInsta scenarios.",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-em1-01",
+        "type": "email_writing",
+        "durationSec": 540,
+        "scenario": "You are Arjun, a software developer working on the Payroll Migration module. Due to unexpected data-format discrepancies discovered during validation, you need a three-day extension from your project manager, Ms. Kavita Rao, to complete regression testing without compromising quality.",
+        "prompt": "Write a formal email to Ms. Kavita Rao requesting a three-day deadline extension. Include a clear subject line, explain the cause briefly, state the revised delivery date, and assure quality. (100–150 words)",
+        "requiredPhrases": [
+          "Payroll Migration",
+          "validation",
+          "three-day extension",
+          "regression testing",
+          "revised deadline"
+        ],
+        "minWords": 100,
+        "maxWords": 150,
+        "keyPoints": [
+          "Clear subject line",
+          "Specific reason (data-format discrepancies)",
+          "Concrete extension & revised timeline",
+          "Assurance of quality and polite closing"
+        ],
+        "referenceSolution": "Subject: Request for Three-Day Extension on Payroll Migration Module\n\nDear Ms. Rao,\n\nI am writing to request a three-day extension for delivering the Payroll Migration module, currently scheduled for Friday.\n\nDuring final validation this morning, our team identified unexpected data-format discrepancies across three legacy salary tables. Resolving these mappings properly and completing full regression testing will require additional time to ensure zero post-release defects. With your approval, I propose moving the revised deadline to Wednesday, allowing us to finish both the fixes and end-to-end verification thoroughly.\n\nI will share daily progress updates at 5:00 PM until handoff so stakeholders remain aligned. Please let me know if this revised timeline works for you or if you would like to discuss priorities on a brief call.\n\nBest regards,\nArjun",
+        "hinglishSolution": "TCS Email Writing mein 5 cheezein check hoti hain: (1) Crisp Subject line, (2) Formal Greeting ('Dear Ms. Rao,'), (3) Opening line mein sidha purpose (3-day extension), (4) Body mein reason + revised date + quality assurance, (5) Polite sign-off ('Best regards, Arjun'). Word count 100–150 rakho aur saare required phrases highlight green kar lo!",
+        "trick": "5-Part Email Template: Subject -> Greeting -> Purpose -> Reason & Date -> Closing. Har required phrase ko naturally 1 sentence mein fit karo."
+      }
+    ]
+  }
+}

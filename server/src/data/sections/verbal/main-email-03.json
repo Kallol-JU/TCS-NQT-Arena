@@ -1,0 +1,41 @@
+{
+  "id": "verbal-main-email-03",
+  "title": "Email Writing — Mock 3 (Work From Home Request)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Email Writing",
+  "chapterOrder": 3,
+  "mockNumber": 3,
+  "durationSec": 540,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Email Writing format (540s / 9 min, 100–150 words), Drive Email Writing PDF & PrepInsta scenarios.",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-em3-01",
+        "type": "email_writing",
+        "durationSec": 540,
+        "scenario": "You are Rohan, a QA Engineer. You have a scheduled fiber-broadband maintenance outage at your residence tomorrow morning, and a minor family errand in the late afternoon. Request your manager, Mr. Nair, for permission to work from home on Thursday and Friday while committing to attend all sprint ceremonies and stay reachable.",
+        "prompt": "Write a formal email to Mr. Nair requesting work-from-home approval for Thursday and Friday, noting how you will manage availability and sprint deliverables. (100–150 words)",
+        "requiredPhrases": [
+          "work from home",
+          "Thursday and Friday",
+          "sprint",
+          "reachable",
+          "deliverables"
+        ],
+        "minWords": 100,
+        "maxWords": 150,
+        "keyPoints": [
+          "Clear subject and dates",
+          "Concise reason",
+          "Plan for availability & deliverables",
+          "Polite closing awaiting approval"
+        ],
+        "referenceSolution": "Subject: Request to Work From Home on Thursday and Friday\n\nDear Mr. Nair,\n\nI am writing to request permission to work from home on Thursday and Friday this week to attend to a scheduled utility upgrade and a brief family matter at home.\n\nI have arranged a mobile hotspot backup to ensure uninterrupted connectivity for all sprint meetings and test executions. I will remain fully reachable on Slack and email throughout standard working hours, and all assigned regression deliverables remain on track for completion before Friday evening.\n\nIf any urgent issue requires my presence in the office, please let me know and I will adjust accordingly. Thank you for considering my request, and I look forward to your approval.\n\nBest regards,\nRohan",
+        "hinglishSolution": "Manager ko WFH request karte waqt unki tension pehle door karo: reason chhota aur professional rakho, phir clearly likho ki backup internet ready hai, meetings miss nahi hongi, aur deliverables time pe milenge.",
+        "trick": "WFH Trick: Reason (1 line) + Availability Plan (hotspot/Slack) + Deliverable Promise (on track)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "id": "verbal-main-sc-02",
+  "title": "Sentence Completion — Mock 2",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Sentence Completion",
+  "chapterOrder": 1,
+  "mockNumber": 2,
+  "durationSec": 500,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "Tcs_prime_2027.pdf (pp. 91–99, Mock 1–5 rules), Drive Verbal Ability_5(R), IndiaBIX style (20 Qs × 25s).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-sc2-01",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "The team lead, along with three backend engineers, ________ attending the architecture summit in Bengaluru.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have been"
+        ],
+        "correctIndex": 2,
+        "solution": "Phrases like 'along with', 'together with', and 'as well as' do not make a singular subject plural. 'The team lead' is singular, so 'is' is correct.",
+        "hinglishSolution": "Jab do subjects 'along with', 'together with', ya 'as well as' se jude hon, toh verb SIRF PEHLE subject ke hisaab se lagta hai. Yahan pehla subject 'The team lead' singular hai, isliye 'is' aayega.",
+        "trick": "'Along with / as well as' wale extra phrase ko haath se chhupa lo—baaki jo bache uske hisaab se verb lagao."
+      },
+      {
+        "id": "v-sc2-02",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Verb Usage (Comprise)",
+        "question": "The final assessment ________ three aptitude sections and two coding problems.",
+        "options": [
+          "comprises of",
+          "comprises",
+          "is comprised from",
+          "comprise"
+        ],
+        "correctIndex": 1,
+        "solution": "'Comprise' means 'consist of' and is used without 'of' in active voice: 'The final assessment comprises three...'.",
+        "hinglishSolution": "'Comprise' ka khud hi matlab hota hai 'milkar bana hona' (consist of). Isliye active voice mein 'comprises of' likhna galat hai; seedha 'comprises' aayega.",
+        "trick": "Equation yaad rakho: Comprise = Consist OF. Ya 'comprises' use karo ya 'consists of', kabhi mix mat karo!"
+      },
+      {
+        "id": "v-sc2-03",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Tense Sequence",
+        "question": "By the time we reached the conference hall, the keynote speaker ________ his opening remarks.",
+        "options": [
+          "already finishes",
+          "has already finished",
+          "had already finished",
+          "will already finish"
+        ],
+        "correctIndex": 2,
+        "solution": "When one past action occurred before another past action ('reached'), use past perfect ('had already finished').",
+        "hinglishSolution": "Past mein do kaam hue: (1) speaker ne opening remarks khatam kiye, (2) hum hall pahunche. Jo kaam PEHLE khatam hua ho uske liye Past Perfect ('had + V3') lagta hai.",
+        "trick": "2 Past Actions rule: Jo pehle hua = had + V3. Jo baad mein hua = V2."
+      },
+      {
+        "id": "v-sc2-04",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "To remain competitive, legacy firms must ________ outdated processes rather than clinging to them.",
+        "options": [
+          "perpetuate",
+          "overhaul",
+          "postpone",
+          "conceal"
+        ],
+        "correctIndex": 1,
+        "solution": "'Overhaul' means thoroughly examine and improve or modernize, contrasting with 'clinging to' outdated processes.",
+        "hinglishSolution": "Sentence bol raha hai ki competitive rehne ke liye companies ko purane processes se chipke rehne ('clinging to') ki jagah unhe modernize/sudharna hoga. 'Overhaul' ka matlab hota hai poori tarah sudharna.",
+        "trick": "Contrast word 'rather than' dekho: 'clinging to' (purane se chipakna) ka opposite chahiye -> 'overhaul'."
+      },
+      {
+        "id": "v-sc2-05",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Second Conditional",
+        "question": "If I ________ the release manager, I would delay the rollout until the memory leak is fixed.",
+        "options": [
+          "am",
+          "was",
+          "were",
+          "had been"
+        ],
+        "correctIndex": 2,
+        "solution": "For hypothetical/unreal present situations in formal English, use 'were' with all subjects ('If I were...').",
+        "hinglishSolution": "Yeh imaginary / hypothetical sentence hai ('Agar main release manager hota...'). Formal English mein aise 'If I...' imaginary sentences mein 'was' ki jagah hamesha 'were' use hota hai.",
+        "trick": "Wish / Imaginary 'If' sentence mein sabke saath (I, he, she) 'WERE' lagao."
+      },
+      {
+        "id": "v-sc2-06",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Pronoun Agreement",
+        "question": "Each of the shortlisted applicants must bring ________ original academic transcripts for verification.",
+        "options": [
+          "their",
+          "his or her",
+          "its",
+          "our"
+        ],
+        "correctIndex": 1,
+        "solution": "'Each' is grammatically singular, so in formal placement grammar tests it pairs with the singular possessive 'his or her'.",
+        "hinglishSolution": "Word 'Each' ka matlab hota hai 'har ek' (singular). Chahe aage 'applicants' plural likha ho, pronoun singular hi aayega. Formal grammar mein singular neutral ke liye 'his or her' sahi maana jata hai.",
+        "trick": "Each, Every, Everyone, Neither -> verb bhi singular aur pronoun bhi singular (his/her)."
+      },
+      {
+        "id": "v-sc2-07",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Business Vocabulary",
+        "question": "International trade depends on comparing the ________ of different nations through live exchange rates.",
+        "options": [
+          "banknotes",
+          "currencies",
+          "receipts",
+          "vouchers"
+        ],
+        "correctIndex": 1,
+        "solution": "'Exchange rate' collocates directly with 'currencies' (the monetary systems of countries).",
+        "hinglishSolution": "Sentence mein keyword hai 'exchange rates'. Alag-alag deshon ke beech notes (banknotes) ya receipts nahi, balki unki 'currencies' (mudra) exchange rate se compare ki jati hain.",
+        "trick": "Collocation trick: 'Exchange rate' keyword dikhte hi 'currency / currencies' tick karo."
+      },
+      {
+        "id": "v-sc2-08",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Redundancy",
+        "question": "After inspecting the branch office, the auditor returned ________ to headquarters the same evening.",
+        "options": [
+          "back",
+          "again",
+          "back again",
+          "no extra word needed"
+        ],
+        "correctIndex": 3,
+        "solution": "'Return' already means 'go back'; adding 'back' is redundant.",
+        "hinglishSolution": "'Return' ka matlab hi hota hai 'wapas aana'. Iske saath 'back' ya 'again' lagana duplicate/redundant ho jata hai. Isliye koi extra word nahi chahiye.",
+        "trick": "Superfluous error check: 'return back', 'repeat again', 'revert back' -> hamesha extra word hata do."
+      },
+      {
+        "id": "v-sc2-09",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "The committee is keen on ________ the onboarding checklist so new hires become productive faster.",
+        "options": [
+          "streamline",
+          "streamlining",
+          "to streamline",
+          "streamlined"
+        ],
+        "correctIndex": 1,
+        "solution": "The preposition 'on' must be followed by a gerund (V-ing): 'keen on streamlining'.",
+        "hinglishSolution": "'Keen on' mein 'on' ek preposition hai. English ka pakka rule hai ki preposition ('on, in, at, of, for, from') ke turant baad agar verb aaye toh wo '-ing' form (gerund) mein hoti hai.",
+        "trick": "Formula: Preposition (except normal 'to') + V-ing. 'On streamlining' bilkul safe bet hai."
+      },
+      {
+        "id": "v-sc2-10",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Quantifiers",
+        "question": "There is very ________ evidence to suggest that the new caching layer slowed down queries.",
+        "options": [
+          "few",
+          "many",
+          "little",
+          "several"
+        ],
+        "correctIndex": 2,
+        "solution": "'Evidence' is an uncountable noun, so it takes 'little' (not countable quantifiers like 'few', 'many', or 'several').",
+        "hinglishSolution": "'Evidence' (saboot) ek uncountable noun hai—hum '1 evidence, 2 evidences' count nahi kar sakte. Uncountable nouns ke saath 'little' lagta hai, jabki 'few/many/several' sirf countable ke liye hote hain.",
+        "trick": "Countable -> few / many. Uncountable (evidence, advice, water, information) -> little / much."
+      },
+      {
+        "id": "v-sc2-11",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "A good leader remains ________ during a crisis, reassuring the team instead of spreading panic.",
+        "options": [
+          "erratic",
+          "composed",
+          "impulsive",
+          "indifferent"
+        ],
+        "correctIndex": 1,
+        "solution": "'Composed' means calm and self-controlled, matching someone who reassures the team during a crisis.",
+        "hinglishSolution": "Hint diya hai: 'reassuring the team instead of spreading panic'. Aisa leader jo panic nahi failata wo crisis mein shant (calm/composed) rehta hai. Baaki teeno options negative hain.",
+        "trick": "Elimination trick: erratic, impulsive, indifferent teeno negative hain; akela positive word 'composed' hai."
+      },
+      {
+        "id": "v-sc2-12",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "Ten kilometres ________ too far to walk during the midday summer heat.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have been"
+        ],
+        "correctIndex": 2,
+        "solution": "Expressions of distance, time, or money viewed as a single unit take a singular verb ('is').",
+        "hinglishSolution": "Yahan 'Ten kilometres' ko ek SINGLE distance/unit ki tarah dekha ja raha hai ('it is too far'). Distance, time, ya paise ki fixed quantity jab ek unit bane toh singular verb 'is' lagta hai.",
+        "trick": "Total distance / time / money as ONE unit -> hamesha SINGULAR verb ('is')."
+      },
+      {
+        "id": "v-sc2-13",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "Our delivery policy strictly prohibits employees ________ sharing client credentials over chat.",
+        "options": [
+          "to",
+          "from",
+          "against",
+          "of"
+        ],
+        "correctIndex": 1,
+        "solution": "Standard pattern: 'prohibit someone from doing something'.",
+        "hinglishSolution": "'Prohibit' (mana karna / rokna) ka fixed preposition 'from' hota hai (jaise 'prohibit someone from entering'). Iske baad hamesha V-ing form ('sharing') aati hai.",
+        "trick": "Stop / Prevent / Prohibit + someone + FROM + V-ing."
+      },
+      {
+        "id": "v-sc2-14",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Parallelism",
+        "question": "The workshop taught interns how to design APIs, write clean unit tests, and ________ latency bottlenecks.",
+        "options": [
+          "diagnosing",
+          "diagnose",
+          "diagnosed",
+          "diagnosis of"
+        ],
+        "correctIndex": 1,
+        "solution": "Parallel structure requires all three items after 'how to' to be base verbs: 'design..., write..., and diagnose'.",
+        "hinglishSolution": "List mein teen verbs hain: 'design APIs', 'write clean unit tests', aur '___ latency bottlenecks'. Teeno ka grammatical form SAME (parallel) hona chahiye—base form V1 -> 'diagnose'.",
+        "trick": "Parallelism rule: List mein agar pehle 2 items V1 hain (design, write), toh 3rd item bhi V1 (diagnose) hoga!"
+      },
+      {
+        "id": "v-sc2-15",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "Because the error message was overly ________, developers had to spend hours tracing the actual root cause.",
+        "options": [
+          "transparent",
+          "cryptic",
+          "precise",
+          "eloquent"
+        ],
+        "correctIndex": 1,
+        "solution": "'Cryptic' means obscure or hard to understand, explaining why developers spent hours tracing the issue.",
+        "hinglishSolution": "Hint dekho: 'developers had to spend hours tracing the root cause'. Agar message clear (transparent/precise) hota toh ghante na lagte. 'Cryptic' ka matlab hota hai confusing / jo aasani se samajh na aaye.",
+        "trick": "Cause-effect: 'spent hours tracing' = message samajh nahi aaya -> 'cryptic'."
+      },
+      {
+        "id": "v-sc2-16",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "Every single student and faculty member ________ required to carry an ID badge inside the campus.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have been"
+        ],
+        "correctIndex": 2,
+        "solution": "When 'every' modifies singular subjects joined by 'and', the verb remains singular ('is').",
+        "hinglishSolution": "Jab 'Every' ya 'Each' do nouns se pehle lag jaye jo 'and' se jude hon, tab bhi poora subject singular hi mana jata hai. Isliye singular helping verb 'is' sahi hoga.",
+        "trick": "'Each/Every + A and B' -> hamesha SINGULAR verb (is / has / was)."
+      },
+      {
+        "id": "v-sc2-17",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "Before approving the migration, we must ________ the primary risks using historical incident logs.",
+        "options": [
+          "allocate",
+          "identify",
+          "postpone",
+          "ignore"
+        ],
+        "correctIndex": 1,
+        "solution": "The phrase 'using historical incident logs' indicates the method, which pairs naturally with 'identify the primary risks'.",
+        "hinglishSolution": "Sentence mein method bataya hai: 'using historical incident logs'. Logs ko dekh kar hum primary risks ko 'identify' (pehchanna) karte hain. 'Allocate' ka matlab baatna hota hai jo yahan fit nahi baithta.",
+        "trick": "'Using / by [method]' dikhe toh 'identify' best fit hota hai (resources ke liye 'allocate')."
+      },
+      {
+        "id": "v-sc2-18",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Confusing Words",
+        "question": "The new security patch did not ________ the latency of existing checkout requests.",
+        "options": [
+          "effect",
+          "affect",
+          "affection",
+          "effective"
+        ],
+        "correctIndex": 1,
+        "solution": "'Affect' is the verb meaning 'to influence'; 'effect' is normally a noun meaning 'result'.",
+        "hinglishSolution": "Did not ke baad ek VERB chahiye. 'Affect' verb hai (asar daalna), jabki 'effect' generally noun hota hai (parinaam/asar). Isliye 'did not affect' bilkul sahi hai.",
+        "trick": "RAVEN trick: R-emember A-ffect V-erb, E-ffect N-oun."
+      },
+      {
+        "id": "v-sc2-19",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Tense (Time Clause)",
+        "question": "Please notify the QA team as soon as the build ________ successfully.",
+        "options": [
+          "will compile",
+          "compiles",
+          "compiled",
+          "would compile"
+        ],
+        "correctIndex": 1,
+        "solution": "In time clauses introduced by 'as soon as', 'when', or 'until' referring to the future, use simple present ('compiles'), not 'will'.",
+        "hinglishSolution": "Future time clause mein ('as soon as', 'when', 'until', 'before') kabhi 'will' use nahi hota—chahe kaam future mein ho raha ho, verb Simple Present ('compiles') hi rehta hai.",
+        "trick": "IF / WHEN / AS SOON AS wale half mein kabhi 'WILL' mat lagao -> seedha V1/V+s lagao."
+      },
+      {
+        "id": "v-sc2-20",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "The director congratulated the squad ________ achieving 99.95% uptime throughout the festival sale.",
+        "options": [
+          "for",
+          "at",
+          "on",
+          "about"
+        ],
+        "correctIndex": 2,
+        "solution": "In standard English, the correct collocation is 'congratulate someone on [an achievement]'.",
+        "hinglishSolution": "Log aksar 'congratulate for' bolte hain, lekin standard grammar mein sahi preposition 'on' hai: 'congratulate someone on their success/achievement'.",
+        "trick": "Fixed collocation: Congratulate + ON (for nahi!)."
+      }
+    ]
+  }
+}

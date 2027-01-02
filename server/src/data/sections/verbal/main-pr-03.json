@@ -1,0 +1,84 @@
+{
+  "id": "verbal-main-pr-03",
+  "title": "Passage Recall — Mock 3 (Business & Communication)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Passage Recall",
+  "chapterOrder": 2,
+  "mockNumber": 3,
+  "durationSec": 480,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 new Verbal pattern (30s reading, passage hidden, 90s writing per recall item).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-pr3-01",
+        "type": "passage_recall",
+        "groupLabel": "Passage 1 of 4 · Business & Communication",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "In agile software development, short sprint retrospectives help teams improve steadily without waiting for a project post-mortem. During these focused meetings, members identify one process that worked well, one bottleneck that caused delays, and a single concrete action item to test during the next two-week cycle.",
+        "prompt": "Recall the purpose of sprint retrospectives and the three items teams review during them.",
+        "keyPoints": [
+          "Continuous improvement without waiting for end of project",
+          "What worked well, one bottleneck, one concrete action item",
+          "Tested in the next two-week sprint"
+        ],
+        "referenceAnswer": "Sprint retrospectives help agile teams improve continuously rather than waiting until a project ends. Members discuss one thing that went well, one bottleneck causing delays, and one specific action item to try in the next two-week sprint.",
+        "hinglishSolution": "Purpose: project khatam hone ka wait kiye bina har sprint mein improve karna. Review ki 3 cheezein: (1) kya achha chala, (2) ek bottleneck, (3) next 2-week sprint ke liye ek action item.",
+        "trick": "1-1-1 Rule yaad rakho: 1 Good + 1 Bottleneck + 1 Action Item."
+      },
+      {
+        "id": "v-pr3-02",
+        "type": "passage_recall",
+        "groupLabel": "Passage 2 of 4 · Business & Communication",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Effective business emails respect the reader's time by placing the primary request in the opening paragraph. Using a specific subject line helps recipients prioritize messages in a crowded inbox, while concise bullet points make deadlines and responsibilities easy to scan on both desktop and mobile screens.",
+        "prompt": "Summarize the three habits that make a business email effective according to the passage.",
+        "keyPoints": [
+          "Main request in the opening paragraph",
+          "Specific subject line for prioritization",
+          "Bullet points for scannable deadlines and ownership"
+        ],
+        "referenceAnswer": "Effective business emails put the main request right in the first paragraph, use a clear subject line so readers can prioritize it, and present deadlines or responsibilities as bullet points for quick scanning.",
+        "hinglishSolution": "3 habits email ke liye: (1) main request first paragraph mein, (2) clear/specific subject line, (3) deadlines aur tasks bullet points mein.",
+        "trick": "Email Recall Shortcut: Opening Request + Subject Line + Bullet Points."
+      },
+      {
+        "id": "v-pr3-03",
+        "type": "passage_recall",
+        "groupLabel": "Passage 3 of 4 · Business & Communication",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Supply-chain disruptions during extreme weather events have taught manufacturers not to depend on a single overseas supplier. Many firms now maintain regional backup vendors and hold modest buffer inventory for critical components, accepting slightly higher storage costs in exchange for fewer factory shutdowns.",
+        "prompt": "Explain the shift in supply-chain strategy and the trade-off manufacturers are willing to accept.",
+        "keyPoints": [
+          "Avoid relying on a single overseas supplier",
+          "Add regional backup vendors and buffer stock",
+          "Trade-off: slightly higher storage cost vs fewer shutdowns"
+        ],
+        "referenceAnswer": "Extreme weather disruptions pushed manufacturers away from single-supplier dependence. They now use regional backup vendors and buffer stock for vital parts, accepting modestly higher storage costs to avoid costly factory shutdowns.",
+        "hinglishSolution": "Extreme weather ne sikhaya ki sirf ek overseas supplier pe depend mat raho. Ab companies regional backup vendors + buffer stock rakhti hain. Trade-off: thoda extra storage cost vs factory shutdown se bachav.",
+        "trick": "Trade-off format: Pay slightly more storage -> Avoid big factory shutdowns."
+      },
+      {
+        "id": "v-pr3-04",
+        "type": "passage_recall",
+        "groupLabel": "Passage 4 of 4 · Business & Communication",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Two-factor authentication dramatically reduces account takeovers caused by leaked or reused passwords. Even if an attacker obtains a user's password through phishing, they still cannot sign in without the temporary verification code sent to a trusted device. IT teams recommend pairing it with unique passwords stored in a password manager.",
+        "prompt": "Recall why two-factor authentication blocks account takeovers and the extra step IT teams suggest.",
+        "keyPoints": [
+          "Blocks access even if password is leaked or phished",
+          "Requires temporary code from a trusted device",
+          "Pair with unique passwords in a password manager"
+        ],
+        "referenceAnswer": "Two-factor authentication prevents account takeovers because a stolen password alone is not enough without the temporary code from a trusted device. IT teams advise combining it with unique passwords saved in a password manager.",
+        "hinglishSolution": "2FA (two-factor auth) kaise bachata hai: agar password leak/phish bhi ho jaye, tab bhi bina temporary code (trusted device wale) ke login nahi ho sakta. Extra IT tip: password manager mein unique passwords rakho.",
+        "trick": "2-Layer trick: Password chori hone pe bhi Code bina entry block + Password manager use karo."
+      }
+    ]
+  }
+}

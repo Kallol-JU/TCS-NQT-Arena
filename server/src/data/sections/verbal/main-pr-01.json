@@ -1,0 +1,84 @@
+{
+  "id": "verbal-main-pr-01",
+  "title": "Passage Recall — Mock 1 (Workplace & Technology)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Passage Recall",
+  "chapterOrder": 2,
+  "mockNumber": 1,
+  "durationSec": 480,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 new Verbal pattern (30s reading, passage hidden, 90s writing per recall item).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-pr1-01",
+        "type": "passage_recall",
+        "groupLabel": "Passage 1 of 4 · Workplace & Technology",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Remote work has reshaped corporate collaboration over the past five years. While employees appreciate saving daily commute hours and gaining flexible schedules, many managers notice that spontaneous brainstorming happens less frequently online. To balance both needs, several technology firms now follow a hybrid schedule where teams work from the office two or three days a week.",
+        "prompt": "Summarize the main benefits and challenge of remote work, and explain how companies are addressing the challenge.",
+        "keyPoints": [
+          "Saves commute time and adds flexibility",
+          "Less spontaneous brainstorming online",
+          "Hybrid model: 2–3 days in office per week"
+        ],
+        "referenceAnswer": "Remote work saves employees commute time and offers flexible schedules, though managers report fewer spontaneous brainstorming sessions. To balance these trade-offs, many tech firms have adopted a hybrid model requiring two to three office days per week.",
+        "hinglishSolution": "30-second reading mein poora passage ratna nahi hota—sirf 3 keywords pakdo: (1) Benefit: commute save + flexible schedule, (2) Problem: spontaneous brainstorming kam hui, (3) Solution: hybrid model (2–3 din office). Phir 90s mein apni simple English mein 2–3 sentences likh do.",
+        "trick": "Passage Recall Formula = [Benefit] + [Problem/Challenge] + [Solution]. Exact wording zaroori nahi, saare key points aane chahiye."
+      },
+      {
+        "id": "v-pr1-02",
+        "type": "passage_recall",
+        "groupLabel": "Passage 2 of 4 · Workplace & Technology",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Automated testing helps software teams catch defects early before code reaches customers. However, maintaining overly fragile user-interface tests can slow down releases whenever minor layout changes occur. Experienced engineering teams therefore combine a broad base of fast unit tests with a smaller set of reliable end-to-end checks for critical workflows.",
+        "prompt": "Recall the main advantage of automated testing, the risk mentioned, and the recommended strategy.",
+        "keyPoints": [
+          "Catches defects early before release",
+          "Fragile UI tests slow down releases",
+          "Combine many unit tests with fewer end-to-end tests"
+        ],
+        "referenceAnswer": "Automated testing detects bugs early before customers are affected, but fragile UI tests can delay releases after minor visual updates. Experienced teams solve this by pairing a large base of fast unit tests with a focused set of end-to-end tests for critical flows.",
+        "hinglishSolution": "Is passage ke 3 main anchors hain: Advantage (defects early pakadta hai), Risk (fragile UI tests release slow karte hain), Strategy (zyada fast unit tests + kuch reliable end-to-end checks).",
+        "trick": "3-Bullet Mental Capture: Pro -> Con -> Fix. Read phase mein in 3 labels ko mann mein map karo."
+      },
+      {
+        "id": "v-pr1-03",
+        "type": "passage_recall",
+        "groupLabel": "Passage 3 of 4 · Workplace & Technology",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Urban rooftop solar installations have grown rapidly as panel prices dropped over the last decade. Households that generate surplus electricity during sunny afternoons can feed it back into the city grid under net-metering rules, lowering their monthly bills while reducing peak strain on thermal power plants.",
+        "prompt": "Explain why rooftop solar adoption increased and state two benefits of net metering described in the passage.",
+        "keyPoints": [
+          "Falling solar panel prices drove adoption",
+          "Surplus power sent back to the grid",
+          "Lowers household electricity bills and eases peak grid strain"
+        ],
+        "referenceAnswer": "Rooftop solar adoption grew largely because panel costs fell over the past decade. Through net metering, homes feed extra daytime electricity back into the grid, which reduces their monthly bills and eases peak demand on thermal power plants.",
+        "hinglishSolution": "Reason simple hai: solar panel prices gire. Net metering ke 2 fayde: surplus power grid ko wapas milti hai -> (1) bijli bill kam, (2) thermal plants pe peak load kam.",
+        "trick": "Numbers/Cause pakdo: 'Why?' (cheaper panels) + '2 Benefits' (lower bill, less grid strain)."
+      },
+      {
+        "id": "v-pr1-04",
+        "type": "passage_recall",
+        "groupLabel": "Passage 4 of 4 · Workplace & Technology",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "passage": "Clear project documentation saves significant onboarding time when new engineers join a team. Instead of interrupting senior colleagues for basic setup steps, newcomers can follow version-controlled guides that describe repository structure, environment variables, and common debugging tips. Teams that update docs alongside code changes see fewer repeated support questions.",
+        "prompt": "Recall why documentation is valuable during onboarding and what practice keeps it effective.",
+        "keyPoints": [
+          "Saves onboarding time and cuts interruptions",
+          "Version-controlled setup, structure, and debugging guides",
+          "Updating docs alongside code changes reduces repeated questions"
+        ],
+        "referenceAnswer": "Good documentation speeds up onboarding by letting new engineers follow version-controlled setup and debugging guides without interrupting senior teammates. Updating documentation alongside code changes keeps it accurate and lowers repeated support questions.",
+        "hinglishSolution": "Main idea: Achhe docs se onboarding fast hoti hai kyunki seniors ko bar-bar disturb nahi karna padta. Setup/debugging guides follow karo aur code changes ke saath docs update rakho.",
+        "trick": "Who + What + Result: Newcomers use version-controlled docs -> fewer repeated questions."
+      }
+    ]
+  }
+}

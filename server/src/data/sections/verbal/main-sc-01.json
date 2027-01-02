@@ -1,0 +1,356 @@
+{
+  "id": "verbal-main-sc-01",
+  "title": "Sentence Completion — Mock 1",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Sentence Completion",
+  "chapterOrder": 1,
+  "mockNumber": 1,
+  "durationSec": 500,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "Tcs_prime_2027.pdf (pp. 91–97), Drive Verbal Ability_5(R), TCS NQT 2026–27 pattern (20 Qs × 25s).",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-sc1-01",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "Neither the project manager nor the developers ________ satisfied with the deployment schedule.",
+        "options": [
+          "is",
+          "was",
+          "are",
+          "has been"
+        ],
+        "correctIndex": 2,
+        "solution": "With 'neither...nor', the verb agrees with the nearer subject. 'Developers' is plural, so 'are' is correct.",
+        "hinglishSolution": "Jab sentence mein 'neither...nor' ya 'either...or' ho, toh verb hamesha apne SABSE PAAS wale subject ke hisaab se lagta hai. Yahan blank ke bilkul paas 'the developers' hai jo plural hai, isliye plural verb 'are' sahi hoga.",
+        "trick": "Rule of Proximity: 'Neither...nor' mein door wale subject ko ignore karo, sirf blank ke sabse paas wala noun dekho (plural -> are, singular -> is)."
+      },
+      {
+        "id": "v-sc1-02",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "She is senior ________ me by three years in the engineering department.",
+        "options": [
+          "than",
+          "to",
+          "from",
+          "over"
+        ],
+        "correctIndex": 1,
+        "solution": "Comparative adjectives ending in '-ior' (senior, junior, superior, prior) take the preposition 'to', never 'than'.",
+        "hinglishSolution": "English mein kuch words jo '-ior' pe khatam hote hain (senior, junior, superior, inferior, prior), unke saath comparison karne ke liye 'than' nahi balki hamesha 'to' lagta hai. Isliye 'senior to me' bilkul sahi hai.",
+        "trick": "'-ior' words (senior, junior, prior, superior) + 'prefer' -> aankh band karke 'TO' lagao, 'THAN' kabhi nahi."
+      },
+      {
+        "id": "v-sc1-03",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Tense & Connectors",
+        "question": "Hardly had the server restarted ________ the alert dashboard turned green.",
+        "options": [
+          "than",
+          "then",
+          "when",
+          "after"
+        ],
+        "correctIndex": 2,
+        "solution": "'Hardly' and 'scarcely' are always paired with 'when' (while 'no sooner' is paired with 'than').",
+        "hinglishSolution": "Sentence 'Hardly had...' se start ho raha hai. Hindi mein iska matlab hota hai 'Mushkil se hi server restart hua tha KI alert dashboard green ho gaya'. English mein 'hardly' aur 'scarcely' ke saath hamesha 'when' pair hota hai.",
+        "trick": "Fixed pairs yaad rakho: Hardly / Scarcely -> WHEN. No sooner -> THAN."
+      },
+      {
+        "id": "v-sc1-04",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Conditionals",
+        "question": "If the team ________ the load test earlier, the outage would have been avoided.",
+        "options": [
+          "conducted",
+          "had conducted",
+          "would conduct",
+          "has conducted"
+        ],
+        "correctIndex": 1,
+        "solution": "Third conditional structure: 'If + past perfect (had conducted), ... would have + past participle'.",
+        "hinglishSolution": "Yeh past ka imaginary situation hai (Third Conditional): 'Agar team ne pehle load test KIYA HOTA, toh outage bach jaata'. Second part mein 'would have been avoided' diya hai, isliye first part mein 'had + V3' ('had conducted') aayega.",
+        "trick": "Formula yaad rakho: If + had + V3  <-->  would have + V3. Dono parts hamesha match karne chahiye."
+      },
+      {
+        "id": "v-sc1-05",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Gerund after Preposition",
+        "question": "I look forward to ________ your feedback on the updated architecture proposal.",
+        "options": [
+          "receive",
+          "received",
+          "receiving",
+          "have received"
+        ],
+        "correctIndex": 2,
+        "solution": "In 'look forward to', 'to' is a preposition, so it must be followed by a gerund (V-ing): 'receiving'.",
+        "hinglishSolution": "Normally 'to' ke baad V1 (receive) aata hai, lekin 'look forward to' ek fixed phrase hai jisme 'to' preposition hai. Preposition ke baad hamesha verb + ing (gerund) aata hai, isliye 'receiving' sahi answer hai.",
+        "trick": "'Look forward to', 'used to', 'addicted to', 'dedicated to' -> inke baad hamesha V-ing lagao!"
+      },
+      {
+        "id": "v-sc1-06",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "In one shocking instance of ________ research, the scientist reported experiments that were never performed and published deliberately ________ papers.",
+        "options": [
+          "comprehensive, abstract",
+          "theoretical, challenging",
+          "fraudulent, deceptive",
+          "erroneous, impartial"
+        ],
+        "correctIndex": 2,
+        "solution": "Reporting non-existent experiments is fraudulent, and papers deliberately meant to mislead are deceptive.",
+        "hinglishSolution": "Sentence bol raha hai ki scientist ne aise experiments report kiye jo kabhi hue hi nahi (yaani dhokha/fraud). Isliye pehle blank mein 'fraudulent' (farzi) aur doosre blank mein 'deceptive' (gumrah karne wala) perfect fit hai.",
+        "trick": "Double blank mein tone pakdo: 'never performed' negative word hai -> dono blanks negative (fraudulent, deceptive) honge."
+      },
+      {
+        "id": "v-sc1-07",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Prepositions & Verbs",
+        "question": "The panel will discuss ________ the quarterly hiring targets in tomorrow's review.",
+        "options": [
+          "about",
+          "on",
+          "over",
+          "no preposition needed"
+        ],
+        "correctIndex": 3,
+        "solution": "'Discuss' is a transitive verb and does not take 'about' or 'on'. Correct: 'discuss the quarterly hiring targets'.",
+        "hinglishSolution": "Hum aam bolchaal mein 'discuss about' bol dete hain, jo grammar ke hisaab se galat hai. 'Discuss' ke andar hi 'ke baare mein baat karna' meaning chhupa hai, isliye koi extra preposition nahi lagta.",
+        "trick": "Redundancy trap: Discuss, describe, order, enter -> inke baad seedha object lagao, 'about/on/into' skip karo."
+      },
+      {
+        "id": "v-sc1-08",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Concession",
+        "question": "________ the heavy rainfall across the city, all candidates reached the examination centre on time.",
+        "options": [
+          "Despite of",
+          "In spite",
+          "Despite",
+          "Although"
+        ],
+        "correctIndex": 2,
+        "solution": "'Despite' takes no 'of' (unlike 'in spite of'), and 'although' requires a clause with a subject and verb.",
+        "hinglishSolution": "Yahan meaning hai 'tez baarish ke bawajood sabhi candidates time pe pahunche'. 'Despite' ke saath kabhi 'of' nahi lagta (wo sirf 'in spite of' mein lagta hai). Aur 'although' ke baad poora subject + verb chahiye hota hai.",
+        "trick": "Despite = In spite OF. Ya toh 'Despite' akela lagao, ya 'In spite of'. 'Despite of' dekhte hi eliminate!"
+      },
+      {
+        "id": "v-sc1-09",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "The quality of these automated regression tests ________ improved significantly over the last sprint.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "correctIndex": 1,
+        "solution": "The main subject is the singular noun 'quality', not 'tests', so the singular auxiliary 'has' is required.",
+        "hinglishSolution": "Is sentence mein hum 'tests' ki baat nahi kar rahe, balki unki 'quality' ki baat kar rahe hain. 'Quality' singular noun hai, isliye plural 'tests' dekh kar confuse mat ho—singular helping verb 'has' sahi hoga.",
+        "trick": "'Noun 1 + of + Noun 2' pattern mein verb hamesha FIRST noun ('quality') ke hisaab se lagao."
+      },
+      {
+        "id": "v-sc1-10",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "He insisted ________ reviewing the database migration script before it was pushed to production.",
+        "options": [
+          "to",
+          "for",
+          "on",
+          "at"
+        ],
+        "correctIndex": 2,
+        "solution": "The verb 'insist' is followed by the preposition 'on' + gerund ('insisted on reviewing').",
+        "hinglishSolution": "English mein 'insist' (zidd karna / zor dena) verb ke saath fixed preposition 'on' aata hai. Sentence mein 'reviewing' (V-ing) bhi isi wajah se aaya hai kyunki 'on' ek preposition hai.",
+        "trick": "Fixed pair: Insist ON + V-ing. ('insist to' ya 'insist for' galat hota hai)."
+      },
+      {
+        "id": "v-sc1-11",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Business Vocabulary",
+        "question": "Startups often fail to scale because they lack ________ to reliable working capital.",
+        "options": [
+          "admission",
+          "entrance",
+          "access",
+          "arrival"
+        ],
+        "correctIndex": 2,
+        "solution": "'Access to' uniquely means the ability or opportunity to obtain and use a resource like capital.",
+        "hinglishSolution": "Saare options 'entry' jaise lagte hain, lekin 'capital' (paisa) ke context mein building mein ghusne (entrance/admission) ki baat nahi ho rahi—use karne ki ability ki baat ho rahi hai, jiske liye sirf 'access to' word use hota hai.",
+        "trick": "Money, data, internet, tools ke saath hamesha 'access to' lagta hai (building/college ke liye entrance/admission)."
+      },
+      {
+        "id": "v-sc1-12",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Tense (Since vs For)",
+        "question": "She has been leading the cloud security initiative ________ the beginning of 2025.",
+        "options": [
+          "for",
+          "from",
+          "since",
+          "during"
+        ],
+        "correctIndex": 2,
+        "solution": "'Since' introduces a specific starting point in time, while 'for' introduces a duration.",
+        "hinglishSolution": "Sentence mein exact starting point diya hai: 'the beginning of 2025'. Jab time ka exact start point diya ho toh 'since' lagta hai. Agar duration diya hota (jaise '2 years' ya '5 months'), tab 'for' lagta.",
+        "trick": "Point of time (2025, Monday, morning) -> SINCE. Duration (2 years, 3 days) -> FOR."
+      },
+      {
+        "id": "v-sc1-13",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Preference Idiom",
+        "question": "Most junior analysts prefer automated reporting ________ compiling spreadsheets manually.",
+        "options": [
+          "than",
+          "over",
+          "to",
+          "from"
+        ],
+        "correctIndex": 2,
+        "solution": "Standard English uses 'prefer A to B' (never 'prefer A than B').",
+        "hinglishSolution": "'Prefer' ke saath hamesha 'to' lagta hai jab do cheezon ko compare karte hain. Hindi mein hum 'se zyada' bolte hain isliye log 'than' laga dete hain, jo exam mein sabse common trap hai.",
+        "trick": "Prefer A TO B. 'Prefer A than B' ya 'prefer A over B' formal grammar mein reject karo."
+      },
+      {
+        "id": "v-sc1-14",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Subject-Verb Agreement",
+        "question": "One of the modules submitted by the intern ________ a subtle boundary-condition bug.",
+        "options": [
+          "contain",
+          "contains",
+          "are containing",
+          "were containing"
+        ],
+        "correctIndex": 1,
+        "solution": "In 'one of the + plural noun', the true subject is 'one' (singular), requiring the singular verb 'contains'.",
+        "hinglishSolution": "'One of the modules' ka matlab hai 'kai modules mein se EK module'. Asli subject 'One' hai (singular), isliye plural 'modules' dekh ke 'contain' mat lagana—singular verb 'contains' (s/es wala) sahi hai.",
+        "trick": "'One of the + plural noun' -> verb hamesha SINGULAR (is / has / V+s)."
+      },
+      {
+        "id": "v-sc1-15",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "Companies struggling with slow growth should ________ themselves rather than blaming external conditions alone.",
+        "options": [
+          "condemn",
+          "accuse",
+          "examine",
+          "prosecute"
+        ],
+        "correctIndex": 2,
+        "solution": "'Examine themselves' fits logically and neutrally in a business reflection context; 'prosecute' and 'accuse' imply legal/criminal wrongdoing.",
+        "hinglishSolution": "Sentence keh raha hai ki companies ko bahar ke halaat ko blame karne ki bajay khud ko jaanchna (examine) chahiye. 'Prosecute' aur 'accuse' criminal/legal case wale heavy words hain, jo business advice ke liye fit nahi baithte.",
+        "trick": "Extreme words (prosecute, condemn) vs neutral business word (examine) -> general advice mein hamesha neutral word chuno."
+      },
+      {
+        "id": "v-sc1-16",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Articles",
+        "question": "She completed her degree from ________ university known for its strong computer science program.",
+        "options": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "correctIndex": 1,
+        "solution": "'University' begins with a consonant sound (/juː/), so the indefinite article 'a' is used.",
+        "hinglishSolution": "Article 'a' ya 'an' spelling se nahi, SOUND (awaaz) se decide hota hai. 'University' likha 'U' se hai par bolte 'Yoo-niversity' hain ('y' consonant sound). Isliye 'an' nahi, 'a' sahi hoga.",
+        "trick": "Hindi swar check trick: agar word bolne par 'a, aa, i, ee, u, oo, e, o' sound aaye -> 'an'. 'University' = 'Yu' (vyanjan) -> 'a'."
+      },
+      {
+        "id": "v-sc1-17",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Correlative Conjunctions",
+        "question": "No sooner had the presentation ended ________ the client requested a live demonstration.",
+        "options": [
+          "when",
+          "then",
+          "than",
+          "as"
+        ],
+        "correctIndex": 2,
+        "solution": "'No sooner' is always paired with 'than' (never 'when' or 'then').",
+        "hinglishSolution": "Sentence 'No sooner had...' se start hua hai. Iska fixed partner 'than' hota hai (meaning: 'jaise hi presentation khatam hui, waise hi client ne demo maanga'). 'When' ya 'then' iske saath galat hai.",
+        "trick": "No sooner -> THAN (T-H-A-N, 'then' nahi!). Hardly/Scarcely -> WHEN."
+      },
+      {
+        "id": "v-sc1-18",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Modal / Subjunctive",
+        "question": "It is essential that every new engineer ________ the code-review guidelines before submitting a pull request.",
+        "options": [
+          "reads",
+          "read",
+          "reading",
+          "has read"
+        ],
+        "correctIndex": 1,
+        "solution": "After expressions of necessity ('it is essential that'), the base subjunctive verb 'read' is used even with a singular subject.",
+        "hinglishSolution": "'It is essential that', 'It is important that', ya 'I suggest that' jaise phrases ke baad subjunctive mood lagta hai—matlab chahe subject singular ho ('every new engineer'), verb bina 's' ke base form ('read') mein aata hai.",
+        "trick": "Boss/Order phrases ('essential/vital/necessary that') + singular subject -> bina 's' wala base verb (read, go, be)."
+      },
+      {
+        "id": "v-sc1-19",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Contextual Vocabulary",
+        "question": "The documentation was written so ________ that even first-year interns understood the API flow immediately.",
+        "options": [
+          "ambiguously",
+          "lucidly",
+          "hastily",
+          "reluctantly"
+        ],
+        "correctIndex": 1,
+        "solution": "'Lucidly' means clearly and coherently, matching the outcome that interns understood it immediately.",
+        "hinglishSolution": "Hint sentence ke second half mein hai: 'even first-year interns understood immediately'. Documentation itni SAAF (clear) thi ki sab turant samajh gaye. 'Lucidly' ka matlab hota hai crystal-clear tareeke se.",
+        "trick": "Cause-effect clue: 'understood immediately' = positive & clear -> sirf 'lucidly' match karta hai."
+      },
+      {
+        "id": "v-sc1-20",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Fixed Prepositions",
+        "question": "The engineer apologised ________ the client ________ the unexpected delay in sharing the report.",
+        "options": [
+          "for, to",
+          "to, for",
+          "with, about",
+          "at, for"
+        ],
+        "correctIndex": 1,
+        "solution": "Correct collocation: 'apologise to [someone] for [something]'.",
+        "hinglishSolution": "Apologise (maafi maangna) ka fixed preposition pattern hai: kisi insaan se maafi -> 'to', kisi galti/wajah ke liye -> 'for'. Isliye 'apologised to the client for the delay' bilkul sahi hai.",
+        "trick": "Formula: Apologise TO (person) FOR (reason). Pehle insaan, phir reason."
+      }
+    ]
+  }
+}

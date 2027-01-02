@@ -1,0 +1,41 @@
+{
+  "id": "verbal-main-email-02",
+  "title": "Email Writing — Mock 2 (Client Deliverable Delay)",
+  "sectionKey": "verbal",
+  "chapter": "Main Pattern · Email Writing",
+  "chapterOrder": 3,
+  "mockNumber": 2,
+  "durationSec": 540,
+  "perItemTimed": true,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Email Writing format (540s / 9 min, 100–150 words), Drive Email Writing PDF & PrepInsta scenarios.",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-em2-01",
+        "type": "email_writing",
+        "durationSec": 540,
+        "scenario": "You are Sneha, Delivery Lead for the Payment Processing System project. The release was scheduled for the 15th of this month, but an unexpected system crash required three days of bug fixes and recovery of lost work, creating an overall delay of seven days. Inform the client, Mr. Roy, professionally.",
+        "prompt": "Write a formal email to Mr. Roy explaining the unexpected crash, the revised delivery timeline, and preventive measures so it does not recur. (100–150 words)",
+        "requiredPhrases": [
+          "Payment Processing System",
+          "system crash",
+          "recovery",
+          "overall delay",
+          "will not recur"
+        ],
+        "minWords": 100,
+        "maxWords": 150,
+        "keyPoints": [
+          "Apology & clear subject line",
+          "Original date vs revised delay",
+          "Cause & recovery status",
+          "Preventive action to avoid recurrence"
+        ],
+        "referenceSolution": "Subject: Update on Payment Processing System Delivery Schedule\n\nDear Mr. Roy,\n\nThank you for your continued patience as we finalize the Payment Processing System, originally scheduled for delivery on the 15th of this month.\n\nUnfortunately, our staging environment experienced an unexpected system crash earlier this week. Resolving the underlying bug and completing the recovery of affected modules took three working days. As a result, we are anticipating an overall delay of seven days, placing the revised release on the 22nd.\n\nAll critical payment workflows are now stable and entering final verification. To ensure this issue will not recur, we have enabled automated hourly backups and added extra pre-release checks. Please feel free to reach out if you would like a quick status walkthrough.\n\nWarm regards,\nSneha",
+        "hinglishSolution": "Client delay wale email mein kabhi blame game nahi khelna—sirf sorry/thanks for patience, clear root cause (system crash), recovery time, exact naya date (22nd), aur ek line prevention ke liye ('automated hourly backups taaki dobara na ho').",
+        "trick": "Client Delay Formula: Empathy -> Exact Reason -> New Date -> Prevention Step (trust build hota hai)."
+      }
+    ]
+  }
+}

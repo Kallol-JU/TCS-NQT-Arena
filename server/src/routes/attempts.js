@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { Attempt } from '../models.js';
-import { SECTIONS, LANGUAGES, MAX_ATTEMPTS_PER_MOCK } from '../config.js';
-import { loadMocks } from '../mocks.js';
+import { LANGUAGES, MAX_ATTEMPTS_PER_MOCK } from '../config.js';
+import { loadMocks, sectionsFor } from '../mocks.js';
 import { getAttempt, lockSection, view } from '../state.js';
 import { fail } from '../auth.js';
 
@@ -23,15 +23,15 @@ r.post('/start', async (req, res) => {
 
 r.get('/:id', async (req, res) => res.json(view(await getAttempt(req.params.id, req.userId))));
 
-function active(a, sectionIndex) {
+function active(a, mock, sectionIndex) {
   if (a.status !== 'active' || a.currentSectionIndex !== sectionIndex) fail(409, 'Section is locked');
-  return SECTIONS[sectionIndex];
+  return sectionsFor(mock)[sectionIndex];
 }
 
 r.put('/:id/answer', async (req, res) => {
   const { a, mock } = await getAttempt(req.params.id, req.userId);
   const { sectionIndex, questionId, selected = null, marked = false, text, timeSpentSec = 0 } = req.body;
-  const s = active(a, sectionIndex);
+  const s = active(a, mock, sectionIndex);
   const q = s.key !== 'coding' && mock.sections[s.key].find(item => item.id === questionId);
   if (!q) fail(400, 'Invalid question');
 
@@ -67,7 +67,7 @@ r.put('/:id/code', async (req, res) => {
   const { a, mock } = await getAttempt(req.params.id, req.userId);
   const { sectionIndex, problemId, language, source } = req.body;
   if (
-    active(a, sectionIndex).key !== 'coding' ||
+    active(a, mock, sectionIndex).key !== 'coding' ||
     !mock.sections.coding.some(p => p.id === problemId) ||
     !Object.hasOwn(LANGUAGES, language) ||
     typeof source !== 'string' ||

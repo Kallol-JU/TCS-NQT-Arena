@@ -16,6 +16,16 @@ export const SECTIONS = [
   s('coding', 2, 90 * 60),
 ];
 
+export const SECTION_CATEGORIES = [
+  { key: 'full_mock', label: 'Full Mock' },
+  { key: 'aptitude', label: 'Aptitude' },
+  { key: 'verbal', label: 'Verbal' },
+  { key: 'reasoning', label: 'Reasoning' },
+  { key: 'coding', label: 'Coding' },
+];
+
+export const SUBJECT_CATEGORIES = ['aptitude', 'verbal', 'reasoning', 'coding'];
+
 export const MCQ_SECTIONS = ['numerical', 'verbal', 'reasoning', 'advanced_qr'];
 export const TOTAL_MCQ_COUNT = 20 + 20 + 20 + 15; // 75 auto-graded MCQs
 export const TOTAL_DURATION_MIN = Math.round(SECTIONS.reduce((n, sec) => n + sec.seconds, 0) / 60); // 199 min

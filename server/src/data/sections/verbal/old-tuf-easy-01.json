@@ -1,0 +1,376 @@
+{
+  "id": "verbal-old-tuf-easy-01",
+  "title": "Classic Verbal (TUF 8 Topics) — Easy Mock 1",
+  "sectionKey": "verbal",
+  "chapter": "Old Pattern · Classic Verbal (TUF 8 Topics)",
+  "chapterOrder": 4,
+  "mockNumber": 1,
+  "durationMin": 25,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TakeUForward 8 Verbal topics (3 easy Qs/topic = 24 Qs), Drive TCS Verbal Ability_5(R), Drive vocab list, IndiaBIX style.",
+  "sections": {
+    "verbal": [
+      {
+        "id": "v-tuf-01",
+        "topic": "Word Order",
+        "question": "Word Order — Arrange the parts P, Q, R, S to form a grammatically correct sentence:\nP: to the library  Q: every evening  R: goes  S: Meera",
+        "options": [
+          "S R P Q",
+          "P Q R S",
+          "S P Q R",
+          "R S P Q"
+        ],
+        "correctIndex": 0,
+        "solution": "Standard English order (Subject + Verb + Place + Time): 'Meera (S) goes (R) to the library (P) every evening (Q)'.",
+        "hinglishSolution": "Basic English sentence order hota hai: Subject + Verb + Place + Time. Yahan Subject 'Meera' (S), Verb 'goes' (R), Place 'to the library' (P), Time 'every evening' (Q) -> SRPQ.",
+        "trick": "SVOPT Formula: Subject -> Verb -> Object -> Place -> Time. Time ('every evening') hamesha end mein rakho!"
+      },
+      {
+        "id": "v-tuf-02",
+        "topic": "Word Order",
+        "question": "Word Order — Arrange the parts P, Q, R, S to form a meaningful sentence:\nP: bought  Q: a leather brown  R: yesterday  S: he\n(Choose the most natural sequence)",
+        "options": [
+          "S P Q R",
+          "S R P Q",
+          "P S Q R",
+          "Q P S R"
+        ],
+        "correctIndex": 0,
+        "solution": "Subject + Verb + Object + Time: 'He (S) bought (P) a leather brown [bag] (Q) yesterday (R)' is the only sequence placing subject before verb and time at the end.",
+        "hinglishSolution": "Sirf options check karo: sentence hamesha Subject 'He' (S) se start hoga, aur turant baad Verb 'bought' (P) aayega. Sirf option A ('S P Q R') is rule ko follow karta hai.",
+        "trick": "First-2-letter elimination: Subject (He) + Verb (bought) = S-P. Ek hi option match karta hai!"
+      },
+      {
+        "id": "v-tuf-03",
+        "topic": "Word Order",
+        "question": "Word Order — Rearrange P, Q, R, S into a correct sentence:\nP: solved the puzzle  Q: quickly  R: the clever student  S: in five minutes",
+        "options": [
+          "P R Q S",
+          "R P Q S",
+          "Q R P S",
+          "S Q P R"
+        ],
+        "correctIndex": 1,
+        "solution": "Subject + Verb-Object + Manner + Time: 'The clever student (R) solved the puzzle (P) quickly (Q) in five minutes (S)'.",
+        "hinglishSolution": "Pehle kaam karne wala Subject ('the clever student' = R), phir action+object ('solved the puzzle' = P), phir kaise kiya ('quickly' = Q), aur last mein kab/kitne time mein ('in five minutes' = S).",
+        "trick": "Manner ('quickly') pehle, Time ('in five minutes') sabse last mein -> RPQS."
+      },
+      {
+        "id": "v-tuf-04",
+        "topic": "Sentence Ordering",
+        "question": "Sentence Ordering — Choose the logical order:\nA. First, gather all ingredients on the counter.\nB. Finally, serve the soup warm with toasted bread.\nC. Next, chop the vegetables and simmer them for twenty minutes.\nD. Making vegetable soup at home is simple if you follow three steps.",
+        "options": [
+          "D A C B",
+          "A D C B",
+          "D C A B",
+          "C A D B"
+        ],
+        "correctIndex": 0,
+        "solution": "D introduces the topic, followed by sequence markers 'First' (A), 'Next' (C), and 'Finally' (B).",
+        "hinglishSolution": "Time markers dekho: D general intro hai ('Making soup is simple...'). Uske baad 'First' (A), phir 'Next' (C), aur last mein 'Finally' (B). Sequence = D A C B.",
+        "trick": "Signal words pakdo: Intro -> First -> Next -> Finally."
+      },
+      {
+        "id": "v-tuf-05",
+        "topic": "Sentence Ordering",
+        "question": "Sentence Ordering — Choose the logical order:\nA. The provisions of the 73rd amendment were not applied to certain tribal areas in many states.\nB. Therefore, the new law protects the rights of these communities to manage local resources.\nC. In 1996, a separate act extended the Panchayat system to these areas.\nD. These communities traditionally manage forests and water reservoirs together.",
+        "options": [
+          "C D B A",
+          "B D A C",
+          "A C D B",
+          "D B C A"
+        ],
+        "correctIndex": 2,
+        "solution": "A introduces the limitation, C explains the 1996 act addressing it, D gives context about community customs, and B concludes with 'Therefore' (from Drive TCS Verbal Ability 5(R)).",
+        "hinglishSolution": "A mein problem batayi gayi hai (73rd amendment apply nahi hua). C mein solution aaya (1996 act). D mein communities ki custom batayi. B 'Therefore' ke saath concluding sentence hai. Order = A C D B.",
+        "trick": "'Therefore / Thus / Hence' wala sentence 90% cases mein LAST sentence hota hai!"
+      },
+      {
+        "id": "v-tuf-06",
+        "topic": "Sentence Ordering",
+        "question": "Sentence Ordering — Choose the logical order:\nA. As a result, public buses carry thousands of commuters faster each morning.\nB. City traffic congestion has steadily increased over the last decade.\nC. To tackle this, the municipality introduced dedicated bus lanes on major roads.\nD. Many residents previously avoided buses because of long delays.",
+        "options": [
+          "B D C A",
+          "A B C D",
+          "C D B A",
+          "D B A C"
+        ],
+        "correctIndex": 0,
+        "solution": "B states the problem, D adds why residents avoided buses, C presents the solution ('To tackle this'), and A gives the result ('As a result').",
+        "hinglishSolution": "B problem introduce karta hai (traffic badh gaya). D batata hai log bus kyun avoid karte the. C solution deta hai ('To tackle this...'). A result dikhata hai ('As a result...'). Order = B D C A.",
+        "trick": "Story flow trick: Problem (B) -> Context (D) -> Action (C) -> Result (A)."
+      },
+      {
+        "id": "v-tuf-07",
+        "topic": "Spotting Errors",
+        "question": "Spotting Errors — Identify the part containing a grammatical error:\n(A) Each of the interns / (B) have submitted / (C) their weekly report / (D) before Friday.",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctIndex": 1,
+        "solution": "'Each' is singular and requires the singular verb 'has submitted' instead of 'have submitted'.",
+        "hinglishSolution": "Subject 'Each of the interns' hai. 'Each' hamesha SINGULAR hota hai, isliye plural helping verb 'have submitted' galat hai. Sahi hoga: 'has submitted'.",
+        "trick": "Each / Every / Either / Neither = SINGULAR -> hamesha 'has/is/was' lagao."
+      },
+      {
+        "id": "v-tuf-08",
+        "topic": "Spotting Errors",
+        "question": "Spotting Errors — Identify the part containing an error:\n(A) She was a young girl / (B) very well trained in dancing / (C) and who gave much promise / (D) of a brilliant career.",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctIndex": 2,
+        "solution": "Replace 'who' with 'she' to keep clause structure parallel: '...and she gave much promise' (from Drive TCS Verbal Ability 5(R)).",
+        "hinglishSolution": "Sentence mein parallel structure toota hai: 'She was..., trained..., and who gave...' — 'and' ke baad 'who' extra/galat hai. 'who' hata kar 'she' lagao.",
+        "trick": "'and who / and which' aksar error hota hai agar pehle koi relative clause ('who/which') na ho."
+      },
+      {
+        "id": "v-tuf-09",
+        "topic": "Spotting Errors",
+        "question": "Spotting Errors — Identify the part containing an error:\n(A) Ravi did not went / (B) to the office yesterday / (C) because he had / (D) a high fever.",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctIndex": 0,
+        "solution": "After the auxiliary 'did not', use the base verb 'go', not the past tense 'went'.",
+        "hinglishSolution": "Jab sentence mein 'did' ya 'did not' aa jaye, toh main verb hamesha FIRST form (V1) mein aata hai. Yahan 'did not went' galat hai; sahi hoga 'did not go'.",
+        "trick": "Double Past Error: Did + V2 kabhi nahi hota. Did + V1 ('did not go') yaad rakho!"
+      },
+      {
+        "id": "v-tuf-10",
+        "topic": "One-Word Substitution",
+        "question": "One-Word Substitution — A person who looks at the bright side of life:",
+        "options": [
+          "Pessimist",
+          "Optimist",
+          "Cynic",
+          "Skeptic"
+        ],
+        "correctIndex": 1,
+        "solution": "An 'optimist' expects positive outcomes; a 'pessimist' expects the worst.",
+        "hinglishSolution": "Jo banda har cheez mein positive / bright side dekhta hai use 'Optimist' (aashawadi) kehte hain. 'Pessimist' (nirashawadi) iska opposite hai.",
+        "trick": "Root word trick: 'Optimum' (best) -> Optimist (positive thinker)."
+      },
+      {
+        "id": "v-tuf-11",
+        "topic": "One-Word Substitution",
+        "question": "One-Word Substitution — A speech delivered without any previous preparation:",
+        "options": [
+          "Monologue",
+          "Extempore",
+          "Dialogue",
+          "Eulogy"
+        ],
+        "correctIndex": 1,
+        "solution": "'Extempore' (or impromptu) means spoken or done without preparation.",
+        "hinglishSolution": "Bina kisi pehle tayari ke diya gaya speech 'Extempore' kehlata hai. Monologue ek hi bande ka lamba speech hota hai aur Eulogy kisi ki tareef mein bhashan.",
+        "trick": "Placement memory: College mein 'Extempore' competition = on-the-spot speech bina prep ke."
+      },
+      {
+        "id": "v-tuf-12",
+        "topic": "One-Word Substitution",
+        "question": "One-Word Substitution — One who can speak many languages fluently:",
+        "options": [
+          "Bibliophile",
+          "Polyglot",
+          "Orator",
+          "Novice"
+        ],
+        "correctIndex": 1,
+        "solution": "A 'polyglot' knows and speaks several languages. A 'bibliophile' loves books.",
+        "hinglishSolution": "'Poly' ka matlab hota hai MANY (bahut saare), aur 'glot' ka matlab tongue/language. Isliye jo bahut saari bhashayein bol sake = Polyglot.",
+        "trick": "Root trick: Poly = many + Glot = language. (Biblio = books -> Bibliophile)."
+      },
+      {
+        "id": "v-tuf-13",
+        "topic": "Sentence Correction",
+        "question": "Sentence Correction — Choose the best replacement for the quoted phrase:\nA conjunction is used to connect \"words and sentences together.\"",
+        "options": [
+          "words and sentences together.",
+          "words or sentences together.",
+          "words and sentences.",
+          "words or sentences."
+        ],
+        "correctIndex": 3,
+        "solution": "'Together' is redundant with 'connect', and 'or' accurately describes joining either words or sentences (Drive TCS Verbal Ability 5(R)).",
+        "hinglishSolution": "'Connect' ke saath 'together' likhna redundant (double meaning) hai. Aur conjunction ya toh words ko jodta hai YA sentences ko, isliye 'words or sentences.' sabse crisp aur correct hai.",
+        "trick": "Redundancy check: 'connect together' mein se 'together' hata do -> option C ya D bachta hai."
+      },
+      {
+        "id": "v-tuf-14",
+        "topic": "Sentence Correction",
+        "question": "Sentence Correction — Choose the best replacement for the quoted phrase:\nHe \"is living\" in Kolkata since 2019.",
+        "options": [
+          "is living",
+          "lives",
+          "has been living",
+          "lived"
+        ],
+        "correctIndex": 2,
+        "solution": "An action that started in the past ('since 2019') and continues now takes the present perfect continuous: 'has been living'.",
+        "hinglishSolution": "Keyword hai 'since 2019'. Jab koi kaam past mein shuru hua ho aur ABHI BHI chal raha ho, toh Present Perfect Continuous ('has been living') lagta hai, 'is living' nahi.",
+        "trick": "Since / For + time dikhe -> 'is/am/are' hatao, 'has been / have been + V-ing' lagao."
+      },
+      {
+        "id": "v-tuf-15",
+        "topic": "Sentence Correction",
+        "question": "Sentence Correction — Choose the best replacement for the quoted phrase:\nI prefer reading printed books \"than\" reading on a phone.",
+        "options": [
+          "than",
+          "to",
+          "over than",
+          "from"
+        ],
+        "correctIndex": 1,
+        "solution": "Correct idiom: 'prefer [doing X] to [doing Y]'.",
+        "hinglishSolution": "'Prefer' ke saath comparison mein kabhi 'than' nahi lagta, hamesha 'to' lagta hai. Sahi sentence: 'I prefer reading printed books TO reading on a phone.'",
+        "trick": "Always: Prefer A TO B (no 'than'!)."
+      },
+      {
+        "id": "v-tuf-16",
+        "topic": "Synonyms and Antonyms",
+        "question": "Synonyms — Choose the word closest in meaning to DILIGENT:",
+        "options": [
+          "Careless",
+          "Industrious",
+          "Reluctant",
+          "Fragile"
+        ],
+        "correctIndex": 1,
+        "solution": "'Diligent' means hard-working and careful, closest in meaning to 'industrious'.",
+        "hinglishSolution": "'Diligent' ka matlab hota hai mehnati aur dhyaan se kaam karne wala. 'Industrious' ka bhi same meaning hai (hard-working). Baaki teeno options negative ya unrelated hain.",
+        "trick": "Memory link: Diligent ~ 'Dilli se mehnat' -> Hard-working = Industrious."
+      },
+      {
+        "id": "v-tuf-17",
+        "topic": "Synonyms and Antonyms",
+        "question": "Antonyms — Choose the word opposite in meaning to INDULGE:",
+        "options": [
+          "Enjoy",
+          "Abstain",
+          "Permit",
+          "Embrace"
+        ],
+        "correctIndex": 1,
+        "solution": "'Indulge' means giving in to a desire; 'abstain' means deliberately refraining from it (Drive TCS Verbal Ability 5(R)).",
+        "hinglishSolution": "'Indulge' ka matlab hai kisi khwahish ya aadat mein beh jana / shaamil ho jana. Iska opposite hai khud ko rokna, yaani 'Abstain' (parhez karna).",
+        "trick": "Antonym check: Indulge (haan bolna) <-> Abstain (jaanbujh kar door rehna)."
+      },
+      {
+        "id": "v-tuf-18",
+        "topic": "Synonyms and Antonyms",
+        "question": "Synonyms — Choose the word closest in meaning to TRANQUIL:",
+        "options": [
+          "Noisy",
+          "Serene",
+          "Anxious",
+          "Harsh"
+        ],
+        "correctIndex": 1,
+        "solution": "'Tranquil' means calm and peaceful, matching 'serene' (from Drive TCS Verbal vocab list).",
+        "hinglishSolution": "'Tranquil' ka matlab hota hai shant aur sukoon bhara. 'Serene' ka exact meaning bhi shant/peaceful hota hai.",
+        "trick": "Vibe check: Tranquil = Serene = Peaceful (baaki teeno noisy/anxious/harsh opposite vibe dete hain)."
+      },
+      {
+        "id": "v-tuf-19",
+        "topic": "Fill in the Blanks",
+        "question": "Fill in the Blank — The train had left before we ________ the station.",
+        "options": [
+          "reach",
+          "reached",
+          "have reached",
+          "will reach"
+        ],
+        "correctIndex": 1,
+        "solution": "Pair past perfect ('had left') with simple past ('reached') for the later of two past events.",
+        "hinglishSolution": "Past ke 2 actions: pehle train chhooti ('had left' = Past Perfect), baad mein hum station pahunche (Simple Past = 'reached').",
+        "trick": "Classic Train Rule: 'Before' ke baad Simple Past (V2), aur usse pehle had + V3."
+      },
+      {
+        "id": "v-tuf-20",
+        "topic": "Fill in the Blanks",
+        "question": "Fill in the Blank — She was praised for her ________ response during the emergency.",
+        "options": [
+          "prompt",
+          "delayed",
+          "sluggish",
+          "timid"
+        ],
+        "correctIndex": 0,
+        "solution": "'Prompt' (quick and timely) is the only positive, contextually fitting choice during an emergency.",
+        "hinglishSolution": "Emergency ke dauran praise (tareef) usi response ki hogi jo tez aur time pe ho -> 'prompt'. Delayed, sluggish (sust), timid (darpok) teeno negative hain.",
+        "trick": "Tone shortcut: 'praised' = positive word chahiye -> sirf 'prompt' positive hai."
+      },
+      {
+        "id": "v-tuf-21",
+        "topic": "Fill in the Blanks",
+        "question": "Fill in the Blank — Please distribute these handbooks ________ all twelve participants.",
+        "options": [
+          "between",
+          "among",
+          "beside",
+          "against"
+        ],
+        "correctIndex": 1,
+        "solution": "Use 'among' for more than two people or items ('all twelve participants'); 'between' is normally for two.",
+        "hinglishSolution": "Yahan 12 participants ki baat ho rahi hai (2 se zyada log). Jab cheezein 2 se zyada logon mein baanti jayein toh 'among' lagta hai, aur sirf 2 ke liye 'between'.",
+        "trick": "2 log = BETWEEN. 3 ya zyada log (12) = AMONG."
+      },
+      {
+        "id": "v-tuf-22",
+        "topic": "Idioms and Phrases",
+        "question": "Idioms and Phrases — What does \"break the ice\" mean?",
+        "options": [
+          "End a friendship",
+          "Start a conversation in a tense setting",
+          "Refuse to help someone",
+          "Solve a math problem"
+        ],
+        "correctIndex": 1,
+        "solution": "'Break the ice' means easing awkwardness and initiating friendly conversation.",
+        "hinglishSolution": "'Break the ice' ka matlab hota hai kisi awkward ya chupchaap mahaul mein pehli baar friendly baat shuru karna.",
+        "trick": "Visual trick: Barf (awkward silence) tod kar baat shuru karna."
+      },
+      {
+        "id": "v-tuf-23",
+        "topic": "Idioms and Phrases",
+        "question": "Idioms and Phrases — What does \"burn the midnight oil\" mean?",
+        "options": [
+          "Waste money carelessly",
+          "Work or study late into the night",
+          "Leave a task unfinished",
+          "Argue loudly with colleagues"
+        ],
+        "correctIndex": 1,
+        "solution": "'Burn the midnight oil' means working or studying hard late at night.",
+        "hinglishSolution": "Purane zamane mein log raat ko oil lamp jala kar padhte the. Isliye 'burn the midnight oil' ka matlab hai der raat tak mehnat se padhai ya kaam karna.",
+        "trick": "Visual trick: Raat 12 baje lamp jala kar padhna = late-night hard work."
+      },
+      {
+        "id": "v-tuf-24",
+        "topic": "Idioms and Phrases",
+        "question": "Idioms and Phrases — What does \"hit the nail on the head\" mean?",
+        "options": [
+          "Make a serious mistake",
+          "Describe a problem or truth exactly",
+          "Work with heavy tools",
+          "Delay a decision"
+        ],
+        "correctIndex": 1,
+        "solution": "'Hit the nail on the head' means identifying the exact right point or cause.",
+        "hinglishSolution": "'Hit the nail on the head' ka matlab hai bilkul sahi point pakadna ya kisi problem ki exact wajah bata dena.",
+        "trick": "Visual trick: Keel ke theek sir pe maarna = 100% exact aur accurate baat bolna."
+      }
+    ]
+  }
+}
