@@ -1,6 +1,10 @@
 import mongoose from 'mongoose';
 const { Schema, model } = mongoose;
-export const User = model('User', new Schema({ username: { type: String, unique: true }, passwordHash: String }));
+export const User = model('User', new Schema({
+  username: { type: String, unique: true },
+  passwordHash: String,
+  solvedCoding: { type: [String], default: [] },
+}));
 const attempt = new Schema({
   user: { type: Schema.Types.ObjectId, ref: 'User', required: true },
   mockId: { type: String, required: true },

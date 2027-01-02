@@ -1,0 +1,2757 @@
+[
+  {
+    "id": "cod-nl-01",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Count Primes in Range [L, R]",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given two integers L and R, count how many prime numbers exist in the inclusive range [L, R]. A prime number is an integer greater than 1 with exactly two divisors: 1 and itself.",
+    "inputFormat": "Two space-separated integers L and R.",
+    "outputFormat": "Print a single integer — the count of prime numbers in [L, R].",
+    "constraints": "0 <= L <= R <= 10^6",
+    "sampleCases": [
+      {
+        "input": "10 20",
+        "output": "4"
+      },
+      {
+        "input": "1 10",
+        "output": "4"
+      }
+    ],
+    "approach": "1. Naive trial division for every number up to 10^6 is slow.\n2. Use Sieve of Eratosthenes: create a boolean array is_prime[0..R] initialized to True (set 0 and 1 to False).\n3. For each i from 2 to sqrt(R), if is_prime[i] is True, mark all multiples starting from i*i as False.\n4. Count indices from L to R where is_prime[i] is True.",
+    "hinglishSolution": "Har number ko alag-alag check karna slow hoga. Isliye Sieve of Eratosthenes use karo: 0..R tak sabko prime maan lo, phir 2 se sqrt(R) tak har prime ke multiples (i*i se start karke) ko False mark kar do. End mein L se R tak True count kar lo.",
+    "trick": "Sieve mein inner loop hamesha i*i se start karo — usse chhote multiples pehle hi mark ho chuke hote hain!",
+    "timeComplexity": "O(R log log R)",
+    "spaceComplexity": "O(R)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int L, R; cin >> L >> R;\n    if (R < 2) { cout << 0; return 0; }\n    vector<bool> isP(R + 1, true);\n    isP[0] = isP[1] = false;\n    for (int i = 2; 1LL * i * i <= R; i++)\n        if (isP[i])\n            for (int j = i * i; j <= R; j += i) isP[j] = false;\n    int cnt = 0;\n    for (int i = max(2, L); i <= R; i++) if (isP[i]) cnt++;\n    cout << cnt;\n}"
+  },
+  {
+    "id": "cod-nl-02",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Armstrong Number Check",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given a non-negative integer N, check whether it is an Armstrong (narcissistic) number. A k-digit number is Armstrong if the sum of its digits each raised to the power k equals the number itself (e.g., 153 = 1^3 + 5^3 + 3^3).",
+    "inputFormat": "A single integer N.",
+    "outputFormat": "Print YES if N is an Armstrong number, otherwise print NO.",
+    "constraints": "0 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "153",
+        "output": "YES"
+      },
+      {
+        "input": "123",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Find total digit count k = length of string representation of N.\n2. Extract each digit d using N % 10 and accumulate d^k.\n3. Compare the sum with the original N. Print YES if equal, else NO.",
+    "hinglishSolution": "Pehle count karo ki N mein kitne digits (k) hain. Phir har digit ko nikal ke uski power k add karo. Agar final sum original N ke barabar hai toh YES, warna NO.",
+    "trick": "Sirf 3 digits pe power 3 mat hardcode karo — k = number of digits dynamically nikalo taaki 9474 (4-digit) bhi pass ho!",
+    "timeComplexity": "O(k)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n; cin >> n;\n    string s = to_string(n);\n    int k = s.size();\n    long long sum = 0;\n    for (char c : s) {\n        long long d = c - '0', p = 1;\n        for (int i = 0; i < k; i++) p *= d;\n        sum += p;\n    }\n    cout << (sum == n ? \"YES\" : \"NO\");\n}"
+  },
+  {
+    "id": "cod-nl-03",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Strong (Krishnamurthy) Number",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "A Strong number is a positive integer whose sum of factorials of its digits equals the number itself (e.g., 145 = 1! + 4! + 5!). Given N, determine whether N is a Strong number.",
+    "inputFormat": "A single positive integer N.",
+    "outputFormat": "Print YES if N is a Strong number, else NO.",
+    "constraints": "1 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "145",
+        "output": "YES"
+      },
+      {
+        "input": "123",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Precompute factorials for digits 0..9 in a small array.\n2. Loop over digits of N, adding fact[digit] to sum.\n3. Compare sum == N.",
+    "hinglishSolution": "0 se 9 tak ke factorials pehle ek chhote array mein store kar lo (0!=1, 1!=1, ..., 9!=362880). Phir N ke har digit ka factorial add karke N se compare karo.",
+    "trick": "0! = 1 hota hai, isliye digit 0 ke liye 0 mat add kar dena!",
+    "timeComplexity": "O(log10 N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n; cin >> n;\n    int fact[10]; fact[0] = 1;\n    for (int i = 1; i < 10; i++) fact[i] = fact[i-1] * i;\n    long long tmp = n, sum = 0;\n    while (tmp > 0) { sum += fact[tmp % 10]; tmp /= 10; }\n    cout << (sum == n ? \"YES\" : \"NO\");\n}"
+  },
+  {
+    "id": "cod-nl-04",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Perfect, Abundant or Deficient Number",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a positive integer N, compute the sum of its proper divisors (all divisors strictly less than N). Classify N as PERFECT (sum == N), ABUNDANT (sum > N), or DEFICIENT (sum < N).",
+    "inputFormat": "A single positive integer N.",
+    "outputFormat": "Print PERFECT, ABUNDANT, or DEFICIENT.",
+    "constraints": "1 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "28",
+        "output": "PERFECT"
+      },
+      {
+        "input": "12",
+        "output": "ABUNDANT"
+      }
+    ],
+    "approach": "1. If N == 1, proper divisor sum is 0 -> DEFICIENT.\n2. Start sum = 1, loop i from 2 to sqrt(N).\n3. Whenever i divides N, add i and N/i (avoid double-counting when i == N/i).\n4. Compare sum with N.",
+    "hinglishSolution": "Proper divisors nikalne ke liye sirf sqrt(N) tak loop chalao: agar i divide kare to i aur N/i dono add karo (agar i*i == N ho toh sirf ek baar).",
+    "trick": "N = 1 edge case hai — uska proper divisor sum 0 hota hai, 1 nahi!",
+    "timeComplexity": "O(sqrt(N))",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n; cin >> n;\n    if (n == 1) { cout << \"DEFICIENT\"; return 0; }\n    long long s = 1;\n    for (long long i = 2; i * i <= n; i++) {\n        if (n % i == 0) {\n            s += i;\n            if (i != n / i) s += n / i;\n        }\n    }\n    if (s == n) cout << \"PERFECT\";\n    else if (s > n) cout << \"ABUNDANT\";\n    else cout << \"DEFICIENT\";\n}"
+  },
+  {
+    "id": "cod-nl-05",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Repeated Digit Sum (Digital Root)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 3 Slot 2",
+    "statement": "An intelligence agency encodes a message using two integers N and R. Find the sum of digits of N, repeat it R times (multiply by R), and keep summing the digits until a single digit remains. If R == 0, output 0.",
+    "inputFormat": "First line: integer N. Second line: integer R.",
+    "outputFormat": "Print the resulting single digit.",
+    "constraints": "0 <= N <= 10^18, 0 <= R <= 10^5",
+    "sampleCases": [
+      {
+        "input": "99\n3",
+        "output": "9"
+      },
+      {
+        "input": "1234\n2",
+        "output": "2"
+      }
+    ],
+    "approach": "1. If R == 0 or N == 0, return 0.\n2. Compute s = sum of digits of N * R.\n3. Use the mathematical digital root formula: 9 if s % 9 == 0 else s % 9.",
+    "hinglishSolution": "Digits ko baar-baar jodne ki zaroorat nahi! Direct modulo-9 property lagao: kisi bhi positive number ka single-digit sum (s % 9) hota hai, aur agar s % 9 == 0 ho to answer 9 hota hai.",
+    "trick": "O(1) formula after initial digit sum: 1 + (s - 1) % 9!",
+    "timeComplexity": "O(log10 N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string n; long long r;\n    cin >> n >> r;\n    long long s = 0;\n    for (char c : n) s += (c - '0');\n    s *= r;\n    if (s == 0) cout << 0;\n    else cout << 1 + (s - 1) % 9;\n}"
+  },
+  {
+    "id": "cod-nl-06",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "Product of Digits (Supermarket Price)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 2 Slot 1",
+    "statement": "A supermarket labels every item with a positive integer code N. The price of the item is the product of all digits in N. Given N, compute the price.",
+    "inputFormat": "A single non-negative integer N.",
+    "outputFormat": "Print the product of all digits of N.",
+    "constraints": "0 <= N <= 10^18",
+    "sampleCases": [
+      {
+        "input": "5244",
+        "output": "160"
+      },
+      {
+        "input": "105",
+        "output": "0"
+      }
+    ],
+    "approach": "1. Initialize prod = 1.\n2. Extract each digit d of N (or iterate characters of string N).\n3. Multiply prod *= d and print prod.",
+    "hinglishSolution": "N ko string ki tarah padh lo aur har character ko int mein convert karke product mein multiply karte jao. Agar koi digit 0 hai to answer automatically 0 ban jayega.",
+    "trick": "N = 0 case ko handle karna mat bhulna (output 0, not 1)!",
+    "timeComplexity": "O(log10 N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string n; cin >> n;\n    long long prod = 1;\n    for (char c : n) prod *= (c - '0');\n    cout << prod;\n}"
+  },
+  {
+    "id": "cod-nl-07",
+    "chapter": "1. Number Logic & Prime Numbers",
+    "chapterOrder": 1,
+    "title": "GCD & LCM of Two Numbers",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given two positive integers A and B, compute their Greatest Common Divisor (GCD / HCF) and Least Common Multiple (LCM).",
+    "inputFormat": "Two space-separated positive integers A and B.",
+    "outputFormat": "Print GCD and LCM separated by a single space.",
+    "constraints": "1 <= A, B <= 10^9",
+    "sampleCases": [
+      {
+        "input": "12 18",
+        "output": "6 36"
+      },
+      {
+        "input": "7 13",
+        "output": "1 91"
+      }
+    ],
+    "approach": "1. Compute GCD using Euclid's algorithm: while b != 0, (a, b) = (b, a % b).\n2. Compute LCM safely without overflow as (A // gcd) * B.",
+    "hinglishSolution": "Euclid's algorithm sabse fast hai: jab tak b != 0, a, b = b, a % b. LCM nikalte waqt pehle divide karo: (A / gcd) * B taaki integer overflow na ho.",
+    "trick": "C++ mein (a * b) / g overflow kar sakta hai — hamesha (a / g) * b likho!",
+    "timeComplexity": "O(log min(A,B))",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long a, b; cin >> a >> b;\n    long long g = std::gcd(a, b);\n    long long l = (a / g) * b;\n    cout << g << \" \" << l;\n}"
+  },
+  {
+    "id": "cod-bm-01",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Toggle All Bits After MSB (Binary Flip)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Sep Day 1 Slot 1",
+    "statement": "Joseph receives a positive integer N. Convert N to binary, toggle all bits starting from the most significant bit (MSB) down to the least significant bit (LSB), and print the resulting decimal integer.",
+    "inputFormat": "A single positive integer N.",
+    "outputFormat": "Print the toggled decimal value.",
+    "constraints": "1 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "10",
+        "output": "5"
+      },
+      {
+        "input": "7",
+        "output": "0"
+      }
+    ],
+    "approach": "1. Find bit length k = floor(log2(N)) + 1 (or N.bit_length()).\n2. Create a mask with k ones: mask = (1 << k) - 1.\n3. XOR N with mask: N ^ mask flips all k bits.",
+    "hinglishSolution": "N = 10 ka binary 1010 hai (4 bits). 4 ones ka mask (1111 = 15) banao aur XOR kar do: 1010 ^ 1111 = 0101 = 5!",
+    "trick": "Formula: ((1 << N.bit_length()) - 1) ^ N — bina string banaye 1 line mein solve!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    unsigned int n; cin >> n;\n    int bits = 0;\n    unsigned int tmp = n;\n    while (tmp > 0) { bits++; tmp >>= 1; }\n    unsigned int mask = (1u << bits) - 1;\n    cout << (n ^ mask);\n}"
+  },
+  {
+    "id": "cod-bm-02",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Decimal to Binary & Hexadecimal",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a non-negative integer N, convert it to its binary representation and uppercase hexadecimal representation.",
+    "inputFormat": "A single non-negative integer N.",
+    "outputFormat": "Print binary and uppercase hexadecimal separated by a single space.",
+    "constraints": "0 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "26",
+        "output": "11010 1A"
+      },
+      {
+        "input": "0",
+        "output": "0 0"
+      }
+    ],
+    "approach": "1. Use repeated division by base (2 for binary, 16 for hex) and map remainders 10..15 to A..F.\n2. Handle N == 0 explicitly returning '0'.\n3. Reverse the collected digits.",
+    "hinglishSolution": "Base conversion mein N ko 2 ya 16 se baar-baar divide karke remainder store karo, end mein reverse kar do. Python mein bin(n)[2:] aur format(n, 'X') direct kaam karte hain.",
+    "trick": "Exam mein custom base (like base 7 or base 17 — TCS sweet spot!) pooche to repeated division loop yaad rakho.",
+    "timeComplexity": "O(log N)",
+    "spaceComplexity": "O(log N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nstring toBase(unsigned int n, int base) {\n    if (n == 0) return \"0\";\n    string d = \"0123456789ABCDEF\", res;\n    while (n > 0) { res.push_back(d[n % base]); n /= base; }\n    reverse(res.begin(), res.end());\n    return res;\n}\nint main() {\n    unsigned int n; cin >> n;\n    cout << toBase(n, 2) << \" \" << toBase(n, 16);\n}"
+  },
+  {
+    "id": "cod-bm-03",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Count Set Bits (Brian Kernighan)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a non-negative integer N, count the number of 1-bits (set bits) in its binary representation.",
+    "inputFormat": "A single integer N.",
+    "outputFormat": "Print the count of set bits.",
+    "constraints": "0 <= N <= 10^18",
+    "sampleCases": [
+      {
+        "input": "29",
+        "output": "4"
+      },
+      {
+        "input": "16",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Use Brian Kernighan's trick: `n = n & (n - 1)` clears the lowest set bit.\n2. Loop until n == 0, counting iterations.",
+    "hinglishSolution": "Har bit check karne se better hai: `n = n & (n - 1)` ek step mein rightmost 1-bit hata deta hai! Jitni baar loop chale utne set bits hain.",
+    "trick": "N & (N - 1) == 0 check se Power of 2 bhi 1 line mein milta hai!",
+    "timeComplexity": "O(set bits)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    unsigned long long n; cin >> n;\n    int cnt = 0;\n    while (n > 0) { n &= (n - 1); cnt++; }\n    cout << cnt;\n}"
+  },
+  {
+    "id": "cod-bm-04",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Find the Single Unique Element (XOR)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers where every element appears exactly twice except for one element that appears only once, find and print that unique element in O(N) time and O(1) space.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the single element that appears once.",
+    "constraints": "1 <= N <= 10^5 (N is odd)",
+    "sampleCases": [
+      {
+        "input": "5\n4 1 2 1 2",
+        "output": "4"
+      },
+      {
+        "input": "3\n7 3 7",
+        "output": "3"
+      }
+    ],
+    "approach": "1. Initialize ans = 0.\n2. XOR every element into ans.\n3. Because a ^ a = 0 and a ^ 0 = a, all pairs cancel out leaving only the unique element.",
+    "hinglishSolution": "HashMap lagane se O(N) extra space jayega. XOR property lagao: same numbers ek dusre ko cancel karke 0 bana dete hain, sirf akela element bach jata hai!",
+    "trick": "a ^ a = 0 aur a ^ 0 = a — O(1) space guaranteed!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    int ans = 0, x;\n    for (int i = 0; i < n; i++) { cin >> x; ans ^= x; }\n    cout << ans;\n}"
+  },
+  {
+    "id": "cod-bm-05",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Check Power of Two & Find Missing Number",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an integer N, print YES if it is a power of two (1, 2, 4, 8, ...), else print NO.",
+    "inputFormat": "A single integer N.",
+    "outputFormat": "Print YES or NO.",
+    "constraints": "-10^9 <= N <= 10^9",
+    "sampleCases": [
+      {
+        "input": "32",
+        "output": "YES"
+      },
+      {
+        "input": "18",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. A positive integer is a power of two iff it has exactly one set bit.\n2. Check `n > 0 and (n & (n - 1)) == 0`.",
+    "hinglishSolution": "Power of 2 numbers mein binary mein sirf ek `1` hota hai (e.g., 8 = 1000). To `n > 0 && (n & (n - 1)) == 0` check kafi hai!",
+    "trick": "Hamesha `n > 0` pehle check karo kyunki 0 aur negative numbers power of 2 nahi hote!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n; cin >> n;\n    cout << (n > 0 && (n & (n - 1)) == 0 ? \"YES\" : \"NO\");\n}"
+  },
+  {
+    "id": "cod-bm-06",
+    "chapter": "2. Number Representation & Bit Manipulation",
+    "chapterOrder": 2,
+    "title": "Missing Number in 0 to N",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given N distinct integers chosen from the range [0, N], find the single missing number in O(N) time and O(1) extra space.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the missing integer.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "3\n3 0 1",
+        "output": "2"
+      },
+      {
+        "input": "5\n0 1 2 4 5",
+        "output": "3"
+      }
+    ],
+    "approach": "1. Expected sum of 0..N is N * (N + 1) // 2.\n2. Subtract the actual sum of the array elements (or XOR all indices 0..N with array values).",
+    "hinglishSolution": "Expected sum = N*(N+1)/2 nikal lo aur array ke actual sum ko minus kar do — jo bacha wohi missing number hai!",
+    "trick": "Overflow avoid karne ke liye XOR use karo: xor(0..N) ^ xor(arr).",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    int x = n;\n    for (int i = 0; i < n; i++) {\n        int v; cin >> v;\n        x ^= i ^ v;\n    }\n    cout << x;\n}"
+  },
+  {
+    "id": "cod-ar-01",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Push Empty Packets (Zeros) to End",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Sep Day 1 Slot 1",
+    "statement": "A chocolate factory packs chocolates into N packets represented as an integer array where 0 represents an empty packet. Push all empty packets (0s) to the end while keeping the relative order of non-empty packets unchanged.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the rearranged array as space-separated integers.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "8\n4 5 0 1 9 0 5 0",
+        "output": "4 5 1 9 5 0 0 0"
+      },
+      {
+        "input": "6\n6 0 1 8 0 2",
+        "output": "6 1 8 2 0 0"
+      }
+    ],
+    "approach": "1. Maintain a write pointer `pos = 0`.\n2. Traverse the array; whenever arr[i] != 0, place it at arr[pos] (or swap with arr[pos]) and increment pos.\n3. After the loop, fill remaining indices from pos to N-1 with 0.",
+    "hinglishSolution": "Two-pointer trick: ek pointer `pos` rakho jo next non-zero element ki jagah batayega. Jab bhi non-zero mile, swap kar do aur `pos++`. Order bhi preserve rahega aur O(1) space lagega!",
+    "trick": "Relative order preserve karne ke liye swap(arr[i], arr[pos]) use karo — sorting se order bigad jata hai.",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    for (int &x : a) cin >> x;\n    int pos = 0;\n    for (int i = 0; i < n; i++)\n        if (a[i] != 0) swap(a[pos++], a[i]);\n    for (int i = 0; i < n; i++) cout << a[i] << (i + 1 == n ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ar-02",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Sort Risk Severity (0, 1, 2) — Dutch Flag",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Airport security dumps N items into an array where each item has a risk severity of 0, 1, or 2. Sort the array in ascending order in O(N) time and O(1) extra space without using a built-in sort.",
+    "inputFormat": "First line: N. Second line: N space-separated integers (each 0, 1, or 2).",
+    "outputFormat": "Print the sorted array separated by spaces.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7\n2 1 0 2 1 0 0",
+        "output": "0 0 0 1 1 2 2"
+      },
+      {
+        "input": "5\n1 0 2 0 1",
+        "output": "0 0 1 1 2"
+      }
+    ],
+    "approach": "1. Dutch National Flag algorithm with 3 pointers: low = 0, mid = 0, high = N - 1.\n2. While mid <= high:\n   - If arr[mid] == 0: swap(arr[low], arr[mid]); low++; mid++\n   - If arr[mid] == 1: mid++\n   - If arr[mid] == 2: swap(arr[mid], arr[high]); high-- (do NOT increment mid!).",
+    "hinglishSolution": "Teen pointers rakho: `low` (0s ke liye), `mid` (current), `high` (2s ke liye). 0 mile toh low se swap karo, 1 mile toh mid aage badhao, 2 mile toh high se swap karo (mid ko mat badhana kyunki high se aya element check nahi hua hai!).",
+    "trick": "Single pass O(N) & O(1) space — 2 swap hone pe mid++ MAT karna!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    for (int &x : a) cin >> x;\n    int low = 0, mid = 0, high = n - 1;\n    while (mid <= high) {\n        if (a[mid] == 0) swap(a[low++], a[mid++]);\n        else if (a[mid] == 1) mid++;\n        else swap(a[mid], a[high--]);\n    }\n    for (int i = 0; i < n; i++) cout << a[i] << (i + 1 == n ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ar-03",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Count Elements Greater Than All Prior",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 2 Slot 1",
+    "statement": "Given an integer array Arr of size N, count how many elements are strictly greater than all of their prior elements. The first element is always counted.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the count.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "5\n7 4 8 2 9",
+        "output": "3"
+      },
+      {
+        "input": "5\n3 4 5 8 9",
+        "output": "5"
+      }
+    ],
+    "approach": "1. Track `max_so_far = arr[0]` and `count = 1`.\n2. For each element from index 1 to N-1, if arr[i] > max_so_far, increment count and update max_so_far = arr[i].",
+    "hinglishSolution": "Sirf ab tak ka maximum (`mx`) yaad rakho. Jab bhi current element `mx` se bada ho, count badhao aur `mx` update kar do!",
+    "trick": "Duplicate equal element count nahi hota kyunki strictly greater (`>`) bola hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long mx, x; cin >> mx;\n    int cnt = 1;\n    for (int i = 1; i < n; i++) {\n        cin >> x;\n        if (x > mx) { cnt++; mx = x; }\n    }\n    cout << cnt;\n}"
+  },
+  {
+    "id": "cod-ar-04",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Rotate Array Right by K Positions",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given an array of N integers and a non-negative integer K, rotate the array to the right by K positions in-place using O(1) extra space.",
+    "inputFormat": "First line: N and K. Second line: N space-separated integers.",
+    "outputFormat": "Print the rotated array separated by spaces.",
+    "constraints": "1 <= N <= 10^5, 0 <= K <= 10^9",
+    "sampleCases": [
+      {
+        "input": "5 2\n1 2 3 4 5",
+        "output": "4 5 1 2 3"
+      },
+      {
+        "input": "4 4\n10 20 30 40",
+        "output": "10 20 30 40"
+      }
+    ],
+    "approach": "1. Reduce K = K % N (important when K >= N).\n2. Reverse entire array [0..N-1].\n3. Reverse first K elements [0..K-1].\n4. Reverse remaining elements [K..N-1].",
+    "hinglishSolution": "3-step reversal trick lagao: poora array reverse karo, phir first K reverse karo, phir baaki N-K reverse karo! K >= N ke liye pehle `K = K % N` karna zaroori hai.",
+    "trick": "Right rotate = reverse(all), reverse(0..k-1), reverse(k..n-1). Left rotate = reverse(0..k-1), reverse(k..n-1), reverse(all)!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long k; cin >> n >> k;\n    vector<int> a(n);\n    for (int &x : a) cin >> x;\n    k %= n;\n    reverse(a.begin(), a.end());\n    reverse(a.begin(), a.begin() + k);\n    reverse(a.begin() + k, a.end());\n    for (int i = 0; i < n; i++) cout << a[i] << (i + 1 == n ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ar-05",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Equilibrium Index of an Array",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers, find the first 0-based index `i` such that the sum of elements strictly to its left equals the sum of elements strictly to its right. If none exists, print -1.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the first equilibrium index, or -1.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7\n-7 1 5 2 -4 3 0",
+        "output": "3"
+      },
+      {
+        "input": "3\n1 2 3",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Compute total_sum of the array.\n2. Maintain left_sum = 0.\n3. For each index i: right_sum = total_sum - left_sum - arr[i]. If left_sum == right_sum, return i.\n4. Update left_sum += arr[i].",
+    "hinglishSolution": "Har index pe left aur right loop chalana O(N^2) hoga. Pehle `total` nikal lo; har step pe `right = total - left - a[i]` hota hai! Ek hi loop mein solve.",
+    "trick": "Negative numbers allowed hain, isliye two-pointer fail hoga — Prefix/Total sum trick hi use karo!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<long long> a(n);\n    long long total = 0;\n    for (auto &x : a) { cin >> x; total += x; }\n    long long left = 0;\n    int ans = -1;\n    for (int i = 0; i < n; i++) {\n        if (left == total - left - a[i]) { ans = i; break; }\n        left += a[i];\n    }\n    cout << ans;\n}"
+  },
+  {
+    "id": "cod-ar-06",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Leaders in an Array",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "An element in an array is a Leader if it is greater than or equal to all elements to its right. Print all leaders in their original left-to-right order.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print all leaders separated by spaces in left-to-right order.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n16 17 4 3 5 2",
+        "output": "17 5 2"
+      },
+      {
+        "input": "5\n1 2 3 4 0",
+        "output": "4 0"
+      }
+    ],
+    "approach": "1. Traverse the array from right to left keeping `max_right`.\n2. Whenever arr[i] >= max_right, record it as a leader and update max_right.\n3. Reverse the collected list before printing.",
+    "hinglishSolution": "Right se left walk karo aur `max_right` maintain karo. Jo bhi element `max_right` se bada ya barabar ho wo leader hai! End mein reverse karke print kar do.",
+    "trick": "Last element hamesha leader hota hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<long long> a(n), res;\n    for (auto &x : a) cin >> x;\n    long long mx = LLONG_MIN;\n    for (int i = n - 1; i >= 0; i--) {\n        if (a[i] >= mx) { res.push_back(a[i]); mx = a[i]; }\n    }\n    reverse(res.begin(), res.end());\n    for (int i = 0; i < (int)res.size(); i++) cout << res[i] << (i + 1 == (int)res.size() ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ar-07",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Second Smallest & Second Largest",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers, find the second smallest and second largest DISTINCT elements in a single pass. If either doesn't exist, print -1.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print second_smallest and second_largest separated by a space.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n1 2 4 7 7 5",
+        "output": "2 5"
+      },
+      {
+        "input": "3\n5 5 5",
+        "output": "-1 -1"
+      }
+    ],
+    "approach": "1. Track four variables: s1, s2 (min, second min) and l1, l2 (max, second max).\n2. For each x:\n   - Update s1, s2 carefully using `x < s1` and `s1 < x < s2`.\n   - Update l1, l2 carefully using `x > l1` and `l1 > x > l2`.\n3. Return -1 if s2 or l2 was never updated.",
+    "hinglishSolution": "Sorting se O(N log N) lagta hai. Single pass mein `s1, s2` aur `l1, l2` update karo. `x != s1` aur `x != l1` zaroor check karo taaki duplicates ignore hon!",
+    "trick": "Duplicates hone pe naive sort ka `a[1]` aur `a[n-2]` galat answer deta hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long s1 = LLONG_MAX, s2 = LLONG_MAX, l1 = LLONG_MIN, l2 = LLONG_MIN;\n    for (int i = 0; i < n; i++) {\n        long long x; cin >> x;\n        if (x < s1) { s2 = s1; s1 = x; }\n        else if (x > s1 && x < s2) s2 = x;\n        if (x > l1) { l2 = l1; l1 = x; }\n        else if (x < l1 && x > l2) l2 = x;\n    }\n    cout << (s2 == LLONG_MAX ? -1 : s2) << \" \" << (l2 == LLONG_MIN ? -1 : l2);\n}"
+  },
+  {
+    "id": "cod-ar-08",
+    "chapter": "3. Arrays & Rearrangement",
+    "chapterOrder": 3,
+    "title": "Symmetric Pairs in Array",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N pairs (a, b), find all symmetric pairs — i.e., if both (a, b) and (b, a) appear in the input (with a != b), output the pair (a, b) when (b, a) is encountered.",
+    "inputFormat": "First line: N. Next N lines: two integers a and b.",
+    "outputFormat": "Print each found pair as `a b` on its own line (in order of detection), or NONE if none exist.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "5\n1 2\n2 1\n3 4\n4 5\n5 4",
+        "output": "1 2\n4 5"
+      },
+      {
+        "input": "2\n1 2\n3 4",
+        "output": "NONE"
+      }
+    ],
+    "approach": "1. Use a HashMap `seen` storing `first -> second`.\n2. When reading (a, b), check if `b` is in `seen` and `seen[b] == a`.\n3. If yes, record `(b, a)`; else store `seen[a] = b`.",
+    "hinglishSolution": "Har pair (a, b) ko map mein daalne se pehle check karo ki kya uska ulta (b, a) pehle se map mein hai! Agar hai to match mil gaya — O(N) time mein!",
+    "trick": "Direct HashMap lookup avoids O(N^2) nested loops!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    unordered_map<int, int> mp;\n    bool found = false;\n    for (int i = 0; i < n; i++) {\n        int a, b; cin >> a >> b;\n        if (mp.count(b) && mp[b] == a) {\n            cout << b << \" \" << a << \"\\n\";\n            found = true;\n        } else mp[a] = b;\n    }\n    if (!found) cout << \"NONE\";\n}"
+  },
+  {
+    "id": "cod-fh-01",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "First Odd-Occurring Balloon Color",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "At a fun fair, N balloons of various color codes (single characters) are lined up. Find the FIRST color (by order of first appearance) that appears an odd number of times. If all appear an even number of times, print `All are even`.",
+    "inputFormat": "First line: N. Second line: N space-separated color tokens.",
+    "outputFormat": "Print the first odd-occurring color token, or `All are even`.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7\nr g b b g y y",
+        "output": "r"
+      },
+      {
+        "input": "4\na b a b",
+        "output": "All are even"
+      }
+    ],
+    "approach": "1. Count frequencies of all tokens in a HashMap (or Counter).\n2. Traverse the ORIGINAL array left to right and return the first token with `freq[token] % 2 == 1`.",
+    "hinglishSolution": "Frequency map banao aur phir original array pe left-to-right loop chalao — jo pehla token odd count wala mile wohi answer hai! (Case-sensitive dhyan rakhna agar bola ho.)",
+    "trick": "Map ki keys ki order pe rely mat karo — hamesha original array ko scan karo!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<string> a(n);\n    unordered_map<string, int> mp;\n    for (int i = 0; i < n; i++) { cin >> a[i]; mp[a[i]]++; }\n    for (auto &s : a) {\n        if (mp[s] % 2 == 1) { cout << s; return 0; }\n    }\n    cout << \"All are even\";\n}"
+  },
+  {
+    "id": "cod-fh-02",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "Two Sum (Target Pair Indices)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers and a target sum T, find the 0-based indices of the two distinct elements whose sum equals T. If no such pair exists, print -1.",
+    "inputFormat": "First line: N and T. Second line: N space-separated integers.",
+    "outputFormat": "Print the two indices `i j` (i < j), or -1.",
+    "constraints": "2 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4 9\n2 7 11 15",
+        "output": "0 1"
+      },
+      {
+        "input": "3 10\n1 2 3",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Maintain a HashMap `pos` mapping value -> index.\n2. For each index i and value x, check if `T - x` is in `pos`.\n3. If yes, print `pos[T - x]` and `i` immediately; else store `pos[x] = i`.",
+    "hinglishSolution": "Brute force O(N^2) mat lagao! Har element `x` ke liye `need = T - x` map mein check karo. Mil gaya to wahi indices answer hain!",
+    "trick": "Map mein insert karne se PEHLE check karo, taaki same element khud ke saath pair na ho!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long t; cin >> n >> t;\n    unordered_map<long long, int> mp;\n    for (int i = 0; i < n; i++) {\n        long long x; cin >> x;\n        if (mp.count(t - x)) { cout << mp[t - x] << \" \" << i; return 0; }\n        mp[x] = i;\n    }\n    cout << -1;\n}"
+  },
+  {
+    "id": "cod-fh-03",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "Majority Element (> N/2) — Boyer-Moore",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers, find the element that appears strictly more than N/2 times. If no such majority element exists, print -1. Solve in O(N) time and O(1) space.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the majority element or -1.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7\n2 2 1 1 1 2 2",
+        "output": "2"
+      },
+      {
+        "input": "4\n1 2 3 4",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Boyer-Moore Voting Algorithm: keep `cand` and `count = 0`.\n2. If count == 0, set cand = x. Increment count if x == cand, else decrement.\n3. Verify in a second pass that `cand` actually appears > N/2 times.",
+    "hinglishSolution": "Har element apna vote deta hai: same element count++, alag element count--. Majority element > N/2 baar hota hai, to end mein hamesha wohi bachega! Phir 2nd pass se verify zaroor karo.",
+    "trick": "Verification pass kabhi mat bhoolna jab question guarantee na kare ki majority exists!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    for (int &x : a) cin >> x;\n    int cand = 0, cnt = 0;\n    for (int x : a) {\n        if (cnt == 0) cand = x;\n        cnt += (x == cand ? 1 : -1);\n    }\n    int freq = count(a.begin(), a.end(), cand);\n    cout << (freq > n / 2 ? cand : -1);\n}"
+  },
+  {
+    "id": "cod-fh-04",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an unsorted array of N integers, find the length of the longest sequence of consecutive integers (e.g., [1, 2, 3, 4]) in O(N) average time.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the maximum consecutive sequence length.",
+    "constraints": "0 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n100 4 200 1 3 2",
+        "output": "4"
+      },
+      {
+        "input": "5\n10 5 12 3 55",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Put all numbers into a HashSet `s`.\n2. Only start counting from `x` if `x - 1` is NOT in `s` (meaning `x` is the start of a sequence).\n3. Increment `cur = x + 1` while in `s`, tracking best length.",
+    "hinglishSolution": "Sort karne se O(N log N) lagta hai. HashSet banao aur SIRF unhi numbers se streak count karo jinka `x - 1` set mein nahi hai! Isse har number max 2 baar visit hota hai → O(N).",
+    "trick": "Start-of-sequence check `if x - 1 not in s` hi O(N) time ki key hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    unordered_set<int> s;\n    for (int i = 0; i < n; i++) { int x; cin >> x; s.insert(x); }\n    int best = 0;\n    for (int x : s) {\n        if (!s.count(x - 1)) {\n            int cur = x;\n            while (s.count(cur)) cur++;\n            best = max(best, cur - x);\n        }\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-fh-05",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "First Non-Repeating Element in Array",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given an array of N integers, find the first element that occurs only once in the array. If every element repeats, print -1.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the first non-repeating element, or -1.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n9 4 9 6 7 4",
+        "output": "6"
+      },
+      {
+        "input": "4\n1 1 2 2",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Build frequency map of all elements.\n2. Scan original array left to right and return the first element with frequency 1.",
+    "hinglishSolution": "Pehle sabka count HashMap mein bhar lo, phir array ko left se scan karke pehla `freq == 1` wala element return kar do.",
+    "trick": "Same 2-pass pattern string ke first non-repeating char pe bhi lagta hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    unordered_map<int, int> mp;\n    for (int &x : a) { cin >> x; mp[x]++; }\n    for (int x : a) if (mp[x] == 1) { cout << x; return 0; }\n    cout << -1;\n}"
+  },
+  {
+    "id": "cod-fh-06",
+    "chapter": "4. Frequency Counting & Hashing",
+    "chapterOrder": 4,
+    "title": "Count Distinct Elements in Every Window K",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers and window size K, print the count of distinct elements in every contiguous subarray of size K.",
+    "inputFormat": "First line: N and K. Second line: N space-separated integers.",
+    "outputFormat": "Print N - K + 1 space-separated counts.",
+    "constraints": "1 <= K <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7 4\n1 2 1 3 4 2 3",
+        "output": "3 4 4 3"
+      },
+      {
+        "input": "4 2\n4 4 4 4",
+        "output": "1 1 1"
+      }
+    ],
+    "approach": "1. Maintain a frequency map for the current window of size K.\n2. Slide window right: add `arr[i]` and decrement `arr[i - K]`.\n3. Delete key from map when its count drops to 0 so `len(map)` is exact distinct count.",
+    "hinglishSolution": "Window slide karte waqt naya element add karo aur purana element minus karo. Jab kisi key ka count 0 ho jaye to usko map se DELETE kar do — tab `len(map)` seedha distinct count dega!",
+    "trick": "Delete key on count == 0 is the trick that keeps every step O(1)!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(K)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, k; cin >> n >> k;\n    vector<int> a(n);\n    for (int &x : a) cin >> x;\n    unordered_map<int, int> mp;\n    for (int i = 0; i < n; i++) {\n        mp[a[i]]++;\n        if (i >= k) {\n            if (--mp[a[i - k]] == 0) mp.erase(a[i - k]);\n        }\n        if (i >= k - 1) cout << mp.size() << (i + 1 == n ? \"\" : \" \");\n    }\n}"
+  },
+  {
+    "id": "cod-st-01",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Valid String (# and * Balance)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given a string consisting only of '*' and '#', return `count('*') - count('#')`. Positive means more '*', negative means more '#', and 0 means balanced.",
+    "inputFormat": "A single string S containing '*' and '#'.",
+    "outputFormat": "Print the integer difference count('*') - count('#').",
+    "constraints": "1 <= |S| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "###***",
+        "output": "0"
+      },
+      {
+        "input": "***##",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Count occurrences of '*' and '#'.\n2. Output stars - hashes.",
+    "hinglishSolution": "Simple frequency difference problem: `*` pe +1 aur `#` pe -1 karo, final value answer hai!",
+    "trick": "TCS NQT ka most repeated warmup coding problem!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    int diff = 0;\n    for (char c : s) diff += (c == '*' ? 1 : -1);\n    cout << diff;\n}"
+  },
+  {
+    "id": "cod-st-02",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Check Valid Anagram",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given two lowercase strings S and T, check whether T is an anagram of S (same characters with exact same frequencies).",
+    "inputFormat": "Two lines (or two space-separated tokens): S and T.",
+    "outputFormat": "Print YES if anagram, otherwise NO.",
+    "constraints": "1 <= |S|, |T| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "anagram nagaram",
+        "output": "YES"
+      },
+      {
+        "input": "rat car",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. If lengths differ, print NO immediately.\n2. Use a 26-element count array: increment for S[i], decrement for T[i].\n3. Return YES iff all counts are 0.",
+    "hinglishSolution": "Sorting se O(N log N) lagta hai. 26 size ka frequency array banao: S ke liye +1, T ke liye -1. End mein sab 0 hain toh YES!",
+    "trick": "Array[26] O(N) time and O(1) space — fastest possible!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s, t; cin >> s >> t;\n    if (s.size() != t.size()) { cout << \"NO\"; return 0; }\n    int cnt[26] = {0};\n    for (size_t i = 0; i < s.size(); i++) {\n        cnt[s[i] - 'a']++;\n        cnt[t[i] - 'a']--;\n    }\n    for (int x : cnt) if (x != 0) { cout << \"NO\"; return 0; }\n    cout << \"YES\";\n}"
+  },
+  {
+    "id": "cod-st-03",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a string S, find and print the longest palindromic substring. If multiple substrings tie for maximum length, return the earliest one.",
+    "inputFormat": "A single string S.",
+    "outputFormat": "Print the longest palindromic substring.",
+    "constraints": "1 <= |S| <= 2000",
+    "sampleCases": [
+      {
+        "input": "babad",
+        "output": "bab"
+      },
+      {
+        "input": "cbbd",
+        "output": "bb"
+      }
+    ],
+    "approach": "1. For every index `i`, expand around two centers:\n   - Odd-length palindrome: `(i, i)`\n   - Even-length palindrome: `(i, i + 1)`\n2. Track the longest `(start, length)` found so far (update only on strictly greater length to preserve earliest).",
+    "hinglishSolution": "DP table banana confusing lagta hai. Expand-around-center lagao: har character ko center maan ke left aur right spread karo — ek baar odd `(i, i)` aur ek baar even `(i, i+1)`. O(1) space mein clean solve!",
+    "trick": "Don't forget EVEN length center `(i, i+1)` like `'cbbd' -> 'bb'`!",
+    "timeComplexity": "O(N^2)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    int n = s.size(), bestL = 0, bestLen = 1;\n    auto expand = [&](int l, int r) {\n        while (l >= 0 && r < n && s[l] == s[r]) {\n            if (r - l + 1 > bestLen) { bestL = l; bestLen = r - l + 1; }\n            l--; r++;\n        }\n    };\n    for (int i = 0; i < n; i++) { expand(i, i); expand(i, i + 1); }\n    cout << s.substr(bestL, bestLen);\n}"
+  },
+  {
+    "id": "cod-st-04",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Caesar Cipher Encryption",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Encrypt a given string by shifting uppercase letters A-Z, lowercase letters a-z, and digits 0-9 forward by key K (wrapping around). Non-alphanumeric characters remain unchanged. If K < 0, print `INVALID INPUT`.",
+    "inputFormat": "First line: string S. Second line: integer key K.",
+    "outputFormat": "Print the encrypted string or `INVALID INPUT`.",
+    "constraints": "1 <= |S| <= 10^4",
+    "sampleCases": [
+      {
+        "input": "All-convoYs-9-be:Alert1.\n4",
+        "output": "Epp-gsrzsCw-3-fi:Epivx5."
+      },
+      {
+        "input": "Hello\n-1",
+        "output": "INVALID INPUT"
+      }
+    ],
+    "approach": "1. If K < 0, print INVALID INPUT.\n2. For each char:\n   - 'a'..'z': `chr((ord(c)-97+k)%26 + 97)`\n   - 'A'..'Z': `chr((ord(c)-65+k)%26 + 65)`\n   - '0'..'9': `chr((ord(c)-48+k)%10 + 48)`\n   - Otherwise keep char unchanged.",
+    "hinglishSolution": "Teeno ranges ka alag wrap-around hota hai: lowercase & uppercase mein `% 26`, aur digits mein `% 10`! Special symbols ko touch mat karna.",
+    "trick": "Digits modulo 10 aur letters modulo 26 — yeh TCS ka favourite classic question hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; getline(cin, s);\n    int k; cin >> k;\n    if (k < 0) { cout << \"INVALID INPUT\"; return 0; }\n    for (char &c : s) {\n        if (c >= 'a' && c <= 'z') c = (c - 'a' + k) % 26 + 'a';\n        else if (c >= 'A' && c <= 'Z') c = (c - 'A' + k) % 26 + 'A';\n        else if (c >= '0' && c <= '9') c = (c - '0' + k) % 10 + '0';\n    }\n    cout << s;\n}"
+  },
+  {
+    "id": "cod-st-05",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Run-Length String Compression",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Compress a string by replacing consecutive repeated characters with the character followed by its count (e.g., `aaabbc` -> `a3b2c1`).",
+    "inputFormat": "A single string S.",
+    "outputFormat": "Print the compressed string.",
+    "constraints": "1 <= |S| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "aaabbc",
+        "output": "a3b2c1"
+      },
+      {
+        "input": "abcd",
+        "output": "a1b1c1d1"
+      }
+    ],
+    "approach": "1. Walk the string counting consecutive identical characters.\n2. When the character changes (or string ends), append `char + str(count)` to result.",
+    "hinglishSolution": "Adjacent characters compare karte jao: same ho toh count++, alag ho toh pichhla char + count output mein jod do. Last group ko loop ke baad append karna mat bhoolna!",
+    "trick": "Use list join in Python instead of repeated string concatenation (`+=`) for O(N) time!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    string out;\n    int cnt = 1;\n    for (size_t i = 1; i <= s.size(); i++) {\n        if (i < s.size() && s[i] == s[i - 1]) cnt++;\n        else { out += s[i - 1]; out += to_string(cnt); cnt = 1; }\n    }\n    cout << out;\n}"
+  },
+  {
+    "id": "cod-st-06",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Reverse Words in a Sentence",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a sentence containing extra leading, trailing, or multiple spaces between words, reverse the order of words and output them separated by a single space.",
+    "inputFormat": "A single line string S.",
+    "outputFormat": "Print the words in reversed order separated by single spaces.",
+    "constraints": "1 <= |S| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "  the sky   is blue  ",
+        "output": "blue is sky the"
+      },
+      {
+        "input": "hello world",
+        "output": "world hello"
+      }
+    ],
+    "approach": "1. Split string by whitespace (ignoring empty tokens).\n2. Reverse the list of words and join with a single space.",
+    "hinglishSolution": "Split with no arguments (`s.split()`) automatically saari extra spaces trim kar deta hai. Reverse karo aur single space se join kar do!",
+    "trick": "C++ mein `stringstream ss(s); while (ss >> word)` sabse clean तरीका hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string line, w; getline(cin, line);\n    stringstream ss(line);\n    vector<string> words;\n    while (ss >> w) words.push_back(w);\n    for (int i = (int)words.size() - 1; i >= 0; i--) {\n        cout << words[i] << (i == 0 ? \"\" : \" \");\n    }\n}"
+  },
+  {
+    "id": "cod-st-07",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Check Subsequence",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given two strings S and T, determine whether S is a subsequence of T (all characters of S appear in T in the same relative order, not necessarily contiguously).",
+    "inputFormat": "Two space-separated strings S and T.",
+    "outputFormat": "Print YES if S is a subsequence of T, else NO.",
+    "constraints": "1 <= |S|, |T| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "abc ahbgdc",
+        "output": "YES"
+      },
+      {
+        "input": "axc ahbgdc",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Two pointers: `i = 0` on S, `j = 0` on T.\n2. Whenever S[i] == T[j], advance `i`.\n3. Always advance `j`. Return YES iff `i == len(S)`.",
+    "hinglishSolution": "Do pointers rakho: `i` S pe, `j` T pe. Match mile toh `i++`, warna sirf `j++`. End mein agar `i == len(S)` hai to Poori S mil gayi → YES!",
+    "trick": "O(N) greedy matching — always take earliest matching char in T!",
+    "timeComplexity": "O(|T|)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s, t; cin >> s >> t;\n    size_t i = 0;\n    for (char c : t) if (i < s.size() && s[i] == c) i++;\n    cout << (i == s.size() ? \"YES\" : \"NO\");\n}"
+  },
+  {
+    "id": "cod-st-08",
+    "chapter": "5. Strings & Text Processing",
+    "chapterOrder": 5,
+    "title": "Isomorphic Strings Check",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Two strings S and T are isomorphic if characters in S can be replaced one-to-one (bijectively) to get T while preserving order. Check whether S and T are isomorphic.",
+    "inputFormat": "Two space-separated strings S and T.",
+    "outputFormat": "Print YES if isomorphic, else NO.",
+    "constraints": "1 <= |S|, |T| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "egg add",
+        "output": "YES"
+      },
+      {
+        "input": "foo bar",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Maintain TWO maps: `s_to_t` and `t_to_s`.\n2. For each pair (a, b): if `a` maps to something else OR `b` is already mapped from something else, return NO.\n3. Store both mappings.",
+    "hinglishSolution": "Sirf ek side map karne se `'ab'` aur `'aa'` galat pass ho jayenge! Dono side map rakho: `a -> b` AND `b -> a` (bijection).",
+    "trick": "Two-way HashMap check guarantees no two chars map to the same target!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s, t; cin >> s >> t;\n    if (s.size() != t.size()) { cout << \"NO\"; return 0; }\n    unordered_map<char, char> m1, m2;\n    for (size_t i = 0; i < s.size(); i++) {\n        char a = s[i], b = t[i];\n        if ((m1.count(a) && m1[a] != b) || (m2.count(b) && m2[b] != a)) {\n            cout << \"NO\"; return 0;\n        }\n        m1[a] = b; m2[b] = a;\n    }\n    cout << \"YES\";\n}"
+  },
+  {
+    "id": "cod-bs-01",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "First & Last Occurrence in Sorted Array",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a sorted array of N integers and a target X, find the first and last 0-based index of X using binary search. If X is not present, print `-1 -1`.",
+    "inputFormat": "First line: N and X. Second line: N sorted integers.",
+    "outputFormat": "Print `first last` indices, or `-1 -1`.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6 8\n5 7 7 8 8 10",
+        "output": "3 4"
+      },
+      {
+        "input": "5 6\n5 7 7 8 10",
+        "output": "-1 -1"
+      }
+    ],
+    "approach": "1. Use `lower_bound(X)` to find the first index where arr[i] >= X.\n2. Use `upper_bound(X) - 1` to find the last index where arr[i] <= X.\n3. Verify first <= last and arr[first] == X.",
+    "hinglishSolution": "Do binary search chalao: pehla `lower_bound` (first >= X), dusra `upper_bound - 1` (last <= X). Agar element nahi hai to `-1 -1` print karo!",
+    "trick": "bisect_left / bisect_right in Python, lower_bound / upper_bound in C++!",
+    "timeComplexity": "O(log N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, x; cin >> n >> x;\n    vector<int> a(n);\n    for (int &v : a) cin >> v;\n    int l = lower_bound(a.begin(), a.end(), x) - a.begin();\n    int r = upper_bound(a.begin(), a.end(), x) - a.begin() - 1;\n    if (l <= r) cout << l << \" \" << r;\n    else cout << \"-1 -1\";\n}"
+  },
+  {
+    "id": "cod-bs-02",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "A strictly increasing sorted array was rotated at some pivot. Given the rotated array and a target X, return the 0-based index of X in O(log N) time, or -1 if not found.",
+    "inputFormat": "First line: N and X. Second line: N space-separated integers.",
+    "outputFormat": "Print the index of X, or -1.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "7 0\n4 5 6 7 0 1 2",
+        "output": "4"
+      },
+      {
+        "input": "7 3\n4 5 6 7 0 1 2",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. At every binary search step, at least ONE half (`[l..mid]` or `[mid..r]`) is guaranteed to be sorted.\n2. Check which half is sorted (`a[l] <= a[mid]`).\n3. Check if X lies inside that sorted half; if yes, narrow into it, else search the other half.",
+    "hinglishSolution": "Rotated array mein ek half hamesha sorted hota hai! Pehle check karo kaunsa half sorted hai (`a[l] <= a[mid]`), phir check karo target us sorted range mein hai ya nahi.",
+    "trick": "Key check: `if a[l] <= a[mid]` → left half sorted; else right half sorted!",
+    "timeComplexity": "O(log N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, target; cin >> n >> target;\n    vector<int> a(n);\n    for (int &v : a) cin >> v;\n    int l = 0, r = n - 1, ans = -1;\n    while (l <= r) {\n        int mid = l + (r - l) / 2;\n        if (a[mid] == target) { ans = mid; break; }\n        if (a[l] <= a[mid]) {\n            if (a[l] <= target && target < a[mid]) r = mid - 1;\n            else l = mid + 1;\n        } else {\n            if (a[mid] < target && target <= a[r]) l = mid + 1;\n            else r = mid - 1;\n        }\n    }\n    cout << ans;\n}"
+  },
+  {
+    "id": "cod-bs-03",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "Find Peak Element (O(log N))",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "A peak element is strictly greater than its neighbors. Given an array of N integers (no two adjacent elements equal), find and print the 0-based index of ANY peak element.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the index of a peak element.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4\n1 2 3 1",
+        "output": "2"
+      },
+      {
+        "input": "5\n1 2 1 3 5",
+        "output": "4"
+      }
+    ],
+    "approach": "1. Binary search with `l = 0, r = n - 1`.\n2. If `a[mid] < a[mid + 1]`, a peak must exist on the right (`l = mid + 1`).\n3. Else a peak exists at `mid` or on the left (`r = mid`).",
+    "hinglishSolution": "Jis side slope upar ja rahi ho (`a[mid] < a[mid+1]`), us side peak guaranteed hai! Binary search se O(log N) mein mil jata hai.",
+    "trick": "Condition `while l < r` with `r = mid` prevents out-of-bounds on `mid + 1`!",
+    "timeComplexity": "O(log N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    for (int &v : a) cin >> v;\n    int l = 0, r = n - 1;\n    while (l < r) {\n        int mid = l + (r - l) / 2;\n        if (a[mid] < a[mid + 1]) l = mid + 1;\n        else r = mid;\n    }\n    cout << l;\n}"
+  },
+  {
+    "id": "cod-bs-04",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "Koko Eating Bananas (BS on Answer)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "There are N piles of bananas and H hours. Each hour Koko chooses one pile and eats up to K bananas. Find the minimum integer eating speed K so all bananas are finished within H hours.",
+    "inputFormat": "First line: N and H. Second line: N pile sizes.",
+    "outputFormat": "Print the minimum integer speed K.",
+    "constraints": "1 <= N <= 10^4, N <= H <= 10^9",
+    "sampleCases": [
+      {
+        "input": "4 8\n3 6 7 11",
+        "output": "4"
+      },
+      {
+        "input": "5 5\n30 11 23 4 20",
+        "output": "30"
+      }
+    ],
+    "approach": "1. Search space for K is `[1, max(piles)]`.\n2. Feasibility check `canFinish(k)`: sum of `ceil(p / k)` <= H.\n3. Binary search the smallest K where `canFinish(k)` is True.",
+    "hinglishSolution": "Classic 'Binary Search on Answer' pattern! K ka range 1 se max(piles) hai. Har mid speed pe total hours count karo `(p + k - 1) // k`. Agar <= H hai to aur chhota K try karo!",
+    "trick": "Integer ceil division: `(p + k - 1) // k` — never use floats for ceil!",
+    "timeComplexity": "O(N log maxP)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long h; cin >> n >> h;\n    vector<long long> p(n);\n    long long r = 0;\n    for (auto &x : p) { cin >> x; r = max(r, x); }\n    long long l = 1;\n    while (l < r) {\n        long long mid = l + (r - l) / 2, hrs = 0;\n        for (auto x : p) hrs += (x + mid - 1) / mid;\n        if (hrs <= h) r = mid;\n        else l = mid + 1;\n    }\n    cout << l;\n}"
+  },
+  {
+    "id": "cod-bs-05",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "Ship Packages Within D Days (BS on Answer)",
+    "difficulty": "Hard",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "You have N packages with given weights on a conveyor belt in order. Ship all packages within D days using the minimum possible ship capacity.",
+    "inputFormat": "First line: N and D. Second line: N package weights.",
+    "outputFormat": "Print the minimum ship capacity.",
+    "constraints": "1 <= D <= N <= 5*10^4",
+    "sampleCases": [
+      {
+        "input": "10 5\n1 2 3 4 5 6 7 8 9 10",
+        "output": "15"
+      },
+      {
+        "input": "6 3\n3 2 2 4 1 4",
+        "output": "6"
+      }
+    ],
+    "approach": "1. Minimum capacity `l = max(weights)`, maximum `r = sum(weights)`.\n2. Greedy check: count days needed to ship packages sequentially with capacity `cap`.\n3. Binary search for smallest `cap` requiring <= D days.",
+    "hinglishSolution": "Same Book Allocation / Painter's Partition pattern! `low = max(arr)`, `high = sum(arr)`. Har `mid` capacity pe check karo kitne din lagenge — agar <= D hai to capacity aur kam karo!",
+    "trick": "Book Allocation, Ship Packages & Painter Partition teeno ka exact same 10-line code hai!",
+    "timeComplexity": "O(N log sumW)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, d; cin >> n >> d;\n    vector<long long> w(n);\n    long long l = 0, r = 0;\n    for (auto &x : w) { cin >> x; l = max(l, x); r += x; }\n    while (l < r) {\n        long long mid = l + (r - l) / 2, cur = 0;\n        int days = 1;\n        for (auto x : w) {\n            if (cur + x > mid) { days++; cur = 0; }\n            cur += x;\n        }\n        if (days <= d) r = mid;\n        else l = mid + 1;\n    }\n    cout << l;\n}"
+  },
+  {
+    "id": "cod-bs-06",
+    "chapter": "6. Sorting & Binary Search",
+    "chapterOrder": 6,
+    "title": "Merge Overlapping Intervals",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N closed intervals `[start, end]`, merge all overlapping intervals and print the resulting disjoint intervals sorted by start time.",
+    "inputFormat": "First line: N. Next N lines: two integers `start end`.",
+    "outputFormat": "Print each merged interval as `start end` on a new line.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4\n1 3\n2 6\n8 10\n15 18",
+        "output": "1 6\n8 10\n15 18"
+      },
+      {
+        "input": "2\n1 4\n4 5",
+        "output": "1 5"
+      }
+    ],
+    "approach": "1. Sort intervals by start time.\n2. Initialize merged list with the first interval.\n3. For each interval (s, e): if `s <= merged[-1][1]`, merge by updating end = max(end, e); else append new interval.",
+    "hinglishSolution": "Intervals ko start time ke hisaab se sort karo. Phir agar agla start pichhle end se `<=` hai to overlap hua → end ko `max(old_end, new_end)` kar do!",
+    "trick": "Sort + 1 pass sweep — `s <= last_end` handles touching intervals like [1,4] & [4,5]!",
+    "timeComplexity": "O(N log N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<pair<int, int>> iv(n), res;\n    for (auto &p : iv) cin >> p.first >> p.second;\n    sort(iv.begin(), iv.end());\n    for (auto &p : iv) {\n        if (res.empty() || p.first > res.back().second) res.push_back(p);\n        else res.back().second = max(res.back().second, p.second);\n    }\n    for (auto &p : res) cout << p.first << \" \" << p.second << \"\\n\";\n}"
+  },
+  {
+    "id": "cod-sw-01",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Aqua Curtains (Max 'a' in Chunk L)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 3 Slot 2",
+    "statement": "Curtains are represented as a string of `'a'` (aqua) and `'b'` (black). They are packed into sequential boxes of size L (the last box may have fewer than L curtains). Find the maximum number of `'a'` curtains in any box.",
+    "inputFormat": "First line: string S. Second line: integer L.",
+    "outputFormat": "Print the maximum count of `'a'` in any chunk of size L.",
+    "constraints": "1 <= |S| <= 10^5, 1 <= L <= |S|",
+    "sampleCases": [
+      {
+        "input": "bbbaaababa\n3",
+        "output": "3"
+      },
+      {
+        "input": "abbbaabbb\n5",
+        "output": "2"
+      }
+    ],
+    "approach": "1. Iterate through string S in steps of L: `S[i : i + L]`.\n2. Count `'a'` in each chunk and take the maximum.",
+    "hinglishSolution": "Notice yeh **fixed non-overlapping chunks** hain (sliding window nahi!). `range(0, len(s), L)` loop chala ke har chunk mein `'a'` count karo aur max lo!",
+    "trick": "TCS statement dhyan se padhna: chunking vs sliding window dono alag hote hain!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; int L; cin >> s >> L;\n    int best = 0;\n    for (int i = 0; i < (int)s.size(); i += L) {\n        int cnt = 0;\n        for (int j = i; j < min((int)s.size(), i + L); j++)\n            if (s[j] == 'a') cnt++;\n        best = max(best, cnt);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-sw-02",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Subarray Sum Equals K (Prefix + Map)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TCS NQT PYQ & TUF",
+    "statement": "Given an array of N integers (can contain negative numbers and zeros) and an integer K, count the total number of contiguous subarrays whose sum equals K.",
+    "inputFormat": "First line: N and K. Second line: N space-separated integers.",
+    "outputFormat": "Print the total count of subarrays with sum K.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "5 3\n1 2 3 -2 5",
+        "output": "4"
+      },
+      {
+        "input": "3 2\n1 1 1",
+        "output": "2"
+      }
+    ],
+    "approach": "1. Maintain running prefix sum `pref = 0` and HashMap `seen = {0: 1}`.\n2. For each element x: `pref += x`; add `seen[pref - K]` to answer.\n3. Increment `seen[pref] += 1`.",
+    "hinglishSolution": "Negative numbers hone pe sliding window fail ho jata hai! Isliye Prefix Sum + HashMap lagao: `pref - K` pehle jitni baar aaya hai, utne naye valid subarrays milenge! `seen[0] = 1` start mein rakhna zaroori hai.",
+    "trick": "TCS Digital/Prime ka TOP 3 most asked coding question!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long k; cin >> n >> k;\n    unordered_map<long long, long long> mp;\n    mp[0] = 1;\n    long long pref = 0, ans = 0;\n    for (int i = 0; i < n; i++) {\n        long long x; cin >> x;\n        pref += x;\n        if (mp.count(pref - k)) ans += mp[pref - k];\n        mp[pref]++;\n    }\n    cout << ans;\n}"
+  },
+  {
+    "id": "cod-sw-03",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Kadane's Algorithm (Max Subarray Sum)",
+    "difficulty": "Easy",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers (including negatives), find the maximum possible sum of a non-empty contiguous subarray.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the maximum subarray sum.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "output": "6"
+      },
+      {
+        "input": "3\n-5 -2 -9",
+        "output": "-2"
+      }
+    ],
+    "approach": "1. Initialize `cur = best = arr[0]`.\n2. For each subsequent element x: `cur = max(x, cur + x)` and `best = max(best, cur)`.",
+    "hinglishSolution": "Har step pe decide karo: pichhle sum mein `x` jodon ya naya subarray `x` se start karun (`max(x, cur + x)`). All-negative array ke liye `best = arr[0]` se initialize karo, 0 se nahi!",
+    "trick": "All-negative edge case: never initialize `best = 0`!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long cur, best, x;\n    cin >> cur; best = cur;\n    for (int i = 1; i < n; i++) {\n        cin >> x;\n        cur = max(x, cur + x);\n        best = max(best, cur);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-sw-04",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Longest Substring Without Repeats",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a string S, find the length of the longest substring without any repeating characters.",
+    "inputFormat": "A single string S.",
+    "outputFormat": "Print the maximum length.",
+    "constraints": "0 <= |S| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "abcabcbb",
+        "output": "3"
+      },
+      {
+        "input": "bbbbb",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Sliding window with `left = 0` and HashMap `last` storing each char's most recent index.\n2. For each index `r`, if `S[r]` seen at index `>= left`, jump `left = last[S[r]] + 1`.\n3. Update `last[S[r]] = r` and `best = max(best, r - left + 1)`.",
+    "hinglishSolution": "Jab bhi koi character duplicate mile inside current window, `left` pointer ko seedha uski purani position ke `+1` pe jump kar do!",
+    "trick": "`if last[c] >= left: left = last[c] + 1` — never move `left` backward!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(min(N, alphabet))",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    vector<int> last(256, -1);\n    int l = 0, best = 0;\n    for (int r = 0; r < (int)s.size(); r++) {\n        unsigned char c = s[r];\n        if (last[c] >= l) l = last[c] + 1;\n        last[c] = r;\n        best = max(best, r - l + 1);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-sw-05",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Max Sum Subarray of Size K",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers and an integer K, find the maximum sum of any contiguous subarray of length K.",
+    "inputFormat": "First line: N and K. Second line: N space-separated integers.",
+    "outputFormat": "Print the maximum sum.",
+    "constraints": "1 <= K <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6 3\n2 1 5 1 3 2",
+        "output": "9"
+      },
+      {
+        "input": "5 2\n2 3 4 1 5",
+        "output": "7"
+      }
+    ],
+    "approach": "1. Compute sum of first K elements.\n2. Slide window by adding `arr[i]` and subtracting `arr[i - K]`, tracking maximum.",
+    "hinglishSolution": "Window aage khiskao: right wala add karo, left wala minus karo. Har step pe max update karo — O(N)!",
+    "trick": "Fixed-size window ka sabse basic template!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, k; cin >> n >> k;\n    vector<long long> a(n);\n    for (auto &x : a) cin >> x;\n    long long cur = 0;\n    for (int i = 0; i < k; i++) cur += a[i];\n    long long best = cur;\n    for (int i = k; i < n; i++) {\n        cur += a[i] - a[i - k];\n        best = max(best, cur);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-sw-06",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Smallest Subarray With Sum >= Target",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N positive integers and a positive integer S, find the minimal length of a contiguous subarray whose sum is >= S. If none exists, print 0.",
+    "inputFormat": "First line: N and S. Second line: N positive integers.",
+    "outputFormat": "Print the minimal length, or 0.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6 7\n2 3 1 2 4 3",
+        "output": "2"
+      },
+      {
+        "input": "3 11\n1 1 1",
+        "output": "0"
+      }
+    ],
+    "approach": "1. Because all numbers are positive, expand right pointer adding to `cur`.\n2. While `cur >= S`, update `best = min(best, r - l + 1)` and shrink `left`.",
+    "hinglishSolution": "Positive numbers hain isliye variable-size sliding window chalega! Jab tak sum >= S hai, window ko left se chhota karke min length record karo.",
+    "trick": "Variable window shrink loop runs at most N times total → O(N)!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long s; cin >> n >> s;\n    vector<long long> a(n);\n    for (auto &x : a) cin >> x;\n    int l = 0, best = n + 1;\n    long long cur = 0;\n    for (int r = 0; r < n; r++) {\n        cur += a[r];\n        while (cur >= s) {\n            best = min(best, r - l + 1);\n            cur -= a[l++];\n        }\n    }\n    cout << (best == n + 1 ? 0 : best);\n}"
+  },
+  {
+    "id": "cod-sw-07",
+    "chapter": "7. Prefix Sums & Sliding Windows",
+    "chapterOrder": 7,
+    "title": "Longest Subarray With Sum K (With Negatives)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers (positives, zeros, negatives allowed) and target K, find the length of the longest contiguous subarray whose sum equals K.",
+    "inputFormat": "First line: N and K. Second line: N space-separated integers.",
+    "outputFormat": "Print the maximum subarray length (0 if none exists).",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6 15\n10 5 2 7 1 9",
+        "output": "4"
+      },
+      {
+        "input": "4 0\n1 -1 5 -5",
+        "output": "4"
+      }
+    ],
+    "approach": "1. Store the FIRST occurrence index of each prefix sum in HashMap `first` (`first[0] = -1`).\n2. At index `i`, if `pref - K` is in `first`, update `best = max(best, i - first[pref - K])`.\n3. Only store `first[pref] = i` if `pref` is NOT already in `first`!",
+    "hinglishSolution": "Count ke liye frequency store karte hain, aur **longest length** ke liye prefix sum ka **FIRST index** store karte hain (kyunki jitna pehle milega, utna lamba subarray banega!).",
+    "trick": "Only insert `if pref not in first:` so earlier index is never overwritten!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; long long k; cin >> n >> k;\n    unordered_map<long long, int> first;\n    first[0] = -1;\n    long long pref = 0; int best = 0;\n    for (int i = 0; i < n; i++) {\n        long long x; cin >> x;\n        pref += x;\n        if (first.count(pref - k)) best = max(best, i - first[pref - k]);\n        if (!first.count(pref)) first[pref] = i;\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-mx-01",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Row With Maximum 1s (Parking Lot PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A parking lot is represented as an R x C binary matrix where 0 means empty and 1 means full. Find the 1-based index of the row with the maximum number of full spaces (1s). In case of a tie, print the smallest row index.",
+    "inputFormat": "First line: R and C. Next R lines: C integers (0 or 1).",
+    "outputFormat": "Print the 1-based row index with the most 1s.",
+    "constraints": "1 <= R, C <= 1000",
+    "sampleCases": [
+      {
+        "input": "3 3\n0 1 0\n1 1 0\n1 1 1",
+        "output": "3"
+      },
+      {
+        "input": "3 4\n0 0 1 1\n1 1 1 0\n0 1 1 1",
+        "output": "2"
+      }
+    ],
+    "approach": "1. For each row, count the number of 1s.\n2. Track `best_row` and `best_cnt`, updating strictly when `cnt > best_cnt`.",
+    "hinglishSolution": "Har row mein 1s count karo aur jab count pichhle max se STRICTLY bada ho to row index (1-based) update kar do!",
+    "trick": "Agar har row sorted ho to top-right se staircase walk O(R + C) mein answer de deta hai!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    int bestRow = 1, bestCnt = -1;\n    for (int i = 1; i <= r; i++) {\n        int cnt = 0, x;\n        for (int j = 0; j < c; j++) { cin >> x; cnt += x; }\n        if (cnt > bestCnt) { bestCnt = cnt; bestRow = i; }\n    }\n    cout << bestRow;\n}"
+  },
+  {
+    "id": "cod-mx-02",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Spiral Matrix Traversal",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an R x C integer matrix, print all its elements in clockwise spiral order starting from the top-left corner.",
+    "inputFormat": "First line: R and C. Next R lines: C integers.",
+    "outputFormat": "Print all elements in spiral order separated by spaces.",
+    "constraints": "1 <= R, C <= 500",
+    "sampleCases": [
+      {
+        "input": "3 3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "1 2 3 6 9 8 7 4 5"
+      },
+      {
+        "input": "2 3\n1 2 3\n4 5 6",
+        "output": "1 2 3 6 5 4"
+      }
+    ],
+    "approach": "1. Maintain four boundaries: top, bottom, left, right.\n2. Traverse top row (left..right), right col (top..bottom), bottom row (right..left, if top <= bottom), left col (bottom..top, if left <= right).\n3. Shrink the corresponding boundary after each pass.",
+    "hinglishSolution": "Chaar boundaries rakho: `top, bottom, left, right`. Char direction mein ghumo aur har baar boundary ek step andar kheench lo. Bottom/left chalane se pehle `top <= bottom` aur `left <= right` check zaroor karo!",
+    "trick": "Rectangular matrix (R != C) ke duplicate avoid karne ke liye `if top <= bottom` & `if left <= right` must hai!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    vector<vector<int>> m(r, vector<int>(c));\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++) cin >> m[i][j];\n    int top = 0, bot = r - 1, left = 0, right = c - 1;\n    vector<int> out;\n    while (top <= bot && left <= right) {\n        for (int j = left; j <= right; j++) out.push_back(m[top][j]);\n        top++;\n        for (int i = top; i <= bot; i++) out.push_back(m[i][right]);\n        right--;\n        if (top <= bot) { for (int j = right; j >= left; j--) out.push_back(m[bot][j]); bot--; }\n        if (left <= right) { for (int i = bot; i >= top; i--) out.push_back(m[i][left]); left++; }\n    }\n    for (size_t i = 0; i < out.size(); i++) cout << out[i] << (i + 1 == out.size() ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-mx-03",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Rotate Square Matrix 90° Clockwise",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an N x N matrix, rotate it 90 degrees clockwise in-place and print the resulting matrix.",
+    "inputFormat": "First line: N. Next N lines: N integers.",
+    "outputFormat": "Print the rotated N x N matrix.",
+    "constraints": "1 <= N <= 500",
+    "sampleCases": [
+      {
+        "input": "3\n1 2 3\n4 5 6\n7 8 9",
+        "output": "7 4 1\n8 5 2\n9 6 3"
+      },
+      {
+        "input": "2\n1 2\n3 4",
+        "output": "3 1\n4 2"
+      }
+    ],
+    "approach": "1. Transpose the matrix in-place (`swap(mat[i][j], mat[j][i])` for `j > i`).\n2. Reverse each row.",
+    "hinglishSolution": "2-step magic formula: pehle matrix ko **Transpose** karo (`i, j` swap karo), phir har **row ko reverse** kar do! Seedha 90° clockwise ghoom jayega.",
+    "trick": "90° Clockwise = Transpose + Reverse Rows. 90° Anti-clockwise = Transpose + Reverse Cols!",
+    "timeComplexity": "O(N^2)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<vector<int>> m(n, vector<int>(n));\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < n; j++) cin >> m[i][j];\n    for (int i = 0; i < n; i++)\n        for (int j = i + 1; j < n; j++) swap(m[i][j], m[j][i]);\n    for (int i = 0; i < n; i++) {\n        reverse(m[i].begin(), m[i].end());\n        for (int j = 0; j < n; j++) cout << m[i][j] << (j + 1 == n ? \"\" : \" \");\n        cout << \"\\n\";\n    }\n}"
+  },
+  {
+    "id": "cod-mx-04",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Absolute Diagonal Difference",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given an N x N square matrix, calculate the absolute difference between the sum of its primary diagonal and its secondary diagonal.",
+    "inputFormat": "First line: N. Next N lines: N integers.",
+    "outputFormat": "Print the absolute difference.",
+    "constraints": "1 <= N <= 500",
+    "sampleCases": [
+      {
+        "input": "3\n11 2 4\n4 5 6\n10 8 -12",
+        "output": "15"
+      },
+      {
+        "input": "2\n1 2\n3 4",
+        "output": "0"
+      }
+    ],
+    "approach": "1. Primary diagonal index: `(i, i)`.\n2. Secondary diagonal index: `(i, N - 1 - i)`.\n3. Accumulate both sums in one loop and print `abs(d1 - d2)`.",
+    "hinglishSolution": "Single loop chalao `i = 0..N-1`: primary mein `m[i][i]` aur secondary mein `m[i][N-1-i]` add karo, end mein `abs(d1 - d2)` print karo!",
+    "trick": "Center element odd N mein dono mein add hota hai, aur difference mein cancel ho jata hai!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long d1 = 0, d2 = 0;\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++) {\n            long long x; cin >> x;\n            if (i == j) d1 += x;\n            if (i + j == n - 1) d2 += x;\n        }\n    }\n    cout << llabs(d1 - d2);\n}"
+  },
+  {
+    "id": "cod-mx-05",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Set Matrix Zeroes",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an R x C matrix, if an element is 0, set its entire row and entire column to 0.",
+    "inputFormat": "First line: R and C. Next R lines: C integers.",
+    "outputFormat": "Print the modified matrix.",
+    "constraints": "1 <= R, C <= 500",
+    "sampleCases": [
+      {
+        "input": "3 3\n1 1 1\n1 0 1\n1 1 1",
+        "output": "1 0 1\n0 0 0\n1 0 1"
+      },
+      {
+        "input": "2 3\n0 1 2\n3 4 5",
+        "output": "0 0 0\n0 4 5"
+      }
+    ],
+    "approach": "1. First record which rows and columns contain a 0 using two sets/arrays `rows`, `cols`.\n2. In a second pass, set `mat[i][j] = 0` if `rows[i]` or `cols[j]` is marked.",
+    "hinglishSolution": "Agar same pass mein 0 mark kar doge to baad mein poora matrix 0 ho jayega! Isliye pehle `zero_rows` aur `zero_cols` mark karo, phir 2nd pass mein 0 set karo.",
+    "trick": "O(1) space follow-up: matrix ki 1st row aur 1st col ko markers ki tarah use karo!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(R + C)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    vector<vector<int>> m(r, vector<int>(c));\n    vector<bool> zr(r, false), zc(c, false);\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++) {\n            cin >> m[i][j];\n            if (m[i][j] == 0) zr[i] = zc[j] = true;\n        }\n    for (int i = 0; i < r; i++) {\n        for (int j = 0; j < c; j++) {\n            cout << ((zr[i] || zc[j]) ? 0 : m[i][j]) << (j + 1 == c ? \"\" : \" \");\n        }\n        cout << \"\\n\";\n    }\n}"
+  },
+  {
+    "id": "cod-mx-06",
+    "chapter": "8. Matrices & 2D Grids",
+    "chapterOrder": 8,
+    "title": "Search in Row & Column Sorted Matrix",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an R x C matrix where every row is sorted left-to-right and every column is sorted top-to-bottom, find if target X exists. Print its 0-based coordinates `row col`, or `-1`.",
+    "inputFormat": "First line: R, C, X. Next R lines: C integers.",
+    "outputFormat": "Print `row col` or `-1`.",
+    "constraints": "1 <= R, C <= 1000",
+    "sampleCases": [
+      {
+        "input": "3 3 5\n1 4 7\n2 5 8\n3 6 9",
+        "output": "1 1"
+      },
+      {
+        "input": "2 2 10\n1 2\n3 4",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Start at top-right corner `(i = 0, j = C - 1)`.\n2. If `mat[i][j] == X`, return `(i, j)`.\n3. If `mat[i][j] > X`, move left (`j--`); else move down (`i++`).",
+    "hinglishSolution": "Top-right corner se start karo! Agar current value X se badi hai to poori column reject (`j--`), chhoti hai to poori row reject (`i++`). Staircase walk sirf O(R + C) mein answer de deta hai!",
+    "trick": "Top-left se ambiguity hoti hai — hamesha top-right ya bottom-left se start karo!",
+    "timeComplexity": "O(R + C)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c, x; cin >> r >> c >> x;\n    vector<vector<int>> m(r, vector<int>(c));\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++) cin >> m[i][j];\n    int i = 0, j = c - 1;\n    while (i < r && j >= 0) {\n        if (m[i][j] == x) { cout << i << \" \" << j; return 0; }\n        else if (m[i][j] > x) j--;\n        else i++;\n    }\n    cout << -1;\n}"
+  },
+  {
+    "id": "cod-sc-01",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Automobile Two- & Four-Wheelers (PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "An automobile company manufactures both two-wheelers (TW) and four-wheelers (FW). Given total vehicles V and total wheels W, find the number of TW and FW. Print `INVALID INPUT` if no valid non-negative integer solution exists (W < 2, W % 2 != 0, V >= W, TW < 0, or FW < 0).",
+    "inputFormat": "First line: V. Second line: W.",
+    "outputFormat": "Print `TW=<tw> FW=<fw>` or `INVALID INPUT`.",
+    "constraints": "0 <= V, W <= 10^9",
+    "sampleCases": [
+      {
+        "input": "200\n540",
+        "output": "TW=130 FW=70"
+      },
+      {
+        "input": "200\n541",
+        "output": "INVALID INPUT"
+      }
+    ],
+    "approach": "1. Equations: TW + FW = V and 2*TW + 4*FW = W.\n2. Solving: FW = (W - 2*V) / 2, TW = V - FW.\n3. Check validity: W % 2 == 0, FW >= 0, TW >= 0, and V >= 0.",
+    "hinglishSolution": "Direct algebra: `FW = (W - 2*V) // 2` aur `TW = V - FW`. Check kar lo ki W even hai aur TW, FW dono >= 0 hain!",
+    "trick": "TCS NQT ka all-time classic story problem — edge cases `W odd` aur `W < 2*V` ya `W > 4*V` handle karo!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long v, w; cin >> v >> w;\n    if (v < 0 || w % 2 != 0 || w < 2 * v || w > 4 * v) {\n        cout << \"INVALID INPUT\";\n    } else {\n        long long fw = (w - 2 * v) / 2;\n        long long tw = v - fw;\n        cout << \"TW=\" << tw << \" FW=\" << fw;\n    }\n}"
+  },
+  {
+    "id": "cod-sc-02",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Odd-Even Fine Collection (PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 3 Slot 2",
+    "statement": "Pollution rules allow only even-numbered cars on even dates and odd-numbered cars on odd dates. Given N car registration last digits, date D, and fine X per violating car, compute total fine collected.",
+    "inputFormat": "First line: N. Second line: N digits. Third line: D and X.",
+    "outputFormat": "Print the total fine amount.",
+    "constraints": "1 <= N <= 10^5, 1 <= D <= 31",
+    "sampleCases": [
+      {
+        "input": "4\n5 2 3 7\n12 200",
+        "output": "600"
+      },
+      {
+        "input": "5\n2 4 6 8 1\n13 100",
+        "output": "400"
+      }
+    ],
+    "approach": "1. Count cars whose parity differs from D's parity: `(car % 2) != (D % 2)`.\n2. Total fine = violations * X.",
+    "hinglishSolution": "Agar date D even hai to odd cars fine hongi, agar D odd hai to even cars fine hongi. Simply `car % 2 != D % 2` count karke X se multiply kar do!",
+    "trick": "One-line parity check avoids separate if/else blocks!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n);\n    for (int &v : a) cin >> v;\n    int d; long long x; cin >> d >> x;\n    long long viol = 0;\n    for (int v : a) if ((v % 2) != (d % 2)) viol++;\n    cout << viol * x;\n}"
+  },
+  {
+    "id": "cod-sc-03",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Monkeys Left on the Tree (PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "There are N monkeys on a tree. Each monkey eats either K bananas or J peanuts before climbing down. Given total bananas M and peanuts P, print how many monkeys remain on the tree (or `INVALID INPUT` if N < 0, K <= 0, J <= 0, M < 0, or P < 0). If a leftover portion exists (M % K > 0 or P % J > 0), one additional monkey eats it and climbs down.",
+    "inputFormat": "Five space-separated integers: N K J M P.",
+    "outputFormat": "Print the number of monkeys left on the tree (minimum 0), or `INVALID INPUT`.",
+    "constraints": "0 <= N, M, P <= 10^9",
+    "sampleCases": [
+      {
+        "input": "20 2 3 12 12",
+        "output": "10"
+      },
+      {
+        "input": "10 3 2 10 5",
+        "output": "3"
+      }
+    ],
+    "approach": "1. Validate inputs (K > 0, J > 0, N >= 0, M >= 0, P >= 0).\n2. Monkeys eating bananas = ceil(M / K) = `(M + K - 1) // K`.\n3. Monkeys eating peanuts = ceil(P / J) = `(P + J - 1) // J`.\n4. Remaining = max(0, N - ate_b - ate_p).",
+    "hinglishSolution": "Kitne monkeys bananas khayenge = `ceil(M/K)`, kitne peanuts = `ceil(P/J)`. Note: if both have remainders, dhyan rakho ki TCS PYQ mein usually remaining fruits ko alag-alag monkeys khate hain ya max 0 clamp karte hain.",
+    "trick": "Check `K <= 0 or J <= 0` first to avoid ZeroDivisionError!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n, k, j, m, p; cin >> n >> k >> j >> m >> p;\n    if (n < 0 || k <= 0 || j <= 0 || m < 0 || p < 0) {\n        cout << \"INVALID INPUT\";\n    } else {\n        long long ate = (m + k - 1) / k + (p + j - 1) / j;\n        cout << max(0LL, n - ate);\n    }\n}"
+  },
+  {
+    "id": "cod-sc-04",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Circular Seating Ways (2*(N-1)! PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ Day 3 Slot 2",
+    "statement": "An international round-table conference hosts N members, where the President and Prime Minister must ALWAYS sit next to each other. Calculate the total number of distinct circular seating arrangements.",
+    "inputFormat": "A single integer N (N >= 2).",
+    "outputFormat": "Print the number of ways `2 * (N - 1)!`.",
+    "constraints": "2 <= N <= 20",
+    "sampleCases": [
+      {
+        "input": "4",
+        "output": "12"
+      },
+      {
+        "input": "10",
+        "output": "725760"
+      }
+    ],
+    "approach": "1. Treat the President & PM as 1 combined block -> total `N - 1` units in a circle.\n2. Circular arrangements of `N - 1` units = `(N - 2)!`.\n3. Wait — verify PYQ example: N=4 -> 12 = 2 * 3! = 2 * (4-1)!, N=10 -> 725760 = 2 * 9!.\n4. Note: TCS PYQ Day 3 Slot 2 explicitly defined formula `2 * (N - 1)!` (treating N members + PM/Pres locked out of N total = N-1 units with 2! internal swap).",
+    "hinglishSolution": "TCS NQT Day 3 Slot 2 PYQ ka exact formula `2 * (N - 1)!` hai: N=4 pe `2 * 3! = 12` aur N=10 pe `2 * 9! = 725760`!",
+    "trick": "Use 64-bit integer (`long long`) in C++ because `2 * 19!` fits in `unsigned long long`!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    unsigned long long f = 1;\n    for (int i = 2; i <= n - 1; i++) f *= i;\n    cout << 2ULL * f;\n}"
+  },
+  {
+    "id": "cod-sc-05",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Electricity Bill Slab Calculator",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Compute electricity bill for U units consumed:\n- First 100 units: Rs 3/unit\n- Next 200 units (101-300): Rs 5/unit\n- Above 300 units: Rs 8/unit\nIf total exceeds Rs 1500, apply a 10% surcharge. If U < 0, print `INVALID INPUT`.",
+    "inputFormat": "A single integer U.",
+    "outputFormat": "Print the final bill formatted to 2 decimal places.",
+    "constraints": "-100 <= U <= 10^6",
+    "sampleCases": [
+      {
+        "input": "250",
+        "output": "1050.00"
+      },
+      {
+        "input": "350",
+        "output": "1870.00"
+      }
+    ],
+    "approach": "1. Validate U >= 0.\n2. Calculate slab by slab:\n   - `min(U, 100) * 3`\n   - `max(0, min(U - 100, 200)) * 5`\n   - `max(0, U - 300) * 8`\n3. If bill > 1500, multiply by 1.10.",
+    "hinglishSolution": "Slab questions mein har slab ko alag se add karo using `min/max` — if-else nesting bugs avoid ho jate hain!",
+    "trick": "Hamesha check karo ki surcharge base bill pe lagna hai ya strictly `> 1500` pe!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long u; cin >> u;\n    if (u < 0) { cout << \"INVALID INPUT\"; return 0; }\n    double bill = min(u, 100LL) * 3.0;\n    bill += max(0LL, min(u - 100, 200LL)) * 5.0;\n    bill += max(0LL, u - 300) * 8.0;\n    if (bill > 1500.0) bill *= 1.10;\n    cout << fixed << setprecision(2) << bill;\n}"
+  },
+  {
+    "id": "cod-sc-06",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Sweet Seventeen (Base-17 to Decimal)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given a number represented in Base-17 (digits 0–9 and A–G / a–g where A=10, B=11, ..., G=16), convert it to its equivalent decimal (Base-10) integer.",
+    "inputFormat": "A single string S representing a valid Base-17 number.",
+    "outputFormat": "Print the decimal integer value.",
+    "constraints": "1 <= |S| <= 10",
+    "sampleCases": [
+      {
+        "input": "23GF",
+        "output": "10980"
+      },
+      {
+        "input": "1A",
+        "output": "27"
+      }
+    ],
+    "approach": "1. Initialize `ans = 0`.\n2. For each character `c` (convert to uppercase): map `'0'..'9'` to `0..9`, `'A'..'G'` to `10..16`.\n3. Update `ans = ans * 17 + val`.",
+    "hinglishSolution": "Har step pe `ans = ans * 17 + digit_val` karte jao! Lowercase aur uppercase dono handle karne ke liye `toupper(c)` use karo.",
+    "trick": "Yeh formula (`ans = ans * base + d`) kisi bhi base (2, 7, 16, 17) pe kaam karta hai!",
+    "timeComplexity": "O(|S|)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    long long ans = 0;\n    for (char c : s) {\n        c = toupper(c);\n        int val = isdigit(c) ? (c - '0') : (c - 'A' + 10);\n        ans = ans * 17 + val;\n    }\n    cout << ans;\n}"
+  },
+  {
+    "id": "cod-sc-07",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "A Sober Walk (Spiral Robot Coordinates)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A man starts at (0, 0) and walks in a repeating direction cycle:\n- Step 1: Right (+10)\n- Step 2: Up (+20)\n- Step 3: Left (-30)\n- Step 4: Down (-40)\n- Step 5: Right (+50)\nEach step increases distance by 10. Given N steps, print his final coordinates `x y`.",
+    "inputFormat": "A single integer N.",
+    "outputFormat": "Print final `x y` separated by a space.",
+    "constraints": "0 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "3",
+        "output": "-20 20"
+      },
+      {
+        "input": "5",
+        "output": "30 -20"
+      }
+    ],
+    "approach": "1. Use direction cycle arrays `dx = {1, 0, -1, 0}`, `dy = {0, 1, 0, -1}`.\n2. For step `i = 1..N`: `dist = i * 10`, `dir = (i - 1) % 4`.\n3. Update `x += dx[dir] * dist`, `y += dy[dir] * dist`.",
+    "hinglishSolution": "Direction har 4 steps mein repeat hoti hai: Right, Up, Left, Down. Simple `dx/dy` array rakho aur har step pe `i * 10` add karte jao!",
+    "trick": "Direction cycle = `dx = {1, 0, -1, 0}, dy = {0, 1, 0, -1}` — switch/case bug-free alternative!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long x = 0, y = 0;\n    int dx[4] = {1, 0, -1, 0}, dy[4] = {0, 1, 0, -1};\n    for (int i = 1; i <= n; i++) {\n        int d = (i - 1) % 4;\n        long long step = i * 10LL;\n        x += dx[d] * step;\n        y += dy[d] * step;\n    }\n    cout << x << \" \" << y;\n}"
+  },
+  {
+    "id": "cod-sc-08",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Word Is the Key (TCS Keyword Check)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "In a custom programming language, the reserved keywords are: `break, case, continue, default, defer, else, for, func, goto, if, map, range, return, struct, type, var`. Given a word, print `<word> is a keyword` or `<word> is not a keyword`.",
+    "inputFormat": "A single word string S.",
+    "outputFormat": "Print `<S> is a keyword` or `<S> is not a keyword`.",
+    "constraints": "1 <= |S| <= 50",
+    "sampleCases": [
+      {
+        "input": "defer",
+        "output": "defer is a keyword"
+      },
+      {
+        "input": "While",
+        "output": "While is not a keyword"
+      }
+    ],
+    "approach": "1. Store all 16 reserved keywords in an `unordered_set<string>`.\n2. Check exact case-sensitive membership with `kw.count(s)`.",
+    "hinglishSolution": "Exact 16 keywords ko `unordered_set` mein daal do aur O(1) lookup karo. Note: case-sensitive check hai (`While` aur `If` keyword nahi hain!).",
+    "trick": "TCS PYQ exact output wording match karo: `<word> is a keyword` / `<word> is not a keyword`!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    unordered_set<string> kw = {\n        \"break\",\"case\",\"continue\",\"default\",\"defer\",\"else\",\"for\",\"func\",\n        \"goto\",\"if\",\"map\",\"range\",\"return\",\"struct\",\"type\",\"var\"\n    };\n    cout << s << (kw.count(s) ? \" is a keyword\" : \" is not a keyword\");\n}"
+  },
+  {
+    "id": "cod-sc-09",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Oddly Even (Position Digit Sum Diff)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given a very large integer (up to 100 digits), find the absolute difference between the sum of digits at odd positions (1st, 3rd, 5th, ...) and the sum of digits at even positions (2nd, 4th, 6th, ...).",
+    "inputFormat": "A single numeric string S.",
+    "outputFormat": "Print the absolute difference.",
+    "constraints": "1 <= |S| <= 1000",
+    "sampleCases": [
+      {
+        "input": "4567",
+        "output": "2"
+      },
+      {
+        "input": "9834698765123",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Read as a `string` (never `int`/`long long` because up to 100 digits!).\n2. Iterate index `i = 0..len-1`: if `i % 2 == 0` add to `oddPosSum`, else add to `evenPosSum`.\n3. Print `abs(oddPosSum - evenPosSum)`.",
+    "hinglishSolution": "100-digit number `long long` mein fit nahi hoga! String ki tarah read karo, even index = odd position, odd index = even position. End mein `abs(sum1 - sum2)` print karo!",
+    "trick": "Always read huge digit strings as `string` to prevent integer overflow!",
+    "timeComplexity": "O(|S|)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    long long odd = 0, even = 0;\n    for (size_t i = 0; i < s.size(); i++) {\n        if (i % 2 == 0) odd += s[i] - '0';\n        else even += s[i] - '0';\n    }\n    cout << llabs(odd - even);\n}"
+  },
+  {
+    "id": "cod-sc-10",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Washing Machine Fuzzy Time Estimator",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A smart washing machine estimates wash time by clothes weight `W` (grams):\n- `W < 0`: `INVALID INPUT`\n- `W == 0`: `Time Estimated: 0 minutes`\n- `1..2000`: `Time Estimated: 25 minutes`\n- `2001..4000`: `Time Estimated: 35 minutes`\n- `4001..7000`: `Time Estimated: 45 minutes`\n- `W > 7000`: `OVERLOADED`",
+    "inputFormat": "A single integer W.",
+    "outputFormat": "Print the exact message according to the weight range.",
+    "constraints": "-1000 <= W <= 20000",
+    "sampleCases": [
+      {
+        "input": "2000",
+        "output": "Time Estimated: 25 minutes"
+      },
+      {
+        "input": "7500",
+        "output": "OVERLOADED"
+      }
+    ],
+    "approach": "1. Check negative first (`INVALID INPUT`).\n2. Check boundary ranges carefully using `<=`.",
+    "hinglishSolution": "Pure range-checking story question! Boundary values `0`, `2000`, `4000`, `7000` ko exact `<=` ke saath handle karo.",
+    "trick": "Exact output string (capitalization & colon) is critical on TCS judge!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int w; cin >> w;\n    if (w < 0) cout << \"INVALID INPUT\";\n    else if (w == 0) cout << \"Time Estimated: 0 minutes\";\n    else if (w <= 2000) cout << \"Time Estimated: 25 minutes\";\n    else if (w <= 4000) cout << \"Time Estimated: 35 minutes\";\n    else if (w <= 7000) cout << \"Time Estimated: 45 minutes\";\n    else cout << \"OVERLOADED\";\n}"
+  },
+  {
+    "id": "cod-sc-11",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Jar of Candies (Refill Rule PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A jar holds `N = 10` candies and must always contain at least `K = 5` candies. Given customer order `M`:\n- If `1 <= M <= 5`: sell M candies, print `NUMBER OF CANDIES SOLD : <M>` and `NUMBER OF CANDIES AVAILABLE : <10 - M>`.\n- Otherwise: print `INVALID INPUT` and `NUMBER OF CANDIES LEFT : 10`.",
+    "inputFormat": "A single integer M.",
+    "outputFormat": "Print the two output lines as specified.",
+    "constraints": "-100 <= M <= 100",
+    "sampleCases": [
+      {
+        "input": "3",
+        "output": "NUMBER OF CANDIES SOLD : 3\nNUMBER OF CANDIES AVAILABLE : 7"
+      },
+      {
+        "input": "0",
+        "output": "INVALID INPUT\nNUMBER OF CANDIES LEFT : 10"
+      }
+    ],
+    "approach": "1. Validate `1 <= M <= 5`.\n2. Print the exact formatted two-line response.",
+    "hinglishSolution": "Simple validation story problem. Zero aur >5 dono invalid hain — space aur colon exact format mein print karo!",
+    "trick": "Note: `AVAILABLE` when valid vs `LEFT` when invalid in the classic PYQ format!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int m; cin >> m;\n    if (m >= 1 && m <= 5) {\n        cout << \"NUMBER OF CANDIES SOLD : \" << m << \"\\n\";\n        cout << \"NUMBER OF CANDIES AVAILABLE : \" << (10 - m);\n    } else {\n        cout << \"INVALID INPUT\\n\";\n        cout << \"NUMBER OF CANDIES LEFT : 10\";\n    }\n}"
+  },
+  {
+    "id": "cod-sc-12",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "MPCS Trainees Oxygen Level (PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "3 trainees complete 3 rounds of fitness tests (9 readings given round-by-round: R1T1 R1T2 R1T3 R2T1 ...). Any reading outside `[1, 100]` prints `INVALID INPUT`. Compute each trainee's rounded average oxygen level. If max average < 70, print `All trainees are unfit`. Otherwise print `Trainee Number : <id>` for every trainee tied for maximum average.",
+    "inputFormat": "9 integers (3 rounds x 3 trainees).",
+    "outputFormat": "Print winning trainee line(s), `All trainees are unfit`, or `INVALID INPUT`.",
+    "constraints": "Readings ideally in [1, 100].",
+    "sampleCases": [
+      {
+        "input": "95 92 95 92 90 92 90 92 90",
+        "output": "Trainee Number : 1\nTrainee Number : 3"
+      },
+      {
+        "input": "50 60 55 50 60 55 50 60 55",
+        "output": "All trainees are unfit"
+      }
+    ],
+    "approach": "1. Validate all 9 inputs are within `[1, 100]`.\n2. Sum trainee `j` (`0..2`) across all 3 rounds and compute `round(sum / 3.0)`.\n3. Check if `maxAvg < 70`, else print all trainees matching `maxAvg`.",
+    "hinglishSolution": "Input order round-by-round hai: `index % 3` se seedha trainee 0, 1, 2 mein add hota hai! Tie hone par saare max average wale trainees print karo.",
+    "trick": "Tie case mat bhoolna — ek se zyada trainee max pe ho sakte hain!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    vector<int> v(9);\n    for (int i = 0; i < 9; i++) {\n        cin >> v[i];\n        if (v[i] < 1 || v[i] > 100) { cout << \"INVALID INPUT\"; return 0; }\n    }\n    int s[3] = {0, 0, 0};\n    for (int i = 0; i < 9; i++) s[i % 3] += v[i];\n    int avg[3], mx = 0;\n    for (int i = 0; i < 3; i++) { avg[i] = (int)llround(s[i] / 3.0); mx = max(mx, avg[i]); }\n    if (mx < 70) { cout << \"All trainees are unfit\"; return 0; }\n    for (int i = 0; i < 3; i++)\n        if (avg[i] == mx) cout << \"Trainee Number : \" << (i + 1) << \"\\n\";\n}"
+  },
+  {
+    "id": "cod-sc-13",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Party Cruise — Max Guests at Any Hour",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A cruise hosts a party for `T` hours. `E[i]` guests enter and `L[i]` guests leave during hour `i`. Initially 0 guests are present. Find the maximum number of guests present on the cruise at any single moment.",
+    "inputFormat": "First line: T. Second line: T integers E[]. Third line: T integers L[].",
+    "outputFormat": "Print the maximum guests present.",
+    "constraints": "1 <= T <= 10^5",
+    "sampleCases": [
+      {
+        "input": "5\n7 0 5 1 3\n1 2 1 3 4",
+        "output": "8"
+      },
+      {
+        "input": "4\n3 5 2 0\n0 2 4 4",
+        "output": "6"
+      }
+    ],
+    "approach": "1. Maintain running count `cur = 0`, `best = 0`.\n2. At each hour `i`: `cur += E[i] - L[i]`; update `best = max(best, cur)`.",
+    "hinglishSolution": "Prefix sum story question! Har hour mein `cur = cur + enter - leave` karo aur peak `max(best, cur)` track karo!",
+    "trick": "Exact same pattern as Minimum Platforms / Peak Traffic!",
+    "timeComplexity": "O(T)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int t; cin >> t;\n    vector<long long> e(t), l(t);\n    for (auto &x : e) cin >> x;\n    for (auto &x : l) cin >> x;\n    long long cur = 0, best = 0;\n    for (int i = 0; i < t; i++) {\n        cur += e[i] - l[i];\n        best = max(best, cur);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-sc-14",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Interior & Exterior Wall Painting Cost",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A property owner wants to paint `NI` interior walls (Rs 18 / sq ft) and `NE` exterior walls (Rs 12 / sq ft). Given the surface area of each interior wall followed by each exterior wall, compute the total estimated cost.",
+    "inputFormat": "First line: NI and NE. Next: NI areas (interior), then NE areas (exterior).",
+    "outputFormat": "Print `Total estimated Cost : <cost> INR` formatted to 1 decimal place.",
+    "constraints": "0 <= NI, NE <= 1000",
+    "sampleCases": [
+      {
+        "input": "6 3\n12.3 15.2 12.3 15.2 12.3 15.2\n10.10 10.10 10.00",
+        "output": "Total estimated Cost : 1847.4 INR"
+      },
+      {
+        "input": "0 0",
+        "output": "Total estimated Cost : 0.0 INR"
+      }
+    ],
+    "approach": "1. Sum interior areas and multiply by 18.0.\n2. Sum exterior areas and multiply by 12.0.\n3. Add both and format with 1 decimal place (`setprecision(1)`).",
+    "hinglishSolution": "NI aur NE 0 ho sakte hain — unhe alag loops mein read karke `18 * sum_int + 12 * sum_ext` print kar do!",
+    "trick": "Use `double` + `fixed << setprecision(1)` in C++!",
+    "timeComplexity": "O(NI + NE)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int ni, ne; cin >> ni >> ne;\n    double cost = 0.0, area;\n    for (int i = 0; i < ni; i++) { cin >> area; cost += 18.0 * area; }\n    for (int i = 0; i < ne; i++) { cin >> area; cost += 12.0 * area; }\n    cout << \"Total estimated Cost : \" << fixed << setprecision(1) << cost << \" INR\";\n}"
+  },
+  {
+    "id": "cod-sc-15",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Chain Marketing Commission (MLM PYQ)",
+    "difficulty": "Easy",
+    "roleTag": "Digital",
+    "source": "TCS NQT PYQ",
+    "statement": "In a referral scheme of base amount Rs 5000:\n- Parent joins with `Y` (has children, given as space-separated names) or `N` (no children).\n- If `N`: Parent earns `250` (5%).\n- If `Y`: Parent earns `500 * num_children` (10% per child), and each child earns `250` (5%).\nPrint total members and each member's commission.",
+    "inputFormat": "First line: parent name. Second line: Y or N. If Y, third line: comma-separated child names.",
+    "outputFormat": "Print `TOTAL MEMBERS:<count>`, `COMMISSION DETAILS`, and `<Name>: <amount> INR` per member.",
+    "constraints": "0 <= children <= 100",
+    "sampleCases": [
+      {
+        "input": "Amit\nY\nRajesh,Virat",
+        "output": "TOTAL MEMBERS:3\nCOMMISSION DETAILS\nAmit: 1000 INR\nRajesh: 250 INR\nVirat: 250 INR"
+      },
+      {
+        "input": "Amit\nN",
+        "output": "TOTAL MEMBERS:1\nCOMMISSION DETAILS\nAmit: 250 INR"
+      }
+    ],
+    "approach": "1. Parse parent name and flag `Y`/`N`.\n2. If `Y`, split the third line by commas `,` trimming whitespace.\n3. Compute commissions: parent = `500 * k`, each child = `250`.",
+    "hinglishSolution": "TCS ka classic string-parsing story problem! Comma-separated names ko `stringstream` + `getline(..., ',')` se split karo aur whitespace trim karo.",
+    "trick": "Comma parsing + exact output format = guaranteed full test cases!",
+    "timeComplexity": "O(K)",
+    "spaceComplexity": "O(K)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string parent, flag;\n    getline(cin, parent);\n    getline(cin, flag);\n    if (!flag.empty() && toupper(flag[0]) == 'N') {\n        cout << \"TOTAL MEMBERS:1\\nCOMMISSION DETAILS\\n\" << parent << \": 250 INR\";\n    } else {\n        string line, tok;\n        getline(cin, line);\n        vector<string> kids;\n        stringstream ss(line);\n        while (getline(ss, tok, ',')) {\n            while (!tok.empty() && isspace(tok.front())) tok.erase(tok.begin());\n            while (!tok.empty() && isspace(tok.back())) tok.pop_back();\n            if (!tok.empty()) kids.push_back(tok);\n        }\n        cout << \"TOTAL MEMBERS:\" << (1 + kids.size()) << \"\\nCOMMISSION DETAILS\\n\";\n        cout << parent << \": \" << (500 * kids.size()) << \" INR\\n\";\n        for (auto &k : kids) cout << k << \": 250 INR\\n\";\n    }\n}"
+  },
+  {
+    "id": "cod-sc-16",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Circular Ring Bus Fare Calculator",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TCS NQT PYQ",
+    "statement": "A city ring bus stops at 8 stations: `TH, GA, IC, HA, TE, LU, NI, CA` with clockwise distances between consecutive stops: `800, 600, 750, 900, 1400, 1200, 1100, 1500` meters. Fare is Rs 5 per 1000 meters (rounded UP to nearest integer). Given Source and Destination (case-insensitive), print `<fare>.0 INR`, or `INVALID INPUT` if invalid/same.",
+    "inputFormat": "Two tokens: Source and Destination station codes.",
+    "outputFormat": "Print `<fare>.0 INR` or `INVALID INPUT`.",
+    "constraints": "8 fixed circular stops.",
+    "sampleCases": [
+      {
+        "input": "NI HA",
+        "output": "23.0 INR"
+      },
+      {
+        "input": "TH TH",
+        "output": "INVALID INPUT"
+      }
+    ],
+    "approach": "1. Find indices `s` and `d` in the 8-stop array (uppercase both).\n2. If not found or `s == d`, print `INVALID INPUT`.\n3. Sum clockwise distances moving `(i + 1) % 8` until reaching `d`.\n4. Fare = `ceil(dist * 5 / 1000.0)`.",
+    "hinglishSolution": "Circular wrap-around ke liye `i = (i + 1) % 8` use karo! Source se clockwise destination tak total distance add karo, phir `ceil(dist * 5 / 1000.0)` print kar do.",
+    "trick": "Exact integer ceiling trick: `(dist * 5 + 999) / 1000` avoids float rounding bugs!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    vector<string> stops = {\"TH\", \"GA\", \"IC\", \"HA\", \"TE\", \"LU\", \"NI\", \"CA\"};\n    vector<int> path = {800, 600, 750, 900, 1400, 1200, 1100, 1500};\n    string src, dst; cin >> src >> dst;\n    for (char &c : src) c = toupper(c);\n    for (char &c : dst) c = toupper(c);\n    int s = find(stops.begin(), stops.end(), src) - stops.begin();\n    int d = find(stops.begin(), stops.end(), dst) - stops.begin();\n    if (s == 8 || d == 8 || s == d) { cout << \"INVALID INPUT\"; return 0; }\n    int dist = 0, i = s;\n    while (i != d) { i = (i + 1) % 8; dist += path[i]; }\n    int fare = (dist * 5 + 999) / 1000;\n    cout << fare << \".0 INR\";\n}"
+  },
+  {
+    "id": "cod-sc-17",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Doctor Clinic Daily Income (Age Slabs)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "A doctor earns per patient by age:\n- Below 17: Rs 200\n- 17 to 40 (inclusive): Rs 400\n- Above 40: Rs 300\nGiven up to 20 patient ages (stop if input ends; reject any age <= 0 or > 120 with `INVALID INPUT`), print `Total Income <amount> INR`.",
+    "inputFormat": "Space/newline-separated patient ages.",
+    "outputFormat": "Print `Total Income <amount> INR` or `INVALID INPUT`.",
+    "constraints": "1 <= patients <= 20, 1 <= age <= 120",
+    "sampleCases": [
+      {
+        "input": "20 30 40 50 2 3 14",
+        "output": "Total Income 2100 INR"
+      },
+      {
+        "input": "25 130",
+        "output": "INVALID INPUT"
+      }
+    ],
+    "approach": "1. Read ages in a `while (cin >> age)` loop.\n2. Validate `1 <= age <= 120`.\n3. Add slab fee (`200`, `400`, or `300`).",
+    "hinglishSolution": "Variable-count input (count N pehle nahi diya!) — C++ mein `while (cin >> age)` sabse clean तरीका hai!",
+    "trick": "TCS loves omitting N — always master `while (cin >> x)` in C++!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int age, cnt = 0, total = 0;\n    while (cin >> age) {\n        if (++cnt > 20 || age <= 0 || age > 120) { cout << \"INVALID INPUT\"; return 0; }\n        if (age < 17) total += 200;\n        else if (age <= 40) total += 400;\n        else total += 300;\n    }\n    cout << \"Total Income \" << total << \" INR\";\n}"
+  },
+  {
+    "id": "cod-sc-18",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Airport Luggage Excess Fee",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TCS NQT PYQ",
+    "statement": "An airline allows free baggage up to `T` kg per passenger across `N` passengers. Given each passenger's bag weight, the airline charges `1` dollar per kg over `T` (if bag weight > T), and `2` dollars per kg for any weight strictly above `2*T`. Find total baggage fee collected.",
+    "inputFormat": "First line: N. Second line: N bag weights. Third line: free threshold T.",
+    "outputFormat": "Print total baggage fee.",
+    "constraints": "1 <= N <= 10^5, 0 <= w, T <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4\n1 2 3 4\n3",
+        "output": "1"
+      },
+      {
+        "input": "5\n1 2 3 4 10\n3",
+        "output": "12"
+      }
+    ],
+    "approach": "1. For each weight `w`:\n   - If `w > 2 * T`: fee += `(T) * 1 + (w - 2 * T) * 2`.\n   - Else if `w > T`: fee += `(w - T) * 1`.",
+    "hinglishSolution": "Two slabs: `T` se `2T` tak `$1/kg`, aur `2T` ke upar `$2/kg`. `long long` use karo taaki large N pe overflow na ho!",
+    "trick": "Notice TCS PYQ variant: sometimes exact flat `$2/kg` if `w > T`, read problem wording carefully!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<long long> w(n);\n    for (auto &x : w) cin >> x;\n    long long t; cin >> t;\n    long long fee = 0;\n    for (auto x : w) {\n        if (x > 2 * t) fee += t + 2 * (x - 2 * t);\n        else if (x > t) fee += (x - t);\n    }\n    cout << fee;\n}"
+  },
+  {
+    "id": "cod-sc-19",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Bulb Switcher (N Passes Story)",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TCS NQT PYQ & TUF",
+    "statement": "There are N light bulbs initially OFF. In round `i` (from 1 to N), you toggle every `i`-th bulb. After N rounds, how many bulbs remain ON?",
+    "inputFormat": "A single non-negative integer N.",
+    "outputFormat": "Print the count of bulbs that remain ON.",
+    "constraints": "0 <= N <= 10^12",
+    "sampleCases": [
+      {
+        "input": "3",
+        "output": "1"
+      },
+      {
+        "input": "10",
+        "output": "3"
+      }
+    ],
+    "approach": "1. A bulb ends ON iff it is toggled an ODD number of times.\n2. Bulb `k` is toggled once for each divisor of `k`.\n3. Only **perfect squares** have an odd number of divisors!\n4. Count of perfect squares in `[1..N]` is `floor(sqrt(N))`.",
+    "hinglishSolution": "Simulation O(N^2) mat lagao! Sirf wohi bulbs ON bachenge jinke divisors ODD count mein hain — aur woh sirf **perfect squares** hote hain (1, 4, 9, 16...). Answer seedha `floor(sqrt(N))` hai!",
+    "trick": "10^12 pe 1-line `sqrt(N)` math trick — pure Prime flex!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    long long n; cin >> n;\n    long long r = sqrtl((long double)n);\n    while ((r + 1) * (r + 1) <= n) r++;\n    while (r * r > n) r--;\n    cout << r;\n}"
+  },
+  {
+    "id": "cod-sc-20",
+    "chapter": "9. Scenario-based Implementation",
+    "chapterOrder": 9,
+    "title": "Gregorian Leap Year Checker",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TCS NQT PYQ",
+    "statement": "Given a year `Y`, check whether it is a leap year under Gregorian rules: divisible by 400, OR divisible by 4 and NOT by 100.",
+    "inputFormat": "A single positive integer Y.",
+    "outputFormat": "Print `LEAP YEAR` or `NOT A LEAP YEAR`.",
+    "constraints": "1 <= Y <= 10^6",
+    "sampleCases": [
+      {
+        "input": "2000",
+        "output": "LEAP YEAR"
+      },
+      {
+        "input": "1900",
+        "output": "NOT A LEAP YEAR"
+      }
+    ],
+    "approach": "1. Return leap iff `(y % 400 == 0) || (y % 4 == 0 && y % 100 != 0)`.",
+    "hinglishSolution": "Century years (1900, 2100) 4 se divide hote hain par leap nahi hote — sirf 400 se divide hone wale century years (2000, 2400) leap hote hain!",
+    "trick": "Formula: `(y % 400 == 0) || (y % 4 == 0 && y % 100 != 0)`!",
+    "timeComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int y; cin >> y;\n    if (y % 400 == 0 || (y % 4 == 0 && y % 100 != 0)) cout << \"LEAP YEAR\";\n    else cout << \"NOT A LEAP YEAR\";\n}"
+  },
+  {
+    "id": "cod-ms-01",
+    "chapter": "10. Parentheses & Monotonic Stacks",
+    "chapterOrder": 10,
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given a string consisting of '(', ')', '{', '}', '[', ']', determine whether the brackets are validly matched and properly nested.",
+    "inputFormat": "A single string S.",
+    "outputFormat": "Print YES if valid, else NO.",
+    "constraints": "1 <= |S| <= 10^5",
+    "sampleCases": [
+      {
+        "input": "{[()]}",
+        "output": "YES"
+      },
+      {
+        "input": "([)]",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Push opening brackets onto a stack.\n2. On a closing bracket, check if stack is non-empty and top matches its opening pair; else return NO.\n3. Return YES iff stack is empty at the end.",
+    "hinglishSolution": "Opening brackets stack mein push karo. Closing bracket aane pe check karo ki stack empty na ho aur top exact matching opening bracket ho. End mein stack khali hona chahiye!",
+    "trick": "Don't forget final `len(stack) == 0` check for inputs like `'((('`!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s; cin >> s;\n    stack<char> st;\n    for (char c : s) {\n        if (c == '(' || c == '{' || c == '[') st.push(c);\n        else {\n            if (st.empty()) { cout << \"NO\"; return 0; }\n            char t = st.top(); st.pop();\n            if ((c == ')' && t != '(') || (c == '}' && t != '{') || (c == ']' && t != '[')) {\n                cout << \"NO\"; return 0;\n            }\n        }\n    }\n    cout << (st.empty() ? \"YES\" : \"NO\");\n}"
+  },
+  {
+    "id": "cod-ms-02",
+    "chapter": "10. Parentheses & Monotonic Stacks",
+    "chapterOrder": 10,
+    "title": "Next Greater Element",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "For every element in an array of N integers, find the first strictly greater element to its right. If none exists, output -1.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print N space-separated next greater elements.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4\n4 5 2 25",
+        "output": "5 25 25 -1"
+      },
+      {
+        "input": "4\n13 7 6 12",
+        "output": "-1 12 12 -1"
+      }
+    ],
+    "approach": "1. Traverse right-to-left maintaining a strictly decreasing monotonic stack.\n2. Pop elements `<= a[i]`.\n3. The stack top (if any) is the next greater element; push `a[i]`.",
+    "hinglishSolution": "Right se left walk karo aur monotonic decreasing stack rakho: jo bhi elements `a[i]` se chhote ya barabar hain unko pop kar do. Jo top pe bacha wahi Next Greater Element hai!",
+    "trick": "Har element max 1 baar push aur 1 baar pop hota hai → total O(N)!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> a(n), res(n, -1);\n    for (int &x : a) cin >> x;\n    stack<int> st;\n    for (int i = n - 1; i >= 0; i--) {\n        while (!st.empty() && st.top() <= a[i]) st.pop();\n        if (!st.empty()) res[i] = st.top();\n        st.push(a[i]);\n    }\n    for (int i = 0; i < n; i++) cout << res[i] << (i + 1 == n ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ms-03",
+    "chapter": "10. Parentheses & Monotonic Stacks",
+    "chapterOrder": 10,
+    "title": "Daily Temperatures (Days to Warmer)",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N daily temperatures, for each day find how many days you must wait until a warmer temperature. If no warmer day exists, output 0.",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print N space-separated wait counts.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "8\n73 74 75 71 69 72 76 73",
+        "output": "1 1 4 2 1 1 0 0"
+      },
+      {
+        "input": "3\n30 40 50",
+        "output": "1 1 0"
+      }
+    ],
+    "approach": "1. Store **indices** in a decreasing monotonic stack.\n2. When `T[i] > T[stack[-1]]`, pop index `j` and set `ans[j] = i - j`.\n3. Push `i`.",
+    "hinglishSolution": "Same Next Greater Element pattern, bas value ki jagah **index** stack mein daalo taaki distance `i - j` direct mil jaye!",
+    "trick": "Always store indices (not values) when problem asks for distance/span!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> t(n), ans(n, 0);\n    for (int &x : t) cin >> x;\n    stack<int> st;\n    for (int i = 0; i < n; i++) {\n        while (!st.empty() && t[st.top()] < t[i]) {\n            int j = st.top(); st.pop();\n            ans[j] = i - j;\n        }\n        st.push(i);\n    }\n    for (int i = 0; i < n; i++) cout << ans[i] << (i + 1 == n ? \"\" : \" \");\n}"
+  },
+  {
+    "id": "cod-ms-04",
+    "chapter": "10. Parentheses & Monotonic Stacks",
+    "chapterOrder": 10,
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "Hard",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N bar heights of width 1 in a histogram, find the area of the largest rectangle that can be formed.",
+    "inputFormat": "First line: N. Second line: N non-negative integers.",
+    "outputFormat": "Print the maximum rectangular area.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n2 1 5 6 2 3",
+        "output": "10"
+      },
+      {
+        "input": "2\n2 4",
+        "output": "4"
+      }
+    ],
+    "approach": "1. Append a sentinel height `0` at the end to flush all remaining bars.\n2. Maintain an increasing monotonic stack of indices.\n3. Whenever `h[i] < h[st[-1]]`, pop height `H`, compute width `i if empty else i - st[-1] - 1`, and update `best = max(best, H * width)`.",
+    "hinglishSolution": "TCS Prime level classic! Increasing stack rakho. Jaise hi chhota bar aaye, pichhle bade bar ka max area nikalo: `height = h[popped]`, `width = right_smaller - left_smaller - 1`. End mein ek dummy `0` daal do taaki sab pop ho jayein!",
+    "trick": "Sentinel `0` at end handles remaining stack cleanly without duplicate loop!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<long long> h(n + 1, 0);\n    for (int i = 0; i < n; i++) cin >> h[i];\n    stack<int> st;\n    long long best = 0;\n    for (int i = 0; i <= n; i++) {\n        while (!st.empty() && h[st.top()] > h[i]) {\n            long long ht = h[st.top()]; st.pop();\n            long long w = st.empty() ? i : i - st.top() - 1;\n            best = max(best, ht * w);\n        }\n        st.push(i);\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-ms-05",
+    "chapter": "10. Parentheses & Monotonic Stacks",
+    "chapterOrder": 10,
+    "title": "Evaluate Postfix (RPN) Expression",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Evaluate an arithmetic expression in Reverse Polish Notation (tokens separated by spaces) supporting `+`, `-`, `*`, `/` (integer division truncating toward zero).",
+    "inputFormat": "A single line containing space-separated tokens.",
+    "outputFormat": "Print the resulting integer.",
+    "constraints": "1 <= tokens <= 10^4",
+    "sampleCases": [
+      {
+        "input": "2 1 + 3 *",
+        "output": "9"
+      },
+      {
+        "input": "4 13 5 / +",
+        "output": "6"
+      }
+    ],
+    "approach": "1. Push numbers onto a stack.\n2. On operator `op`, pop `b` then `a` (ORDER MATTERS for `-` and `/`), compute `a op b`, and push back.\n3. Note Python `//` floors for negatives; use `int(a / b)` to truncate toward zero.",
+    "hinglishSolution": "Numbers push karo, operator aaye to pehle `b` pop karo phir `a` (kyunki stack LIFO hai!). `a op b` push kar do. Division mein `int(a / b)` use karo taaki negative numbers pe toward-zero truncate ho!",
+    "trick": "Pop order: first pop = RIGHT operand `b`, second pop = LEFT operand `a`!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string tok;\n    stack<long long> st;\n    while (cin >> tok) {\n        if (tok == \"+\" || tok == \"-\" || tok == \"*\" || tok == \"/\") {\n            long long b = st.top(); st.pop();\n            long long a = st.top(); st.pop();\n            if (tok == \"+\") st.push(a + b);\n            else if (tok == \"-\") st.push(a - b);\n            else if (tok == \"*\") st.push(a * b);\n            else st.push(a / b);\n        } else st.push(stoll(tok));\n    }\n    cout << st.top();\n}"
+  },
+  {
+    "id": "cod-gr-01",
+    "chapter": "11. Greedy Selection, Intervals & Heaps",
+    "chapterOrder": 11,
+    "title": "Maximum Meetings in One Room",
+    "difficulty": "Easy",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N meetings with start and end times, find the maximum number of non-overlapping meetings that can be scheduled in a single room (next meeting must start strictly after the previous ends).",
+    "inputFormat": "First line: N. Next N lines: `start end`.",
+    "outputFormat": "Print the maximum count of meetings.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n1 2\n3 4\n0 6\n5 7\n8 9\n5 9",
+        "output": "4"
+      },
+      {
+        "input": "3\n1 3\n2 4\n3 5",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Sort meetings by **end time** ascending.\n2. Greedily pick every meeting whose `start > last_end`.",
+    "hinglishSolution": "Greedy rule: jo meeting sabse jaldi khatam ho (`min end time`), usse pehle lo! Isse aage sabse zyada time bachta hai.",
+    "trick": "Always sort by END time (not start time or duration)!",
+    "timeComplexity": "O(N log N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<pair<int, int>> m(n);\n    for (auto &p : m) cin >> p.second >> p.first; // sort by end\n    sort(m.begin(), m.end());\n    int cnt = 0, lastEnd = INT_MIN;\n    for (auto &[e, s] : m) {\n        if (s > lastEnd) { cnt++; lastEnd = e; }\n    }\n    cout << cnt;\n}"
+  },
+  {
+    "id": "cod-gr-02",
+    "chapter": "11. Greedy Selection, Intervals & Heaps",
+    "chapterOrder": 11,
+    "title": "Fractional Knapsack",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N items each with (value, weight) and a knapsack capacity W, maximize total value when items can be broken into fractions.",
+    "inputFormat": "First line: N and W. Next N lines: `value weight`.",
+    "outputFormat": "Print maximum value rounded to 2 decimal places.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "3 50\n60 10\n100 20\n120 30",
+        "output": "240.00"
+      },
+      {
+        "input": "2 10\n50 10\n40 5",
+        "output": "65.00"
+      }
+    ],
+    "approach": "1. Sort items by value-to-weight ratio `value / weight` descending.\n2. Take whole items while capacity permits; take fraction of the last item to fill remaining capacity.",
+    "hinglishSolution": "Har item ki `value / weight` (ek kg ki keemat) nikal lo, descending sort karo, aur jab tak bag full na ho bharte jao!",
+    "trick": "Fractional = Greedy works; 0/1 = Greedy FAILS (must use DP)!",
+    "timeComplexity": "O(N log N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; double cap; cin >> n >> cap;\n    vector<pair<double, double>> it(n);\n    for (auto &p : it) cin >> p.first >> p.second;\n    sort(it.begin(), it.end(), [](auto &a, auto &b) {\n        return a.first / a.second > b.first / b.second;\n    });\n    double val = 0;\n    for (auto &[v, w] : it) {\n        if (cap <= 0) break;\n        double take = min(cap, w);\n        val += v * (take / w);\n        cap -= take;\n    }\n    cout << fixed << setprecision(2) << val;\n}"
+  },
+  {
+    "id": "cod-gr-03",
+    "chapter": "11. Greedy Selection, Intervals & Heaps",
+    "chapterOrder": 11,
+    "title": "Minimum Platforms Required",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given arrival and departure times of N trains at a station (in minutes or HHMM integers), find the minimum number of platforms needed so no train waits.",
+    "inputFormat": "First line: N. Second line: N arrival times. Third line: N departure times.",
+    "outputFormat": "Print the minimum number of platforms.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6\n900 940 950 1100 1500 1800\n910 1200 1120 1130 1900 2000",
+        "output": "3"
+      },
+      {
+        "input": "3\n900 1100 1235\n1000 1200 1240",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Sort arrival[] and departure[] arrays independently.\n2. Use two pointers `i, j = 0`: if `arr[i] <= dep[j]`, increment platforms `cur++`, `i++`; else `cur--`, `j++`.\n3. Track maximum `cur`.",
+    "hinglishSolution": "Event sweep line! Arrival aur departure dono ko alag-alag sort karo. Train aaye (`arr[i] <= dep[j]`) to platform+1, jaye to platform-1. Peak count hi answer hai!",
+    "trick": "Same train arrival == departure time requires an extra platform (`<=`, not `<`)!",
+    "timeComplexity": "O(N log N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> arr(n), dep(n);\n    for (int &x : arr) cin >> x;\n    for (int &x : dep) cin >> x;\n    sort(arr.begin(), arr.end());\n    sort(dep.begin(), dep.end());\n    int i = 0, j = 0, cur = 0, best = 0;\n    while (i < n) {\n        if (arr[i] <= dep[j]) { best = max(best, ++cur); i++; }\n        else { cur--; j++; }\n    }\n    cout << best;\n}"
+  },
+  {
+    "id": "cod-gr-04",
+    "chapter": "11. Greedy Selection, Intervals & Heaps",
+    "chapterOrder": 11,
+    "title": "Jump Game (Can Reach Last Index)",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array where `arr[i]` is the maximum jump length from index `i`, determine if you can reach the last index starting from index 0.",
+    "inputFormat": "First line: N. Second line: N non-negative integers.",
+    "outputFormat": "Print YES if reachable, else NO.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "5\n2 3 1 1 4",
+        "output": "YES"
+      },
+      {
+        "input": "5\n3 2 1 0 4",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Track `farthest = 0`.\n2. Loop `i` from 0 to N-1: if `i > farthest`, return NO.\n3. Update `farthest = max(farthest, i + arr[i])`.",
+    "hinglishSolution": "Bas track karo ki ab tak sabse door kahan tak pahunch sakte ho (`farthest`). Agar kabhi `i > farthest` ho gaya to atak gaye → NO!",
+    "trick": "Greedy O(N) beats DP O(N^2) cleanly!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    int far = 0;\n    for (int i = 0; i < n; i++) {\n        int x; cin >> x;\n        if (i > far) { cout << \"NO\"; return 0; }\n        far = max(far, i + x);\n    }\n    cout << \"YES\";\n}"
+  },
+  {
+    "id": "cod-gr-05",
+    "chapter": "11. Greedy Selection, Intervals & Heaps",
+    "chapterOrder": 11,
+    "title": "Kth Largest Element (Min-Heap)",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an unsorted array of N integers and an integer K, find the Kth largest element (not necessarily distinct).",
+    "inputFormat": "First line: N and K. Second line: N integers.",
+    "outputFormat": "Print the Kth largest element.",
+    "constraints": "1 <= K <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "6 2\n3 2 1 5 6 4",
+        "output": "5"
+      },
+      {
+        "input": "4 3\n7 10 4 3",
+        "output": "4"
+      }
+    ],
+    "approach": "1. Maintain a min-heap of size K.\n2. Push each element; if heap size > K, pop the smallest.\n3. The heap root is the Kth largest element.",
+    "hinglishSolution": "K size ka **min-heap** rakho! Jab size K se badhe to smallest pop kar do. End mein jo K sabse bade elements heap mein bachenge, unka smallest (`heap[0]`) hi Kth largest hai!",
+    "trick": "Kth LARGEST → use MIN-heap of size K; Kth SMALLEST → use MAX-heap of size K!",
+    "timeComplexity": "O(N log K)",
+    "spaceComplexity": "O(K)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, k; cin >> n >> k;\n    priority_queue<int, vector<int>, greater<int>> pq;\n    for (int i = 0; i < n; i++) {\n        int x; cin >> x;\n        pq.push(x);\n        if ((int)pq.size() > k) pq.pop();\n    }\n    cout << pq.top();\n}"
+  },
+  {
+    "id": "cod-dp-01",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "Climbing Stairs (Ways mod 10^9+7)",
+    "difficulty": "Easy",
+    "roleTag": "Ninja",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "You are climbing a staircase of N steps. Each time you can climb either 1 or 2 steps. Find the number of distinct ways to reach the top modulo 10^9 + 7.",
+    "inputFormat": "A single integer N.",
+    "outputFormat": "Print the number of ways mod 10^9 + 7.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "3",
+        "output": "3"
+      },
+      {
+        "input": "5",
+        "output": "8"
+      }
+    ],
+    "approach": "1. Recurrence: `dp[i] = dp[i - 1] + dp[i - 2]` with `dp[0] = 1, dp[1] = 1`.\n2. Use two rolling variables `a, b` for O(1) space.",
+    "hinglishSolution": "Step `i` pe ya to `i-1` se aa sakte ho ya `i-2` se. Exact Fibonacci recurrence hai! Space save karne ke liye sirf 2 variables rakho.",
+    "trick": "DP start karne ka sabse easy foundation pattern!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    const long long MOD = 1e9 + 7;\n    int n; cin >> n;\n    long long a = 1, b = 1;\n    for (int i = 2; i <= n; i++) {\n        long long c = (a + b) % MOD;\n        a = b; b = c;\n    }\n    cout << b;\n}"
+  },
+  {
+    "id": "cod-dp-02",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "House Robber (Max Non-Adjacent Sum)",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N houses in a line with non-negative money values, find the maximum amount you can rob without robbing two adjacent houses.",
+    "inputFormat": "First line: N. Second line: N non-negative integers.",
+    "outputFormat": "Print the maximum sum.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "4\n1 2 3 1",
+        "output": "4"
+      },
+      {
+        "input": "5\n2 7 9 3 1",
+        "output": "12"
+      }
+    ],
+    "approach": "1. At each house `x`, either skip (`prev1`) or rob (`prev2 + x`).\n2. Transition: `cur = max(prev1, prev2 + x)`.",
+    "hinglishSolution": "Take or Not-Take DP: ya to pichhla chhodo aur isko lo (`prev2 + x`), ya isko chhodo (`prev1`). Max le lo!",
+    "trick": "O(1) space using just `prev2` and `prev1`!",
+    "timeComplexity": "O(N)",
+    "spaceComplexity": "O(1)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    long long prev2 = 0, prev1 = 0;\n    for (int i = 0; i < n; i++) {\n        long long x; cin >> x;\n        long long cur = max(prev1, prev2 + x);\n        prev2 = prev1; prev1 = cur;\n    }\n    cout << prev1;\n}"
+  },
+  {
+    "id": "cod-dp-03",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "Coin Change — Minimum Coins (Prime!)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N coin denominations (infinite supply) and a target amount A, find the minimum number of coins required to make amount A. If impossible, print -1.",
+    "inputFormat": "First line: N and A. Second line: N coin values.",
+    "outputFormat": "Print minimum coins needed, or -1.",
+    "constraints": "1 <= N <= 100, 0 <= A <= 10^4",
+    "sampleCases": [
+      {
+        "input": "3 11\n1 2 5",
+        "output": "3"
+      },
+      {
+        "input": "1 3\n2",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. 1D DP array `dp[0..A]` initialized to INF, with `dp[0] = 0`.\n2. For each coin `c`, for `amt` from `c` to `A`: `dp[amt] = min(dp[amt], 1 + dp[amt - c])`.",
+    "hinglishSolution": "Greedy fail hota hai (e.g., coins `[1, 3, 4]`, amount `6` → greedy gives 4+1+1=3, DP gives 3+3=2!). Unbounded DP lagao: `dp[amt] = min(dp[amt], 1 + dp[amt - c])`.",
+    "trick": "Inner loop forward (`c..A`) = infinite supply; backward (`A..c`) = 0/1 supply!",
+    "timeComplexity": "O(N * A)",
+    "spaceComplexity": "O(A)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, amt; cin >> n >> amt;\n    vector<int> coins(n);\n    for (int &c : coins) cin >> c;\n    int INF = amt + 1;\n    vector<int> dp(amt + 1, INF);\n    dp[0] = 0;\n    for (int c : coins)\n        for (int x = c; x <= amt; x++)\n            dp[x] = min(dp[x], dp[x - c] + 1);\n    cout << (dp[amt] == INF ? -1 : dp[amt]);\n}"
+  },
+  {
+    "id": "cod-dp-04",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "0/1 Knapsack Problem (Prime!)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given N items each with weight `w[i]` and value `v[i]`, and a knapsack capacity W, find the maximum total value achievable where each item can be picked at most once.",
+    "inputFormat": "First line: N and W. Next N lines: `weight value`.",
+    "outputFormat": "Print the maximum total value.",
+    "constraints": "1 <= N <= 200, 0 <= W <= 10^4",
+    "sampleCases": [
+      {
+        "input": "3 50\n10 60\n20 100\n30 120",
+        "output": "220"
+      },
+      {
+        "input": "3 4\n4 40\n5 50\n1 10",
+        "output": "40"
+      }
+    ],
+    "approach": "1. Use 1D DP array `dp[0..W]` initialized to 0.\n2. For each item `(w, v)`, iterate capacity `cap` **backwards** from `W` down to `w`: `dp[cap] = max(dp[cap], dp[cap - w] + v)`.",
+    "hinglishSolution": "Har item max 1 baar lena hai, isliye inner loop **reverse** (`W` se `w` tak) chalao! Isse ek hi item double-count nahi hota aur sirf O(W) space lagta hai.",
+    "trick": "Reverse loop (`range(W, w - 1, -1)`) = 0/1 Knapsack in 4 lines!",
+    "timeComplexity": "O(N * W)",
+    "spaceComplexity": "O(W)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, W; cin >> n >> W;\n    vector<long long> dp(W + 1, 0);\n    for (int i = 0; i < n; i++) {\n        int w; long long v; cin >> w >> v;\n        for (int cap = W; cap >= w; cap--)\n            dp[cap] = max(dp[cap], dp[cap - w] + v);\n    }\n    cout << dp[W];\n}"
+  },
+  {
+    "id": "cod-dp-05",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "Longest Common Subsequence (LCS PYQ)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TCS NQT PYQ PrepInsta",
+    "statement": "Given two strings S1 and S2, find the length of their Longest Common Subsequence (LCS).",
+    "inputFormat": "Two space-separated (or newline-separated) strings S1 and S2.",
+    "outputFormat": "Print the LCS length.",
+    "constraints": "1 <= |S1|, |S2| <= 1000",
+    "sampleCases": [
+      {
+        "input": "AGGTAB GXTXAYB",
+        "output": "4"
+      },
+      {
+        "input": "abcde ace",
+        "output": "3"
+      }
+    ],
+    "approach": "1. Build 2D DP table `(m+1) x (n+1)` initialized to 0.\n2. If `S1[i-1] == S2[j-1]`: `dp[i][j] = 1 + dp[i-1][j-1]`.\n3. Else: `dp[i][j] = max(dp[i-1][j], dp[i][j-1])`.",
+    "hinglishSolution": "Match mile to `1 + diagonal`; mismatch ho to `max(up, left)`. TCS ka most famous DP question hai!",
+    "trick": "Same table se Longest Palindromic Subsequence = `LCS(S, reverse(S))`!",
+    "timeComplexity": "O(M * N)",
+    "spaceComplexity": "O(M * N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    string s1, s2; cin >> s1 >> s2;\n    int m = s1.size(), n = s2.size();\n    vector<vector<int>> dp(m + 1, vector<int>(n + 1, 0));\n    for (int i = 1; i <= m; i++)\n        for (int j = 1; j <= n; j++)\n            dp[i][j] = (s1[i - 1] == s2[j - 1]) ? 1 + dp[i - 1][j - 1] : max(dp[i - 1][j], dp[i][j - 1]);\n    cout << dp[m][n];\n}"
+  },
+  {
+    "id": "cod-dp-06",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "Longest Increasing Subsequence (O(N log N))",
+    "difficulty": "Hard",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an array of N integers, find the length of the longest strictly increasing subsequence (LIS).",
+    "inputFormat": "First line: N. Second line: N space-separated integers.",
+    "outputFormat": "Print the length of the LIS.",
+    "constraints": "1 <= N <= 10^5",
+    "sampleCases": [
+      {
+        "input": "8\n10 9 2 5 3 7 101 18",
+        "output": "4"
+      },
+      {
+        "input": "4\n7 7 7 7",
+        "output": "1"
+      }
+    ],
+    "approach": "1. Maintain list `tails` where `tails[k]` is the smallest ending element of any increasing subsequence of length `k + 1`.\n2. For each `x`, find `pos = bisect_left(tails, x)`.\n3. Replace `tails[pos] = x` or append if `pos == len(tails)`.",
+    "hinglishSolution": "DP O(N^2) TLE maar sakta hai jab N = 10^5. Patience Sorting + Binary Search lagao: `bisect_left` (strictly increasing ke liye!) se `tails` array update karo — `len(tails)` hi exact LIS length hai!",
+    "trick": "Use `bisect_left` for strictly increasing, `bisect_right` for non-decreasing!",
+    "timeComplexity": "O(N log N)",
+    "spaceComplexity": "O(N)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n; cin >> n;\n    vector<int> tails;\n    for (int i = 0; i < n; i++) {\n        int x; cin >> x;\n        auto it = lower_bound(tails.begin(), tails.end(), x);\n        if (it == tails.end()) tails.push_back(x);\n        else *it = x;\n    }\n    cout << tails.size();\n}"
+  },
+  {
+    "id": "cod-dp-07",
+    "chapter": "12. Dynamic Programming & Backtracking",
+    "chapterOrder": 12,
+    "title": "Unique Paths in Grid With Obstacles",
+    "difficulty": "Medium",
+    "roleTag": "Digital",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "A robot starts at top-left (0, 0) of an R x C grid and can only move RIGHT or DOWN. Cells marked `1` are obstacles and `0` are open. Count unique paths to bottom-right (R-1, C-1).",
+    "inputFormat": "First line: R and C. Next R lines: C integers (0 or 1).",
+    "outputFormat": "Print the number of unique paths.",
+    "constraints": "1 <= R, C <= 50",
+    "sampleCases": [
+      {
+        "input": "3 3\n0 0 0\n0 1 0\n0 0 0",
+        "output": "2"
+      },
+      {
+        "input": "2 2\n0 1\n0 0",
+        "output": "1"
+      }
+    ],
+    "approach": "1. 1D DP `dp[0..C-1]` initialized to 0, with `dp[0] = 1`.\n2. For each cell `(i, j)`: if obstacle (`1`), set `dp[j] = 0`; else if `j > 0`, `dp[j] += dp[j - 1]`.",
+    "hinglishSolution": "Obstacle cell pe path count 0 kar do. Open cell pe `dp[j] = up + left`. Space O(C) mein clean solve!",
+    "trick": "Check start `(0, 0)` and end `(R-1, C-1)` obstacles automatically handled!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(C)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    vector<long long> dp(c, 0);\n    dp[0] = 1;\n    for (int i = 0; i < r; i++) {\n        for (int j = 0; j < c; j++) {\n            int cell; cin >> cell;\n            if (cell == 1) dp[j] = 0;\n            else if (j > 0) dp[j] += dp[j - 1];\n        }\n    }\n    cout << dp[c - 1];\n}"
+  },
+  {
+    "id": "cod-gf-01",
+    "chapter": "13. Graph & Grid Traversal",
+    "chapterOrder": 13,
+    "title": "Number of Islands (Grid BFS/DFS)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an R x C grid of `1`s (land) and `0`s (water), count the number of islands (connected components using 4-directional adjacency).",
+    "inputFormat": "First line: R and C. Next R lines: C integers (0 or 1).",
+    "outputFormat": "Print the number of islands.",
+    "constraints": "1 <= R, C <= 500",
+    "sampleCases": [
+      {
+        "input": "4 5\n1 1 0 0 0\n1 1 0 0 0\n0 0 1 0 0\n0 0 0 1 1",
+        "output": "3"
+      },
+      {
+        "input": "2 2\n0 0\n0 0",
+        "output": "0"
+      }
+    ],
+    "approach": "1. Scan every cell. Whenever you find an unvisited `1`, increment `islands` and run BFS (queue) to sink/mark all connected `1`s as `0`.\n2. Using iterative BFS avoids recursion-limit crashes on big grids.",
+    "hinglishSolution": "Jab bhi naya `1` mile, `islands++` karo aur BFS se uske saare connected `1`s ko `0` bana do taaki dobara count na hon!",
+    "trick": "Recursive DFS Python mein 1000-depth limit hit kar sakta hai — iterative BFS safest hai!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(R * C)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    vector<vector<int>> g(r, vector<int>(c));\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++) cin >> g[i][j];\n    int islands = 0, dx[4] = {1,-1,0,0}, dy[4] = {0,0,1,-1};\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++)\n            if (g[i][j] == 1) {\n                islands++;\n                queue<pair<int,int>> q; q.push({i, j}); g[i][j] = 0;\n                while (!q.empty()) {\n                    auto [x, y] = q.front(); q.pop();\n                    for (int k = 0; k < 4; k++) {\n                        int nx = x + dx[k], ny = y + dy[k];\n                        if (nx >= 0 && nx < r && ny >= 0 && ny < c && g[nx][ny] == 1) {\n                            g[nx][ny] = 0; q.push({nx, ny});\n                        }\n                    }\n                }\n            }\n    cout << islands;\n}"
+  },
+  {
+    "id": "cod-gf-02",
+    "chapter": "13. Graph & Grid Traversal",
+    "chapterOrder": 13,
+    "title": "Shortest Path in Binary Maze (BFS)",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an R x C grid where `0` is open and `1` is a wall, find the shortest path length (number of steps, 4-directional) from (0, 0) to (R-1, C-1). Print -1 if unreachable.",
+    "inputFormat": "First line: R and C. Next R lines: C integers (0 or 1).",
+    "outputFormat": "Print minimum steps, or -1.",
+    "constraints": "1 <= R, C <= 500",
+    "sampleCases": [
+      {
+        "input": "3 3\n0 0 0\n1 1 0\n0 0 0",
+        "output": "4"
+      },
+      {
+        "input": "2 2\n0 1\n1 0",
+        "output": "-1"
+      }
+    ],
+    "approach": "1. Unweighted shortest path -> always use BFS from `(0, 0)` with distance 0.\n2. Mark cells visited when pushing into queue (not when popping) to avoid duplicate pushes.\n3. Return distance as soon as `(R-1, C-1)` is reached.",
+    "hinglishSolution": "Unweighted grid mein shortest path hamesha BFS se milta hai (DFS se nahi!). Cell ko queue mein daalte waqt hi visited mark kar do.",
+    "trick": "Check start `(0, 0) == 1` early and print -1!",
+    "timeComplexity": "O(R * C)",
+    "spaceComplexity": "O(R * C)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int r, c; cin >> r >> c;\n    vector<vector<int>> g(r, vector<int>(c));\n    for (int i = 0; i < r; i++)\n        for (int j = 0; j < c; j++) cin >> g[i][j];\n    if (g[0][0] == 1 || g[r-1][c-1] == 1) { cout << -1; return 0; }\n    queue<tuple<int,int,int>> q; q.push({0, 0, 0}); g[0][0] = 1;\n    int dx[4] = {1,-1,0,0}, dy[4] = {0,0,1,-1};\n    while (!q.empty()) {\n        auto [x, y, d] = q.front(); q.pop();\n        if (x == r - 1 && y == c - 1) { cout << d; return 0; }\n        for (int k = 0; k < 4; k++) {\n            int nx = x + dx[k], ny = y + dy[k];\n            if (nx >= 0 && nx < r && ny >= 0 && ny < c && g[nx][ny] == 0) {\n                g[nx][ny] = 1; q.push({nx, ny, d + 1});\n            }\n        }\n    }\n    cout << -1;\n}"
+  },
+  {
+    "id": "cod-gf-03",
+    "chapter": "13. Graph & Grid Traversal",
+    "chapterOrder": 13,
+    "title": "Detect Cycle in Undirected Graph",
+    "difficulty": "Medium",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "Given an undirected graph with N nodes (0 to N-1) and M edges, determine whether it contains a cycle.",
+    "inputFormat": "First line: N and M. Next M lines: `u v`.",
+    "outputFormat": "Print YES if a cycle exists, else NO.",
+    "constraints": "1 <= N <= 10^5, 0 <= M <= 2*10^5",
+    "sampleCases": [
+      {
+        "input": "4 4\n0 1\n1 2\n2 3\n3 0",
+        "output": "YES"
+      },
+      {
+        "input": "4 3\n0 1\n1 2\n2 3",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Run BFS across all connected components keeping `(node, parent)` in the queue.\n2. If a neighbor `nxt` is already visited AND `nxt != parent`, a cycle exists!\n3. (DSU / Union-Find also works cleanly.)",
+    "hinglishSolution": "BFS karte waqt parent node yaad rakho. Agar koi aisa visited neighbor mil jaye jo parent nahi hai → matlab dusre raste se wapas pahunche → CYCLE hai!",
+    "trick": "Don't forget outer loop `for i in range(N)` for disconnected graphs!",
+    "timeComplexity": "O(N + M)",
+    "spaceComplexity": "O(N + M)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, m; cin >> n >> m;\n    vector<vector<int>> adj(n);\n    for (int i = 0; i < m; i++) {\n        int u, v; cin >> u >> v;\n        adj[u].push_back(v); adj[v].push_back(u);\n    }\n    vector<bool> vis(n, false);\n    for (int s = 0; s < n; s++) {\n        if (vis[s]) continue;\n        vis[s] = true;\n        queue<pair<int,int>> q; q.push({s, -1});\n        while (!q.empty()) {\n            auto [u, p] = q.front(); q.pop();\n            for (int v : adj[u]) {\n                if (!vis[v]) { vis[v] = true; q.push({v, u}); }\n                else if (v != p) { cout << \"YES\"; return 0; }\n            }\n        }\n    }\n    cout << \"NO\";\n}"
+  },
+  {
+    "id": "cod-gf-04",
+    "chapter": "13. Graph & Grid Traversal",
+    "chapterOrder": 13,
+    "title": "Course Schedule (Kahn's Topo Sort)",
+    "difficulty": "Hard",
+    "roleTag": "Prime",
+    "source": "TUF TCS NQT Sheet",
+    "statement": "There are N courses labeled 0..N-1 and M prerequisite pairs `(a, b)` meaning course `b` must be completed before course `a`. Determine whether it is possible to finish all courses (i.e., the directed graph has no cycle).",
+    "inputFormat": "First line: N and M. Next M lines: `a b`.",
+    "outputFormat": "Print YES if all courses can be finished, else NO.",
+    "constraints": "1 <= N <= 10^5, 0 <= M <= 2*10^5",
+    "sampleCases": [
+      {
+        "input": "2 1\n1 0",
+        "output": "YES"
+      },
+      {
+        "input": "2 2\n1 0\n0 1",
+        "output": "NO"
+      }
+    ],
+    "approach": "1. Build directed graph `b -> a` and compute `indegree[a]++`.\n2. Push all nodes with `indegree == 0` into a queue.\n3. Pop nodes, decrement neighbor indegrees, push when reaching 0, and count `done`.\n4. Return YES iff `done == N`.",
+    "hinglishSolution": "Kahn's BFS Topological Sort: jinka koi prerequisite nahi (`indegree == 0`), pehle unhe complete karo aur queue se nikalo. Agar end mein saare `N` courses complete ho gaye → YES, warna cycle hai → NO!",
+    "trick": "Kahn's algorithm ek hi shot mein Topo Sort + Directed Cycle Detection dono kar deta hai!",
+    "timeComplexity": "O(N + M)",
+    "spaceComplexity": "O(N + M)",
+    "cppSolution": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    int n, m; cin >> n >> m;\n    vector<vector<int>> adj(n);\n    vector<int> indeg(n, 0);\n    for (int i = 0; i < m; i++) {\n        int a, b; cin >> a >> b;\n        adj[b].push_back(a); indeg[a]++;\n    }\n    queue<int> q;\n    for (int i = 0; i < n; i++) if (indeg[i] == 0) q.push(i);\n    int done = 0;\n    while (!q.empty()) {\n        int u = q.front(); q.pop(); done++;\n        for (int v : adj[u]) if (--indeg[v] == 0) q.push(v);\n    }\n    cout << (done == n ? \"YES\" : \"NO\");\n}"
+  }
+]

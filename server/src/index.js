@@ -1,4 +1,5 @@
 import './config.js';
+import fs from 'node:fs';
 import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
@@ -8,10 +9,17 @@ import { User, Attempt } from './models.js';
 import { auth, fail } from './auth.js';
 import { loadMocks } from './mocks.js';
 import { getAttempt } from './state.js';
+import { execute } from './judgeService.js';
 import { MAX_ATTEMPTS_PER_MOCK, SUBJECT_CATEGORIES } from './config.js';
 import attempts from './routes/attempts.js';
 import compiler from './routes/compiler.js';
 import stats from './routes/stats.js';
+
+const codingSheetPath = new URL('./data/coding/problems.json', import.meta.url);
+function loadCodingSheet() {
+  if (!fs.existsSync(codingSheetPath)) return [];
+  return JSON.parse(fs.readFileSync(codingSheetPath, 'utf8'));
+}
 
 const app = express();
 app.use(cors({ origin: ['http://localhost:5173', process.env.CLIENT_URL].filter(Boolean) }));
@@ -89,6 +97,67 @@ app.get('/api/sections', async (req, res) => {
     full_mock: allMocks.filter(([, m]) => !m.isSectional).map(([id, m]) => formatMockEntry(id, m, list, req.userId)),
     ...grouped,
   });
+});
+
+// Coding Practice Sheet (individual problems + persistent checkmark toggle + C++ compiler runner)
+app.get('/api/coding', async (req, res) => {
+  const problems = loadCodingSheet();
+  const user = await User.findById(req.userId).select('solvedCoding').lean();
+  const solvedSet = new Set(user?.solvedCoding || []);
+
+  const chapterMap = new Map();
+  for (const p of problems) {
+    const ch = p.chapter || 'General';
+    if (!chapterMap.has(ch)) {
+      chapterMap.set(ch, { name: ch, order: p.chapterOrder ?? 999, problems: [] });
+    }
+    chapterMap.get(ch).problems.push({ ...p, solved: solvedSet.has(p.id) });
+  }
+  const chapters = [...chapterMap.values()].sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
+
+  res.json({
+    total: problems.length,
+    solvedCount: problems.filter(p => solvedSet.has(p.id)).length,
+    solvedIds: [...solvedSet],
+    chapters,
+  });
+});
+
+app.post('/api/coding/:problemId/toggle', async (req, res) => {
+  const { problemId } = req.params;
+  if (!problemId || /[.$]/.test(problemId)) fail(400, 'Invalid problem id');
+  const user = await User.findById(req.userId).select('solvedCoding');
+  if (!user) fail(404, 'User not found');
+  const set = new Set(user.solvedCoding || []);
+  let solved;
+  if (set.has(problemId)) {
+    set.delete(problemId);
+    solved = false;
+  } else {
+    set.add(problemId);
+    solved = true;
+  }
+  user.solvedCoding = [...set];
+  await user.save();
+  res.json({ solved, solvedIds: user.solvedCoding, solvedCount: user.solvedCoding.length });
+});
+
+app.post('/api/coding/:problemId/run', async (req, res) => {
+  const { problemId } = req.params;
+  const { source, customStdin } = req.body || {};
+  if (typeof source !== 'string' || !source.trim() || source.length > 50000) {
+    fail(400, 'Please write valid C++ source code (max 50 KB).');
+  }
+  const problem = loadCodingSheet().find(p => p.id === problemId);
+  if (!problem) fail(404, 'Problem not found');
+  const results = [];
+  for (const c of problem.sampleCases || []) {
+    results.push(await execute('cpp', source, c.input, c.output));
+  }
+  const custom = typeof customStdin === 'string' && customStdin.length > 0
+    ? await execute('cpp', source, customStdin)
+    : null;
+  res.json({ results, custom });
 });
 
 app.use('/api/attempts', attempts);
