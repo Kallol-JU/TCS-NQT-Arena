@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-blood-01",
+  "title": "Blood Relations — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Blood Relations",
+  "chapterOrder": 3,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 122–123), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-br1-01",
+        "type": "mcq",
+        "topic": "Pointing to a Photograph",
+        "question": "Pointing to a photograph of a boy, Priya said, 'He is the son of the only son of my mother.' How is Priya related to that boy?",
+        "options": [
+          "Sister",
+          "Aunt",
+          "Mother",
+          "Cousin"
+        ],
+        "correctIndex": 1,
+        "solution": "'Only son of my mother' = Priya's brother. The boy is her brother's son, i.e. her nephew. Therefore, Priya is the boy's Aunt.",
+        "hinglishSolution": "Piche se start karo! 'My mother's only son' = Priya ka bhai (kyunki Priya female hai). 'Son of my brother' = Priya ka bhatija (nephew). Question pooch raha hai 'Priya boy ki kya lagi?' → Aunt (Bua)!",
+        "trick": "Pointing questions mein hamesha 'MY' se sentence ko peeche se todna shuru karo — 100% accuracy!"
+      },
+      {
+        "id": "r-br1-02",
+        "type": "mcq",
+        "topic": "Pointing (Direct Self)",
+        "question": "Pointing to a man in a photo, Rohit said, 'His mother's only daughter is my wife.' How is Rohit related to the man?",
+        "options": [
+          "Brother",
+          "Brother-in-law",
+          "Son",
+          "Uncle"
+        ],
+        "correctIndex": 1,
+        "solution": "The man's mother's only daughter is the man's sister. She is Rohit's wife, so Rohit is the man's brother-in-law.",
+        "hinglishSolution": "Man ki mother ki only daughter = us man ki behen. Wo behen Rohit ki wife hai. Toh Rohit us man ki behen ka pati hua = Brother-in-law (Jija).",
+        "trick": "Always draw 3 quick symbols: (+) Male, (−) Female, (=) Couple, (|) Parent-child."
+      },
+      {
+        "id": "r-br1-03",
+        "type": "mcq",
+        "topic": "Family Tree",
+        "question": "A is the father of B, and B is the brother of C. D is the daughter of C. How is A related to D?",
+        "options": [
+          "Uncle",
+          "Father",
+          "Grandfather",
+          "Brother"
+        ],
+        "correctIndex": 2,
+        "solution": "A is father of both B and C (since B is C's brother). D is C's daughter. Thus A is D's Grandfather.",
+        "hinglishSolution": "Generation chart: A(+) → B(+) — C. C → D(−). A do generation upar hain aur male hain, isliye D ke Grandfather hue.",
+        "trick": "Generation gap count karo: 0 = brother/sister/spouse, +1 = father/mother/uncle/aunt, +2 = grandfather/grandmother."
+      },
+      {
+        "id": "r-br1-04",
+        "type": "mcq",
+        "topic": "Coded Blood Relation",
+        "question": "If A + B means A is the brother of B, A − B means A is the sister of B, and A × B means A is the father of B, then which expression shows 'P is the paternal uncle of R'?",
+        "options": [
+          "P + Q × R",
+          "P × Q + R",
+          "P − Q × R",
+          "R × Q + P"
+        ],
+        "correctIndex": 0,
+        "solution": "P + Q (P is brother of Q) and Q × R (Q is father of R). Therefore P is the brother of R's father, i.e., P is the paternal uncle of R.",
+        "hinglishSolution": "Option A check karo: P + Q matlab P(+) bhai hai Q ka. Q × R matlab Q(+) pita hai R ka. P R ke pita ka bhai hai = Paternal Uncle (Chacha/Tau)!",
+        "trick": "Option elimination trick: P 'uncle' hai toh P MALE hona chahiye! Jis option mein P ke aage '−' (sister) ho usko seedha kaat do."
+      },
+      {
+        "id": "r-br1-05",
+        "type": "mcq",
+        "topic": "Mixed Family",
+        "question": "M is the brother of N. N is the mother of O. P is the father of O. How is M related to P?",
+        "options": [
+          "Brother",
+          "Brother-in-law",
+          "Father",
+          "Uncle"
+        ],
+        "correctIndex": 1,
+        "solution": "N is O's mother and P is O's father, so N and P are husband and wife. M is N's brother, making M the brother-in-law of P.",
+        "hinglishSolution": "N(−) maa hai O ki, aur P(+) pita hai O ka → matlab N aur P husband-wife hain. M(+) bhai hai N ka. Toh M apni behen ke pati (P) ka Brother-in-law (Sala) hua.",
+        "trick": "Couple ke liye (=) mark lagao: P(+) = N(−) — M(+). Ek nazar mein relation dikh jayega."
+      },
+      {
+        "id": "r-br1-06",
+        "type": "mcq",
+        "topic": "In-law Relation",
+        "question": "Ravi is the husband of Meera. Meera is the daughter of Suresh. How is Suresh related to Ravi?",
+        "options": [
+          "Uncle",
+          "Brother-in-law",
+          "Father-in-law",
+          "Grandfather"
+        ],
+        "correctIndex": 2,
+        "solution": "Meera is Ravi's wife and Suresh is Meera's father. Hence Suresh is Ravi's father-in-law.",
+        "hinglishSolution": "Ravi(+) = Meera(−), aur Suresh(+) → Meera(−). Wife ke father = Father-in-law (Sasur).",
+        "trick": "Simple chain ko 1-line tree mein banao — galti ka zero chance."
+      },
+      {
+        "id": "r-br1-07",
+        "type": "mcq",
+        "topic": "Gender Trap",
+        "question": "X is the daughter of Y. Z is the brother of X. W is the father of Z. How is Y related to W?",
+        "options": [
+          "Husband",
+          "Wife",
+          "Sister",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "X and Z are siblings. W is the father of Z (hence also father of X). Since Y is also a parent of X, Y must be the mother of X and therefore the wife of W.",
+        "hinglishSolution": "X aur Z bhai-behen hain. W pita hai Z (aur X) ka. Y bhi parent hai X ka — kyunki W already father (male) hai, toh Y zaroor mother (female) hogi = W ki Wife!",
+        "trick": "TCS mein gender trap bahut aata hai: yahan 'parent' already W(+) tha isliye Y automatically (−) Wife ban gayi!"
+      },
+      {
+        "id": "r-br1-08",
+        "type": "mcq",
+        "topic": "Pointing (Only Daughter)",
+        "question": "Introducing a woman, Rajesh said, 'She is the daughter of my grandfather's only son.' How is the woman related to Rajesh?",
+        "options": [
+          "Aunt",
+          "Sister",
+          "Mother",
+          "Niece"
+        ],
+        "correctIndex": 1,
+        "solution": "Rajesh's grandfather's only son is Rajesh's father. The daughter of Rajesh's father is Rajesh's sister.",
+        "hinglishSolution": "'My grandfather's only son' = Rajesh ke pita (father). Unki daughter = Rajesh ki behen (Sister)!",
+        "trick": "Jab 'only son of grandfather' likha ho, toh seedha 'FATHER' substitute kar do."
+      },
+      {
+        "id": "r-br1-09",
+        "type": "mcq",
+        "topic": "Three Generations",
+        "question": "A is the mother of B. B is the father of C. C is the sister of D. How is D related to A?",
+        "options": [
+          "Grandson",
+          "Granddaughter",
+          "Grandchild (gender unknown)",
+          "Son"
+        ],
+        "correctIndex": 2,
+        "solution": "A is the grandmother of both C and D. C is female (sister of D), but D's gender is not specified, so D is A's grandchild (cannot determine grandson vs granddaughter).",
+        "hinglishSolution": "A(−) → B(+) → C(−) — D(?). D ka gender kahin nahi diya! Isliye ye Grandson ya Granddaughter dono ho sakta hai → Grandchild (gender unknown).",
+        "trick": "Kabhi bhi naam ya 'sister of D' dekh ke D ka gender assume mat karo — C female hai, D kuch bhi ho sakta hai!"
+      },
+      {
+        "id": "r-br1-10",
+        "type": "mcq",
+        "topic": "Spouse's Parent",
+        "question": "P is the son of Q. Q is the sister of R. R is the mother of S. How is P related to S?",
+        "options": [
+          "Brother",
+          "Cousin",
+          "Uncle",
+          "Nephew"
+        ],
+        "correctIndex": 1,
+        "solution": "Q and R are sisters. P is Q's son and S is R's child. Children of siblings are cousins.",
+        "hinglishSolution": "Q(−) aur R(−) dono sisters hain. P unmein se Q ka beta hai aur S R ka bachcha hai. Dono same generation mein hain → Cousins!",
+        "trick": "Same generation + different parents (jo siblings hon) = ALWAYS Cousin."
+      }
+    ]
+  }
+}

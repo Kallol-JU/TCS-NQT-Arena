@@ -1,0 +1,160 @@
+{
+  "id": "reasoning-seating-01",
+  "title": "Seating Arrangements — Mock 1 (Linear)",
+  "sectionKey": "reasoning",
+  "chapter": "Seating Arrangements (Linear & Circular)",
+  "chapterOrder": 6,
+  "mockNumber": 1,
+  "durationSec": 1080,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (5–10 Qs), Tcs_prime_2027.pdf (pp. 129–131).",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-st1-01",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 1)",
+        "question": "Six friends A, B, C, D, E and F sit in a single row facing North: E sits at the extreme left end; D sits at the extreme right end; C sits third from the left; B sits immediately between C and A; F sits immediately to the right of E. Who sits second from the right?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "F"
+        ],
+        "correctIndex": 0,
+        "solution": "Order (L→R): E – F – C – B – A – D. Second from the right is A.",
+        "hinglishSolution": "Order banao (Left → Right): [1:E] [2:F] [3:C] [4:B] [5:A] [6:D]. Right end se 2nd seat = A.",
+        "trick": "North facing mein aapka Left = unka Left, aapka Right = unka Right!"
+      },
+      {
+        "id": "r-st1-02",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 1)",
+        "question": "Six friends A, B, C, D, E and F sit in a single row facing North: E sits at the extreme left end; D sits at the extreme right end; C sits third from the left; B sits immediately between C and A; F sits immediately to the right of E. Who sits immediately to the left of C?",
+        "options": [
+          "E",
+          "F",
+          "B",
+          "A"
+        ],
+        "correctIndex": 1,
+        "solution": "Order: E – F – C – B – A – D. Immediately left of C is F.",
+        "hinglishSolution": "Order: E – F – C – B – A – D. C ke turant left mein F baitha hai.",
+        "trick": "Extreme ends (E left, D right) pehle fill karo, baaki apne aap fit ho jayenge."
+      },
+      {
+        "id": "r-st1-03",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 1)",
+        "question": "Six friends A, B, C, D, E and F sit in a single row facing North: E sits at the extreme left end; D sits at the extreme right end; C sits third from the left; B sits immediately between C and A; F sits immediately to the right of E. How many persons sit between F and A?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "Between F (pos 2) and A (pos 5) sit C (pos 3) and B (pos 4) — 2 persons.",
+        "hinglishSolution": "F seat 2 pe hai, A seat 5 pe hai. Beech mein C (3) aur B (4) → 2 log.",
+        "trick": "Count formula: |pos1 − pos2| − 1 = |5 − 2| − 1 = 2."
+      },
+      {
+        "id": "r-st1-04",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 1)",
+        "question": "Six friends A, B, C, D, E and F sit in a single row facing North: E sits at the extreme left end; D sits at the extreme right end; C sits third from the left; B sits immediately between C and A; F sits immediately to the right of E. What is the position of B from the left end?",
+        "options": [
+          "2nd",
+          "3rd",
+          "4th",
+          "5th"
+        ],
+        "correctIndex": 2,
+        "solution": "Order: E(1) – F(2) – C(3) – B(4) – A(5) – D(6). B is 4th from the left.",
+        "hinglishSolution": "E(1), F(2), C(3), B(4), A(5), D(6) → B left se 4th position pe hai.",
+        "trick": "Row ke seats 1..N number karke fill karo — counting error zero ho jata hai."
+      },
+      {
+        "id": "r-st1-05",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 2)",
+        "question": "Seven friends A, B, C, D, E, F and G sit in a row facing North: A sits in the exact middle; E sits at the extreme left; B sits at the extreme right; F sits immediately between E and G; D sits immediately to the right of A; C sits immediately between D and B. Who sits immediately to the left of A?",
+        "options": [
+          "F",
+          "G",
+          "D",
+          "C"
+        ],
+        "correctIndex": 1,
+        "solution": "Order (L→R): E – F – G – A – D – C – B. Immediately left of A is G.",
+        "hinglishSolution": "Order: [1:E] [2:F] [3:G] [4:A] [5:D] [6:C] [7:B]. A (middle) ke turant left mein G hai.",
+        "trick": "Odd number (7) mein exact middle hamesha (N+1)/2 = 4th seat hoti hai!"
+      },
+      {
+        "id": "r-st1-06",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 2)",
+        "question": "Seven friends A, B, C, D, E, F and G sit in a row facing North: A sits in the exact middle; E sits at the extreme left; B sits at the extreme right; F sits immediately between E and G; D sits immediately to the right of A; C sits immediately between D and B. Who sits third from the right end?",
+        "options": [
+          "A",
+          "D",
+          "C",
+          "G"
+        ],
+        "correctIndex": 1,
+        "solution": "Right to left: B(1), C(2), D(3). Third from right is D.",
+        "hinglishSolution": "Right end se count karo: B(1st), C(2nd), D(3rd) → Answer = D.",
+        "trick": "Left se pos = Total + 1 − Right pos = 7 + 1 − 3 = 5th seat = D."
+      },
+      {
+        "id": "r-st1-07",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 2)",
+        "question": "Seven friends A, B, C, D, E, F and G sit in a row facing North: A sits in the exact middle; E sits at the extreme left; B sits at the extreme right; F sits immediately between E and G; D sits immediately to the right of A; C sits immediately between D and B. Which pair sits immediately next to D?",
+        "options": [
+          "A and C",
+          "G and C",
+          "C and B",
+          "F and A"
+        ],
+        "correctIndex": 0,
+        "solution": "Order: E – F – G – A – D – C – B. Immediate neighbours of D are A and C.",
+        "hinglishSolution": "D seat 5 pe hai. Left mein A (4) aur right mein C (6) → A and C.",
+        "trick": "Ek baar poora order likh lo, phir uske saare 4-5 questions 10 seconds mein nikal jate hain!"
+      },
+      {
+        "id": "r-st1-08",
+        "type": "mcq",
+        "topic": "Linear Seating (Set 2)",
+        "question": "Seven friends A, B, C, D, E, F and G sit in a row facing North: A sits in the exact middle; E sits at the extreme left; B sits at the extreme right; F sits immediately between E and G; D sits immediately to the right of A; C sits immediately between D and B. How many persons sit between E and D?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "solution": "Between E (pos 1) and D (pos 5) sit F, G, A — 3 persons.",
+        "hinglishSolution": "E(1) aur D(5) ke beech F(2), G(3), A(4) → 3 persons.",
+        "trick": "Difference minus 1: 5 − 1 − 1 = 3."
+      },
+      {
+        "id": "r-st1-09",
+        "type": "mcq",
+        "topic": "Linear Seating (Single)",
+        "question": "Five friends P, Q, R, S, T sit in a row facing North. P is to the right of Q and left of R. S is at the extreme right end, and T is at the extreme left end. Who sits in the middle?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 0,
+        "solution": "Ends: T(1) and S(5). Remaining: Q – P – R. Full row: T – Q – P – R – S. Middle is P.",
+        "hinglishSolution": "Ends fix karo: [1:T] _ _ _ [5:S]. Beech mein order diya hai Q – P – R. Full row: T – Q – P – R – S. Middle = P!",
+        "trick": "Fixed endpoints ko sabse pehle rakho, beech ki chain seedha slide in ho jati hai."
+      }
+    ]
+  }
+}

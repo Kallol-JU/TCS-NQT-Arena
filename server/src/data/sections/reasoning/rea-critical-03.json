@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-critical-03",
+  "title": "Critical Reasoning — Mock 3 (IndiaBIX Course of Action & Logical Problems)",
+  "sectionKey": "reasoning",
+  "chapter": "Critical Reasoning",
+  "chapterOrder": 8,
+  "mockNumber": 3,
+  "durationSec": 780,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "IndiaBIX Logical Reasoning — Course of Action & Logical Problems.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-crt3-01",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: A large number of people in ward X of the city are diagnosed to be suffering from a fatal malaria type.\nCourse of Action:\nI. The city municipal authority should take immediate steps to carry out extensive fumigation in ward X.\nII. The people in the area should be advised to take steps to avoid mosquito bites.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 3,
+        "solution": "Both actions directly address the fatal malaria outbreak: fumigation eliminates mosquitoes (root cause), and advising residents helps prevent immediate infections.",
+        "hinglishSolution": "Dono actions sahi aur practical hain! I (fumigation) machhar khatam karne ka government step hai, aur II (logo ko alert karna) immediate safety hai. Isliye Both I and II follow.",
+        "trick": "Medical/health outbreak wale questions mein usually (1) authority action + (2) public awareness dono valid hote hain."
+      },
+      {
+        "id": "r-crt3-02",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: Severe drought is reported to have set in several parts of the country.\nCourse of Action:\nI. Government should immediately make arrangement for providing financial assistance to those affected.\nII. Food, water and fodder should immediately be sent to all these areas to save the people and cattle.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 1,
+        "solution": "Per IndiaBIX: In a drought, providing essential survival items (food, water, fodder) is the immediate priority. Blanketed financial assistance to all creates an undue burden on resources without directly addressing acute shortages.",
+        "hinglishSolution": "Drought (sukha) ke waqt sabse immediate zaroorat khana, paani aur chara (II) hai. Sabko direct financial assistance (I) dena government budget pe unnecessary load daalega. Isliye IndiaBIX standard ke hisaab se Only II follows.",
+        "trick": "Disaster questions mein 'immediate survival aid (food/water/shelter)' hamesha 'blanket cash to everyone' se zyada valid hota hai."
+      },
+      {
+        "id": "r-crt3-03",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: The public-sector airline Vayudoot has been incurring heavy losses — Rs 153 crore in the last financial year.\nCourse of Action:\nI. Vayudoot should be directed to reduce wasteful expenditure and to increase passenger fare.\nII. An amount of Rs 300 crore should be provided to Vayudoot to make it economically viable.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 0,
+        "solution": "To fix recurring heavy losses sustainably, the airline must cut wasteful spending and adjust revenue/fares (I). Simply injecting Rs 300 crore (II) does not solve the root cause of losses.",
+        "hinglishSolution": "Agar company wasteful kharche ki wajah se loss mein hai, to use aur ₹300 crore de dena (II) problem solve nahi karega — paisa phir doob jayega. Root cause fix karna (wasteful expenditure kam karna, fare revise karna = I) hi sahi step hai.",
+        "trick": "Loss-making org mein hamesha 'fix root cause / cut waste' choose karo, 'blindly pump more cash' reject karo."
+      },
+      {
+        "id": "r-crt3-04",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: A large number of people die every year due to drinking polluted water during the summer.\nCourse of Action:\nI. The government should make adequate arrangements to provide safe drinking water to all its citizens.\nII. The people should be educated about the dangers of drinking polluted water.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 3,
+        "solution": "Both actions are practical and complementary: providing clean water removes the hazard, and public education reduces risky consumption.",
+        "hinglishSolution": "Dono zaroori hain: Sarkar clean water supply kare (I) aur log polluted water ke dangers ke baare mein aware hon (II). Dono ek dusre ko support karte hain → Both I and II follow.",
+        "trick": "Jab ek step infrastructure fix kare aur dusra public awareness badhaye, dono follow karte hain."
+      },
+      {
+        "id": "r-crt3-05",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: Frequent landslides on hilly railway tracks have been causing major accidents and disruptions.\nCourse of Action:\nI. Railway authorities should deploy pilot engines ahead of passenger trains to alert drivers.\nII. Iron meshes should be installed on vulnerable hill slopes to hold back loose rocks.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 2,
+        "solution": "Per IndiaBIX: Either deploying pilot engines to alert trains early OR securing slopes with iron meshes is a workable measure to prevent landslide accidents.",
+        "hinglishSolution": "Landslide accidents rokne ke liye ya to pilot engines chalaye jayein (I) ya phir hill slopes pe iron mesh laga diya jaye (II) — dono alag-alag complete alternatives hain. Isliye Either I or II follows.",
+        "trick": "Jab do independent, self-sufficient solutions hon (aur ek se kaam chal jaye), IndiaBIX mein 'Either I or II' check karo."
+      },
+      {
+        "id": "r-crt3-06",
+        "type": "mcq",
+        "topic": "Course of Action (IndiaBIX)",
+        "question": "Statement: Rapid population growth is straining the country's resources and infrastructure.\nCourse of Action:\nI. The government should revitalise its family planning programmes.\nII. Mass media should be used to educate people about the benefits of small families.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "correctIndex": 3,
+        "solution": "Revitalising family planning programmes (I) and educating citizens via mass media (II) are both positive, non-coercive, mutually reinforcing actions.",
+        "hinglishSolution": "Family planning programme ko strong karna (I) aur media se awareness phailana (II) dono positive aur non-forced steps hain → Both I and II follow.",
+        "trick": "Positive awareness + policy implementation = almost always Both follow."
+      },
+      {
+        "id": "r-crt3-07",
+        "type": "mcq",
+        "topic": "Logical Problems (IndiaBIX)",
+        "question": "Tanya is older than Eric. Cliff is older than Tanya. Eric is older than Cliff. If the first two statements are true, the third statement is:",
+        "options": [
+          "True",
+          "False",
+          "Uncertain",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "From the first two statements: Cliff > Tanya > Eric. Therefore, Cliff is older than Eric, making 'Eric is older than Cliff' definitely False.",
+        "hinglishSolution": "First 2 lines se order banao: Cliff > Tanya > Eric. Ab 3rd line bol rahi hai Eric > Cliff — jo seedha galat (False) hai!",
+        "trick": "A > B aur B > C diya ho to line draw karke (C < B < A) turant check karo, dimag mein confuse mat ho."
+      },
+      {
+        "id": "r-crt3-08",
+        "type": "mcq",
+        "topic": "Logical Problems (IndiaBIX)",
+        "question": "Blueberries cost more than strawberries. Blueberries cost less than raspberries. Raspberries cost more than both strawberries and blueberries. If the first two statements are true, the third statement is:",
+        "options": [
+          "True",
+          "False",
+          "Uncertain",
+          "Cannot be determined"
+        ],
+        "correctIndex": 0,
+        "solution": "Blueberries > Strawberries and Raspberries > Blueberries. Combining gives Raspberries > Blueberries > Strawberries, so the third statement is True.",
+        "hinglishSolution": "Order: Raspberries > Blueberries > Strawberries. 3rd statement kehta hai Raspberries dono se mehange hain — bilkul True!",
+        "trick": "Sabse bada element verify karo: agar R > B aur B > S, to R > dono guaranteed True."
+      },
+      {
+        "id": "r-crt3-09",
+        "type": "mcq",
+        "topic": "Logical Problems (IndiaBIX)",
+        "question": "All the trees in the park are flowering trees. Some of the trees in the park are dogwoods. All dogwoods in the park are flowering trees. If the first two statements are true, the third statement is:",
+        "options": [
+          "True",
+          "False",
+          "Uncertain",
+          "Cannot be determined"
+        ],
+        "correctIndex": 0,
+        "solution": "Since every tree in the park is a flowering tree, any subset of park trees (including dogwoods in the park) must also be flowering trees → True.",
+        "hinglishSolution": "Park ke SAARE ped flowering hain. Kuch ped dogwoods hain — jo park ke hi andar hain, isliye wo bhi flowering hi honge → True!",
+        "trick": "Subset rule: Agar 'All A are B' aur 'X is inside A', to 'All X are B' 100% True hota hai."
+      },
+      {
+        "id": "r-crt3-10",
+        "type": "mcq",
+        "topic": "Logical Problems (IndiaBIX)",
+        "question": "Mara runs faster than Gail. Lily runs faster than Mara. Gail runs faster than Lily. If the first two statements are true, the third statement is:",
+        "options": [
+          "True",
+          "False",
+          "Uncertain",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "From the first two statements: Lily > Mara > Gail. Hence Gail cannot run faster than Lily → False.",
+        "hinglishSolution": "Order banao: Lily > Mara > Gail. 3rd statement ulta bol raha hai (Gail > Lily) → False!",
+        "trick": "Inequality chain (L > M > G) mein sabse chhota kabhi sabse bade se bada nahi ho sakta."
+      }
+    ]
+  }
+}

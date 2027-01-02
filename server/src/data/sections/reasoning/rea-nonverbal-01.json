@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-nonverbal-01",
+  "title": "Non-Verbal & Visual Reasoning — Mock 1 (Cube Nets, Grids, Mirror/Water & Paper Folding)",
+  "sectionKey": "reasoning",
+  "chapter": "Non-Verbal & Visual Reasoning",
+  "chapterOrder": 11,
+  "mockNumber": 1,
+  "durationSec": 720,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 12 (3–5 Qs: Water/Mirror Image, Paper Folding), Tcs_prime_2027.pdf (pp. 117–121 Cube Nets & Counting).",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-nv1-01",
+        "type": "mcq",
+        "topic": "Cube Net Folding (PDF)",
+        "question": "In a standard cross-shaped cube net, the middle row has faces [2, 6, 1, 3] from left to right. Face 4 is attached directly above face 6, and face 5 is attached directly below face 6. When folded into a cube, which face is opposite to 5?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 3,
+        "solution": "In a row of 4 faces [2, 6, 1, 3], alternate faces are opposite: 2↔1 and 6↔3. The remaining two wing faces (4 above 6, and 5 below 6) fold up to face each other: 4↔5. So opposite to 5 is 4.",
+        "hinglishSolution": "Seedha alternate rule lagao! Row [2, 6, 1, 3] mein ek chhod kar ek opposite: 2↔1, 6↔3. Bache hue 2 wing faces (4 aur 5) aapas mein opposite honge: 4↔5!",
+        "trick": "Cross net mein 4-face wali line ke dono side wale 'wings' hamesha ek-dusre ke opposite hote hain."
+      },
+      {
+        "id": "r-nv1-02",
+        "type": "mcq",
+        "topic": "Cube Net Folding (PDF)",
+        "question": "A staircase cube net has 3 rows aligned diagonally:\nRow 1: [6, 4]\nRow 2: [3, 2] (3 directly below 4)\nRow 3: [5, 1] (5 directly below 2)\nWhen folded, which face is opposite to 4?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "correctIndex": 3,
+        "solution": "Using the Z-shape rule on staircase nets: in any 3×2/Z strip, the two outer corners of the Z are opposite. Here 4–3–2–5 forms a Z/stair, so 4↔5; similarly 6–4–3–2 gives 6↔2; remaining pair 3↔1. Opposite to 4 is 5.",
+        "hinglishSolution": "Staircase net mein 'Z-rule' lagao: 6→4→3→2 ke dono ends (6 aur 2) opposite. 4→3→2→5 ke ends (4 aur 5) opposite. Bache 3↔1. Isliye 4 ke opposite 5!",
+        "trick": "Staircase net = 3 steps ka 'Z' banao — start aur end faces hamesha opposite hote hain."
+      },
+      {
+        "id": "r-nv1-03",
+        "type": "mcq",
+        "topic": "Cube Net Folding (PDF)",
+        "question": "In a shifted two-row cube net:\nRow 1: [3, 2, 1]\nRow 2: [6, 5, 4] (6 is below 2, 5 is below 1, and 4 is to the right of 5)\nWhen folded into a cube, which face is opposite to 1?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 0,
+        "solution": "In the shifted two-row net (3,2,1 on top; 6,5,4 shifted under 2,1,+1), alternate faces in each horizontal row are opposite: 3↔1 (top row) and 6↔4 (bottom row). The remaining pair is 2↔5. So opposite to 1 is 3.",
+        "hinglishSolution": "Horizontal row mein ek chhod kar ek opposite: top row [3, 2, 1] mein 3↔1! Bottom row [6, 5, 4] mein 6↔4. Bache 2↔5. So 1 ke opposite 3.",
+        "trick": "Jab bhi 3 faces ek straight line mein dikhein (3-2-1), unke dono ends (3 aur 1) 100% opposite hote hain."
+      },
+      {
+        "id": "r-nv1-04",
+        "type": "mcq",
+        "topic": "Cube Net Folding (PDF)",
+        "question": "In a cube net, the middle row is [6, 1, 5, 4]. Face 3 is attached directly above face 6, and face 2 is attached directly below face 4. When folded, which face is opposite to 3?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "solution": "From the middle row [6, 1, 5, 4], alternate faces are opposite: 6↔5 and 1↔4. The two remaining faces attached on opposite sides of the row (3 on top, 2 on bottom) must be opposite to each other: 3↔2.",
+        "hinglishSolution": "Row [6, 1, 5, 4] mein alternate pairs: 6↔5 aur 1↔4. Ab sirf 3 (upar) aur 2 (neeche) bache — wahi dono aapas mein opposite hain: 3↔2!",
+        "trick": "Chahe top aur bottom faces same column mein na hon, agar wo row ke opposite sides pe hain to hamesha ek-dusre ke opposite honge!"
+      },
+      {
+        "id": "r-nv1-05",
+        "type": "mcq",
+        "topic": "Triangle Counting (PDF)",
+        "question": "A large triangle has 4 straight line segments drawn from the top apex down to the base, dividing the base into 5 equal parts. How many total triangles are formed in the figure?",
+        "options": [
+          "10",
+          "12",
+          "15",
+          "20"
+        ],
+        "correctIndex": 2,
+        "solution": "Number the base segments 1, 2, 3, 4, 5. Total triangles = 1 + 2 + 3 + 4 + 5 = 15 (formula: n(n+1)/2 for n=5 base parts).",
+        "hinglishSolution": "Base ke parts ko number do: 1, 2, 3, 4, 5. Sabko jod do: 1+2+3+4+5 = 15 triangles!",
+        "trick": "Shortcut formula: n(n+1)/2, jahan n = base ke chhote parts ki ginti (yahan 5×6/2 = 15)."
+      },
+      {
+        "id": "r-nv1-06",
+        "type": "mcq",
+        "topic": "Square Counting in Grid (PDF)",
+        "question": "How many total squares (of all sizes: 1×1, 2×2, 3×3, 4×4) are present in a 4×4 grid?",
+        "options": [
+          "16",
+          "24",
+          "30",
+          "32"
+        ],
+        "correctIndex": 2,
+        "solution": "Total squares in an n×n grid = 1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30.",
+        "hinglishSolution": "Sirf 16 (1×1) count karke ruk mat jana! Har size ke squares add karo: 4² + 3² + 2² + 1² = 16 + 9 + 4 + 1 = 30.",
+        "trick": "Formula yaad rakho: n×n grid mein squares = Σk² → 3×3=14, 4×4=30, 5×5=55."
+      },
+      {
+        "id": "r-nv1-07",
+        "type": "mcq",
+        "topic": "Mirror Image — Clock Time",
+        "question": "A clock seen in a vertical plane mirror shows 4:25. What is the actual time shown by the clock?",
+        "options": [
+          "7:25",
+          "7:35",
+          "8:35",
+          "8:25"
+        ],
+        "correctIndex": 1,
+        "solution": "For a vertical mirror image of a clock, subtract from 11:60 (i.e., 12:00): 11:60 − 4:25 = 7:35.",
+        "hinglishSolution": "Mirror time nikalne ke liye seedha 11:60 mein se given time ghata do: 11:60 − 4:25 = 7:35.",
+        "trick": "Magic trick: Vertical mirror clock = 11:60 − T (aur agar time 11:01–12:59 ho to 23:60 − T)."
+      },
+      {
+        "id": "r-nv1-08",
+        "type": "mcq",
+        "topic": "Water Image — Clock Time",
+        "question": "If a clock shows 3:20, what time will its reflection appear to show in still water (horizontal mirror)?",
+        "options": [
+          "3:10",
+          "2:40",
+          "3:40",
+          "9:10"
+        ],
+        "correctIndex": 0,
+        "solution": "For water image (horizontal reflection), subtract from 18:30 (or 17:90 if minutes > 30): 18:30 − 3:20 = 15:10, which is 3:10 on a 12-hour clock.",
+        "hinglishSolution": "Water image ke liye 18:30 mein se ghatao: 18:30 − 3:20 = 15:10 = 3:10!",
+        "trick": "Magic trick: Water image clock = 18:30 − T (minutes ≤ 30) ya 17:90 − T (minutes > 30)."
+      },
+      {
+        "id": "r-nv1-09",
+        "type": "mcq",
+        "topic": "Mirror Image — Capital Letters",
+        "question": "How many letters in the word 'MOTHER' appear identical in a vertical plane mirror?",
+        "options": [
+          "2 (M, O)",
+          "3 (M, O, T)",
+          "4 (M, O, T, H)",
+          "5 (M, O, T, H, E)"
+        ],
+        "correctIndex": 2,
+        "solution": "Vertical mirror symmetry keeps letters unchanged if their left and right halves are identical: M, O, T, H are vertically symmetric (4 letters). E and R flip left-to-right.",
+        "hinglishSolution": "Vertical mirror mein left aur right palat jata hai. Jo letters beech se vertical line draw karne pe same dikhein wahi unchanged rehte hain: M, O, T, H (4 letters). E aur R ulte ho jayenge.",
+        "trick": "11 letters vertical mirror mein SAME dikhte hain: A, H, I, M, O, T, U, V, W, X, Y (yaad rakho: 'A HI MOTU VWXY')."
+      },
+      {
+        "id": "r-nv1-10",
+        "type": "mcq",
+        "topic": "Paper Folding & Cutting",
+        "question": "A square sheet of paper is folded in half vertically (left onto right), and then folded in half horizontally (top onto bottom) to form a smaller square. A single circular hole is punched near the center of this folded square (not on any edge). When completely unfolded, how many holes will appear?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "correctIndex": 2,
+        "solution": "Each fold doubles the number of layers: 1 sheet → 2 layers (1st fold) → 4 layers (2nd fold). Punching 1 hole through the interior of all 4 layers produces 4 symmetric holes when unfolded.",
+        "hinglishSolution": "Har fold layers ko double kar deta hai: start = 1 layer, 1st fold = 2 layers, 2nd fold = 4 layers. Beech mein 1 hole maaro to kholne pe 4 holes dikhenge!",
+        "trick": "Shortcut: Interior holes = (punches) × 2^(number of complete folds). Edge/corner punches count kam hote hain!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-coding-02",
+  "title": "Coding–Decoding & Alphabets — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Coding–Decoding & Alphabets",
+  "chapterOrder": 1,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (4–5 Qs), Tcs_prime_2027.pdf (pp. 106–108), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-cd2-01",
+        "type": "mcq",
+        "topic": "Backward Shift (-2)",
+        "question": "In a certain code language, 'DELHI' is written as 'BCJFG'. How will 'MUMBAI' be written?",
+        "options": [
+          "LTLAZH",
+          "KSKZYG",
+          "KSKZYH",
+          "JRJYXF"
+        ],
+        "correctIndex": 1,
+        "solution": "Each letter shifts backward by -2 positions: D→B, E→C, L→J, H→F, I→G. Thus MUMBAI → KSKZYG.",
+        "hinglishSolution": "Har letter 2 step peeche ja raha hai (-2): D-2=B, E-2=C, L-2=J, H-2=F, I-2=G. Same MUMBAI pe lagao: M→K, U→S, M→K, B→Z (cyclic!), A→Y, I→G = KSKZYG.",
+        "trick": "A aur B se peeche jate waqt cyclic wrap yaad rakho: A-1=Z, A-2=Y, B-2=Z."
+      },
+      {
+        "id": "r-cd2-02",
+        "type": "mcq",
+        "topic": "Pair-wise Swap",
+        "question": "If 'MARKET' is coded as 'AMKRTE', what is the code for 'LAPTOP'?",
+        "options": [
+          "ALTQPO",
+          "ALTPPO",
+          "LAPOPT",
+          "ALPPOT"
+        ],
+        "correctIndex": 1,
+        "solution": "Adjacent pairs of letters are swapped: MA→AM, RK→KR, ET→TE. Applying the same to LAPTOP: LA→AL, PT→TP, OP→PO gives ALTPPO.",
+        "hinglishSolution": "Do-do letters ka pair bana ke apas mein swap karo: MARKET → (MA)(RK)(ET) → (AM)(KR)(TE) = AMKRTE. Ab LAPTOP → (LA)(PT)(OP) → (AL)(TP)(PO) = ALTPPO.",
+        "trick": "Jab code mein bilkul wahi letters hon jo original word mein hain, toh swap/rearrangement pattern hai — pairs ya half-reverse check karo."
+      },
+      {
+        "id": "r-cd2-03",
+        "type": "mcq",
+        "topic": "Vowel/Consonant Rule",
+        "question": "In a certain code, 'LOGIC' is written as 'KPFJB'. How will 'INDIA' be coded?",
+        "options": [
+          "JMEJB",
+          "JMCJB",
+          "HMEHB",
+          "JMFJB"
+        ],
+        "correctIndex": 1,
+        "solution": "Vowels shift +1 and consonants shift -1. LOGIC: L(-1)=K, O(+1)=P, G(-1)=F, I(+1)=J, C(-1)=B. For INDIA: I(+1)=J, N(-1)=M, D(-1)=C, I(+1)=J, A(+1)=B → JMCJB.",
+        "hinglishSolution": "TCS ka favourite trick: Vowel mein +1 aur Consonant mein -1! Check karo LOGIC: L(c)→K, O(v)→P, G(c)→F, I(v)→J, C(c)→B. Ab INDIA pe lagao: I(v)+1=J, N(c)-1=M, D(c)-1=C, I(v)+1=J, A(v)+1=B = JMCJB.",
+        "trick": "Agar shift random lage (+1 aur -1 bina alternating pattern ke), toh turant Vowel vs Consonant rule check karo."
+      },
+      {
+        "id": "r-cd2-04",
+        "type": "mcq",
+        "topic": "Chinese Coding (Shared Code)",
+        "question": "In a code language:\n'work hard daily' = 'ti mo ra'\n'daily effort pays' = 'ra si ko'\n'hard work pays' = 'mo ti ko'\nWhat does 'effort' stand for?",
+        "options": [
+          "ra",
+          "si",
+          "ko",
+          "ti"
+        ],
+        "correctIndex": 1,
+        "solution": "Comparing 1 & 2: 'daily' = 'ra'. Comparing 2 & 3: 'pays' = 'ko'. Only 'effort' remains in line 2, so 'effort' = 'si'.",
+        "hinglishSolution": "Line 1 aur 2 mein 'daily' common hai → 'ra'. Line 2 aur 3 mein 'pays' common hai → 'ko'. Ab Line 2 mein sirf 'effort' bacha aur code mein sirf 'si'!",
+        "trick": "Jo word poochha hai, uske aas-paas ke saare words ko doosri lines se kaat do — jo code akela bachega wahi answer hai."
+      },
+      {
+        "id": "r-cd2-05",
+        "type": "mcq",
+        "topic": "Alphabet Position Sum",
+        "question": "If TCS = 42, then what is NQT equal to using the same position-sum rule?",
+        "options": [
+          "49",
+          "51",
+          "53",
+          "55"
+        ],
+        "correctIndex": 1,
+        "solution": "T(20)+C(3)+S(19) = 42. Similarly, N(14)+Q(17)+T(20) = 51.",
+        "hinglishSolution": "Normal alphabet positions jodi hain: T(20)+C(3)+S(19) = 42. NQT ke liye: N(14) + Q(17) + T(20) = 51.",
+        "trick": "Letter numbers fast yaad karne ke liye 'CFILORUX' (3,6,9,12,15,18,21,24) aur 'EJOTY' (5,10,15,20,25) use karo."
+      },
+      {
+        "id": "r-cd2-06",
+        "type": "mcq",
+        "topic": "Symbol/Number Mapping",
+        "question": "If PAINT is coded as 74128 and EXCEL is coded as 93596, how is ACCEPT coded?",
+        "options": [
+          "455978",
+          "455987",
+          "433978",
+          "459578"
+        ],
+        "correctIndex": 0,
+        "solution": "Direct substitution: A=4, C=5, E=9, P=7, T=8. Therefore ACCEPT = 4-5-5-9-7-8 = 455978.",
+        "hinglishSolution": "Direct letter-to-digit mapping hai! PAINT → P=7, A=4, I=1, N=2, T=8. EXCEL → E=9, X=3, C=5, E=9, L=6. Ab ACCEPT mein values rakho: A=4, C=5, C=5, E=9, P=7, T=8 → 455978.",
+        "trick": "Agar pooche gaye word ke SAARE letters upar diye gaye example words mein maujood hon, toh 99% chance hai ki woh direct substitution coding hai."
+      },
+      {
+        "id": "r-cd2-07",
+        "type": "mcq",
+        "topic": "Alphabet Gap Counting",
+        "question": "How many pairs of letters in the word 'CREDIBLE' have the same number of letters between them as in the English alphabet (counting both forward and backward)?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "correctIndex": 2,
+        "solution": "Matching pairs are C(1)-E(3), E(3)-D(4), E(3)-B(6), D(4)-B(6) — a total of 4 pairs.",
+        "hinglishSolution": "Word ko numbers mein likho: C(3) R(18) E(5) D(4) I(9) B(2) L(12) E(5). Jahan |position diff| == |letter value diff|, wahi pair valid hai: C(1)-E(3), E(3)-D(4), E(3)-B(6), D(4)-B(6). Total = 4 pairs.",
+        "trick": "Letters se ginti karne mein galti hoti hai — hamesha numbers (A=1..Z=26) upar likh kar forward & backward +1,+2,+3 count karo."
+      },
+      {
+        "id": "r-cd2-08",
+        "type": "mcq",
+        "topic": "Alternating Shift (+1, -1)",
+        "question": "In a code, 'TRAIN' is written as 'UQBHO'. What is the code for 'PLANE'?",
+        "options": [
+          "QKBMF",
+          "QKBMD",
+          "QMBMF",
+          "QKBME"
+        ],
+        "correctIndex": 0,
+        "solution": "Alternating +1, -1: T(+1)=U, R(-1)=Q, A(+1)=B, I(-1)=H, N(+1)=O. For PLANE: P(+1)=Q, L(-1)=K, A(+1)=B, N(-1)=M, E(+1)=F → QKBMF.",
+        "hinglishSolution": "TRAIN → UQBHO mein shift check karo: T+1=U, R-1=Q, A+1=B, I-1=H, N+1=O. Same alternating +1, -1 rule PLANE pe lagao: P+1=Q, L-1=K, A+1=B, N-1=M, E+1=F = QKBMF.",
+        "trick": "Pehle 2 letters mein agar +1 aur -1 dikhe, toh 3rd letter check karke confirm kar lo ki alternating rule chal raha hai."
+      },
+      {
+        "id": "r-cd2-09",
+        "type": "mcq",
+        "topic": "Letter Position (Middle Letter)",
+        "question": "Which letter is exactly midway between the 7th letter from the left and the 19th letter from the left in the English alphabet?",
+        "options": [
+          "L",
+          "M",
+          "N",
+          "O"
+        ],
+        "correctIndex": 1,
+        "solution": "Average of positions = (7 + 19) / 2 = 13. The 13th letter of the alphabet is M.",
+        "hinglishSolution": "Jab dono positions ek hi side (Left) se di hon, toh bas average nikaal lo: (7 + 19) / 2 = 26 / 2 = 13. Alphabet mein 13th letter = M.",
+        "trick": "Same side (Left-Left) midway formula: (L1 + L2) / 2. Agar ek Right se ho toh pehle 27 − R karke Left mein convert karo!"
+      },
+      {
+        "id": "r-cd2-10",
+        "type": "mcq",
+        "topic": "Conditional Letter Shift",
+        "question": "If the alphabet is written in reverse order (Z, Y, X, ..., A), which letter will be 6th to the right of the 15th letter from the left?",
+        "options": [
+          "F",
+          "G",
+          "H",
+          "I"
+        ],
+        "correctIndex": 0,
+        "solution": "In reverse order, moving left→right means subtracting: 15th from left = 27−15 = 12th letter (L). 6th to its right = 12−6 = 6th letter = F.",
+        "hinglishSolution": "Ulte alphabet (Z→A) mein 'left se 15th ke right mein 6th' matlab Left se 15+6 = 21st position! Normal alphabet mein convert karne ke liye 27 − 21 = 6 → F.",
+        "trick": "Reverse alphabet shortcut: Left+Right positions add/subtract karke end mein sirf '27 − result' kar do!"
+      }
+    ]
+  }
+}

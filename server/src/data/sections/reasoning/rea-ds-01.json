@@ -1,0 +1,144 @@
+{
+  "id": "reasoning-ds-01",
+  "title": "Data Sufficiency — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Data Sufficiency",
+  "chapterOrder": 9,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 115–116), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ds1-01",
+        "type": "mcq",
+        "topic": "Algebraic Value",
+        "question": "What is the value of x?\nI. x + y = 12\nII. x − y = 4",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Each equation alone has infinitely many solutions. Together, adding gives 2x = 16 → x = 8.",
+        "hinglishSolution": "Sirf I se x+y=12 (y nahi pata). Sirf II se x−y=4 (y nahi pata). Dono ko milao: 2x = 16 → x = 8! Isliye Both together sufficient.",
+        "trick": "2 variables (x, y) nikalne ke liye hamesha 2 independent linear equations chahiye."
+      },
+      {
+        "id": "r-ds1-02",
+        "type": "mcq",
+        "topic": "Unique Age",
+        "question": "How old is Amit today?\nI. Amit is 5 years older than Neha.\nII. Neha will be 25 years old after 3 years.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From II: Neha is 22 now. From I: Amit = Neha + 5 = 27. Both are required.",
+        "hinglishSolution": "Statement II se Neha ki current age = 25−3 = 22. Statement I se Amit = 22+5 = 27. Dono milkar unique answer dete hain!",
+        "trick": "DS mein answer calculate karna zaroori nahi — sirf ye check karo ki UNIQUE value milegi ya nahi."
+      },
+      {
+        "id": "r-ds1-03",
+        "type": "mcq",
+        "topic": "Even / Odd Parity",
+        "question": "Is the integer n even?\nI. n² is even.\nII. n + 3 is odd.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Either I alone or II alone is sufficient",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "If n is an integer, n² even ⇒ n even (I sufficient alone). Also n+3 odd ⇒ n even (II sufficient alone). So either statement alone is sufficient.",
+        "hinglishSolution": "Integer n ke liye: (I) n² even hai → n zaroor even hoga! (II) n+3 odd hai → n zaroor even hoga! Dono akele-akele kaafi hain → Either I or II alone!",
+        "trick": "Parity check: (even)² = even, (odd)² = odd. Aur odd + even = odd."
+      },
+      {
+        "id": "r-ds1-04",
+        "type": "mcq",
+        "topic": "Direction Sense DS",
+        "question": "In which direction is point P with respect to point Q?\nI. P is to the East of R.\nII. R is to the North of Q.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From I alone, Q isn't mentioned. From II alone, P isn't mentioned. Together, P is North-East of Q.",
+        "hinglishSolution": "I mein Q nahi hai, II mein P nahi hai. Dono milao: Q → North (R) → East (P). So P North-East of Q hai! Both together sufficient.",
+        "trick": "Target points (P aur Q) agar alag-alag statements mein hon, toh kam se kam BOTH chahiye hi."
+      },
+      {
+        "id": "r-ds1-05",
+        "type": "mcq",
+        "topic": "Square Trap",
+        "question": "What is the value of integer x?\nI. x² = 25\nII. x > 0",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "I alone gives x = +5 or −5 (not unique!). II alone gives infinitely many values. Together, x = 5 uniquely.",
+        "hinglishSolution": "I akela x = +5 ya −5 deta hai (2 answers → NOT sufficient!). II se x > 0 pata chala → ab x = +5 fix ho gaya! Both together sufficient.",
+        "trick": "x² = k hamesha 2 values (+√k, −√k) deta hai! Jab tak sign na diya ho, I alone sufficient nahi hota."
+      },
+      {
+        "id": "r-ds1-06",
+        "type": "mcq",
+        "topic": "Seating DS",
+        "question": "Among 5 friends A, B, C, D, E sitting in a row, who sits in the middle?\nI. A sits at one end and B sits next to A.\nII. C sits exactly between D and E.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 3,
+        "solution": "Multiple orders remain possible (e.g. A-B-D-C-E or E-C-D-B-A, etc.), so the middle person cannot be uniquely fixed.",
+        "hinglishSolution": "Multiple arrangements ban sakte hain (A-B-D-C-E mein middle D hai, par A-B-C-D-E mein alag). Koi unique middle nahi mil raha → Not sufficient!",
+        "trick": "DS mein agar 2 alag-alag valid arrangements mein different answers aa jayein, toh turant 'Not sufficient' maaro!"
+      },
+      {
+        "id": "r-ds1-07",
+        "type": "mcq",
+        "topic": "Blood Relation DS",
+        "question": "How is M related to N?\nI. M is the brother of K.\nII. K is the daughter of N.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From I: M(+) and K are siblings. From II: K is N's child. Together, M is N's son (unique).",
+        "hinglishSolution": "I se pata chala M(+) bhai hai K ka. II se pata chala K beti hai N ki. Dono milao: M beta (son) hai N ka!",
+        "trick": "Gender confirm check: I ne M ko male (+) bana diya, isliye unique answer 'Son' mil gaya!"
+      },
+      {
+        "id": "r-ds1-08",
+        "type": "mcq",
+        "topic": "Date DS",
+        "question": "On which date of March is Rohan's birthday?\nI. His birthday falls on an even date in March.\nII. It is strictly between 22nd March and 26th March.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Dates strictly between 22 and 26 are 23, 24, 25 (II alone not unique). Combined with 'even' (I), the unique date is 24th March.",
+        "hinglishSolution": "22 aur 26 ke beech dates hain: 23, 24, 25. Even date sirf ek hi hai → 24th March! Dono milkar unique answer dete hain.",
+        "trick": "Strictly between (22, 26) = {23, 24, 25}. Dono endpoints exclude karo!"
+      }
+    ]
+  }
+}

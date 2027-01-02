@@ -1,0 +1,160 @@
+{
+  "id": "reasoning-puzzles-01",
+  "title": "Puzzles — Mock 1 (Floors & Attributes)",
+  "sectionKey": "reasoning",
+  "chapter": "Puzzles (Floors, Attributes & Order)",
+  "chapterOrder": 7,
+  "mockNumber": 1,
+  "durationSec": 1080,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 135–137).",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-pz1-01",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 1)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Chetan uses C++ and lives on the top floor; Divya lives on floor 1 and uses Rust; Farhan uses Python and lives on an even floor strictly between Arun and Bhavna; Bhavna uses Java and lives immediately below Chetan; Esha uses Go and lives immediately above Divya; Arun uses Kotlin. Who lives on floor 3?",
+        "options": [
+          "Arun",
+          "Farhan",
+          "Esha",
+          "Bhavna"
+        ],
+        "correctIndex": 0,
+        "solution": "Floor order (6→1): 6:Chetan(C++), 5:Bhavna(Java), 4:Farhan(Python), 3:Arun(Kotlin), 2:Esha(Go), 1:Divya(Rust). Floor 3 is Arun.",
+        "hinglishSolution": "6→1 table banao: 6:Chetan(C++), 5:Bhavna(Java), 4:Farhan(Python), 3:Arun(Kotlin), 2:Esha(Go), 1:Divya(Rust). Floor 3 = Arun!",
+        "trick": "Floor puzzles mein hamesha TOP (6) se BOTTOM (1) ek vertical table draw karo."
+      },
+      {
+        "id": "r-pz1-02",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 1)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Chetan uses C++ and lives on the top floor; Divya lives on floor 1 and uses Rust; Farhan uses Python and lives on an even floor strictly between Arun and Bhavna; Bhavna uses Java and lives immediately below Chetan; Esha uses Go and lives immediately above Divya; Arun uses Kotlin. Which language does Esha use?",
+        "options": [
+          "Rust",
+          "Go",
+          "Kotlin",
+          "Python"
+        ],
+        "correctIndex": 1,
+        "solution": "Esha lives on floor 2 and uses Go.",
+        "hinglishSolution": "Clue seedha diya hai: Esha uses Go (floor 2).",
+        "trick": "Direct fixed clues pehle table mein bhar do — puzzle 50% wahi solve ho jata hai."
+      },
+      {
+        "id": "r-pz1-03",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 1)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Chetan uses C++ and lives on the top floor; Divya lives on floor 1 and uses Rust; Farhan uses Python and lives on an even floor strictly between Arun and Bhavna; Bhavna uses Java and lives immediately below Chetan; Esha uses Go and lives immediately above Divya; Arun uses Kotlin. Who lives immediately below Bhavna?",
+        "options": [
+          "Arun",
+          "Chetan",
+          "Farhan",
+          "Esha"
+        ],
+        "correctIndex": 2,
+        "solution": "Bhavna is on floor 5; floor 4 (immediately below) is Farhan.",
+        "hinglishSolution": "Bhavna floor 5 pe hai → turant neeche floor 4 = Farhan (Python).",
+        "trick": "6→1 vertical likhne se 'above' = upar aur 'below' = neeche clearly dikhta hai!"
+      },
+      {
+        "id": "r-pz1-04",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 1)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Chetan uses C++ and lives on the top floor; Divya lives on floor 1 and uses Rust; Farhan uses Python and lives on an even floor strictly between Arun and Bhavna; Bhavna uses Java and lives immediately below Chetan; Esha uses Go and lives immediately above Divya; Arun uses Kotlin. How many floors are between Divya and Farhan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "Divya is on floor 1 and Farhan is on floor 4. Between them are floors 2 (Esha) and 3 (Arun) — 2 floors.",
+        "hinglishSolution": "Divya(1) aur Farhan(4) ke beech floors 2 aur 3 → 2 floors.",
+        "trick": "Count between floors = |4 − 1| − 1 = 2."
+      },
+      {
+        "id": "r-pz1-05",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 2)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Arun uses Go and lives on floor 1; Divya uses Python and lives on floor 6; Esha uses Java and lives immediately below Divya; Bhavna uses Rust and lives immediately above Arun; Farhan uses C++ and lives immediately below Esha; Chetan uses Kotlin. Who lives on floor 3?",
+        "options": [
+          "Arun",
+          "Bhavna",
+          "Chetan",
+          "Farhan"
+        ],
+        "correctIndex": 2,
+        "solution": "Order (6→1): 6:Divya(Python), 5:Esha(Java), 4:Farhan(C++), 3:Chetan(Kotlin), 2:Bhavna(Rust), 1:Arun(Go). Floor 3 is Chetan.",
+        "hinglishSolution": "6→1 table: 6:Divya(Python), 5:Esha(Java), 4:Farhan(C++), 3:Chetan(Kotlin), 2:Bhavna(Rust), 1:Arun(Go). Only floor 3 left for Chetan!",
+        "trick": "Aakhri bacha hua person aur language hamesha elimination se last empty slot mein fit hota hai."
+      },
+      {
+        "id": "r-pz1-06",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 2)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Arun uses Go and lives on floor 1; Divya uses Python and lives on floor 6; Esha uses Java and lives immediately below Divya; Bhavna uses Rust and lives immediately above Arun; Farhan uses C++ and lives immediately below Esha; Chetan uses Kotlin. Which language does Farhan use?",
+        "options": [
+          "Java",
+          "C++",
+          "Kotlin",
+          "Rust"
+        ],
+        "correctIndex": 1,
+        "solution": "Farhan lives on floor 4 and uses C++.",
+        "hinglishSolution": "Table ke hisaab se floor 4 pe Farhan hai aur uski language C++ hai.",
+        "trick": "3-column table banao: Floor | Person | Language."
+      },
+      {
+        "id": "r-pz1-07",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 2)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Arun uses Go and lives on floor 1; Divya uses Python and lives on floor 6; Esha uses Java and lives immediately below Divya; Bhavna uses Rust and lives immediately above Arun; Farhan uses C++ and lives immediately below Esha; Chetan uses Kotlin. Who lives immediately above Bhavna?",
+        "options": [
+          "Chetan",
+          "Arun",
+          "Farhan",
+          "Esha"
+        ],
+        "correctIndex": 0,
+        "solution": "Bhavna is on floor 2; floor 3 (immediately above) is Chetan.",
+        "hinglishSolution": "Bhavna floor 2 pe hai → uske turant upar floor 3 pe Chetan.",
+        "trick": "Har clue tick (✓) karte jao jab table mein place ho jaye."
+      },
+      {
+        "id": "r-pz1-08",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 2)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Arun uses Go and lives on floor 1; Divya uses Python and lives on floor 6; Esha uses Java and lives immediately below Divya; Bhavna uses Rust and lives immediately above Arun; Farhan uses C++ and lives immediately below Esha; Chetan uses Kotlin. Who lives on an even floor and uses Python?",
+        "options": [
+          "Divya",
+          "Farhan",
+          "Bhavna",
+          "Arun"
+        ],
+        "correctIndex": 0,
+        "solution": "Even floors are 6 (Divya/Python), 4 (Farhan/C++), 2 (Bhavna/Rust). Python user is Divya.",
+        "hinglishSolution": "Even floors: 6 (Divya-Python), 4 (Farhan-C++), 2 (Bhavna-Rust) → Answer = Divya!",
+        "trick": "Even/odd floor conditions hamesha sabse pehle filter lagane mein help karte hain."
+      },
+      {
+        "id": "r-pz1-09",
+        "type": "mcq",
+        "topic": "Floor Puzzle (Set 2)",
+        "question": "Six developers live on floors 1 (bottom) to 6 (top), each using a different language: Arun uses Go and lives on floor 1; Divya uses Python and lives on floor 6; Esha uses Java and lives immediately below Divya; Bhavna uses Rust and lives immediately above Arun; Farhan uses C++ and lives immediately below Esha; Chetan uses Kotlin. How many persons live above Chetan?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "solution": "Chetan is on floor 3. Above him are floors 4 (Farhan), 5 (Esha), and 6 (Divya) — 3 persons.",
+        "hinglishSolution": "Chetan floor 3 pe hai → upar floors 4, 5, 6 = 3 persons.",
+        "trick": "Floors above k = Total − k = 6 − 3 = 3."
+      }
+    ]
+  }
+}

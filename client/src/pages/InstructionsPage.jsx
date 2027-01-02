@@ -23,7 +23,7 @@ function findMock(data, mockId) {
   for (const m of data.full_mock || []) {
     if (m.id === mockId) return m;
   }
-  for (const key of ['aptitude', 'verbal', 'reasoning', 'coding']) {
+  for (const key of ['aptitude', 'verbal', 'reasoning', 'advanced_qr', 'coding']) {
     for (const ch of data[key] || []) {
       for (const m of ch.mocks || []) {
         if (m.id === mockId) return m;
@@ -97,21 +97,41 @@ export default function Instructions() {
               </table>
             </div>
 
-            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
-              <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-600">Rules before you start</h2>
-              <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
-                <li>• <strong>No negative marking</strong> — attempt every item before time runs out.</li>
-                {secCfg.perItemTimed ? (
-                  <li>• <strong>Per-item timer</strong> — each item auto-advances when its countdown hits 00:00 (no backtracking).</li>
-                ) : (
-                  <li>• <strong>Free navigation</strong> — move between questions and mark items for review freely.</li>
-                )}
-                <li>• <strong>Passage Recall</strong> — 30 seconds to read, then the passage hides for the 90-second writing phase.</li>
-                <li>• <strong>Email Writing</strong> — aim for 100–150 words and include all required phrases naturally.</li>
-                <li>• <strong>Server-side timer</strong> — the clock continues even if you refresh the tab.</li>
-                <li>• <strong>Unlimited attempts</strong> — every run is saved for review.</li>
-              </ul>
-            </div>
+            {(() => {
+              const chLow = (mock.chapter || '').toLowerCase();
+              const idLow = (mock.id || '').toLowerCase();
+              const isRecall = secCfg.key === 'verbal' && (chLow.includes('recall') || idLow.includes('recall'));
+              const isEmail = secCfg.key === 'verbal' && (chLow.includes('email') || idLow.includes('email'));
+              const isCoding = secCfg.key === 'coding';
+              const hasPracticeDrawer = !isRecall && !isEmail && !isCoding;
+              return (
+                <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+                  <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-600">Rules before you start</h2>
+                  <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
+                    <li>• <strong>No negative marking</strong> — attempt every item before time runs out.</li>
+                    {secCfg.perItemTimed ? (
+                      <li>• <strong>Per-item timer</strong> — each item auto-advances when its countdown hits 00:00 (no backtracking).</li>
+                    ) : (
+                      <li>• <strong>Free navigation</strong> — move between questions and mark items for review freely.</li>
+                    )}
+                    {isRecall && (
+                      <li>• <strong>Passage Recall</strong> — 30 seconds to read, then the passage hides for the 90-second writing phase.</li>
+                    )}
+                    {isEmail && (
+                      <li>• <strong>Email Writing</strong> — aim for 100–150 words and include all required phrases naturally.</li>
+                    )}
+                    {isCoding && (
+                      <li>• <strong>Coding output</strong> — print only the exact expected output (no extra prompts).</li>
+                    )}
+                    {hasPracticeDrawer && (
+                      <li>• <strong>Solutions &amp; Tricks</strong> — open the expandable Hinglish solution &amp; shortcut panel below any question while practicing.</li>
+                    )}
+                    <li>• <strong>Server-side timer</strong> — the clock continues even if you refresh the tab.</li>
+                    <li>• <strong>Unlimited attempts</strong> — retake this test as many times as you like.</li>
+                  </ul>
+                </div>
+              );
+            })()}
           </>
         ) : (
           <>

@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-misc-01",
+  "title": "Dice, Cubes, Ranking & Visual — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Dice, Cubes, Ranking, Clocks & Calendar",
+  "chapterOrder": 10,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (pp. 112–121), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ms1-01",
+        "type": "mcq",
+        "topic": "Standard Dice",
+        "question": "In a standard die (where opposite faces always sum to 7), which number is opposite to 3?",
+        "options": [
+          "2",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "Standard die rule: opposite sum = 7. Opposite of 3 is 7 − 3 = 4.",
+        "hinglishSolution": "Standard dice ka pakka rule: Opposite faces ka SUM = 7! So 3 ke opposite = 7 − 3 = 4.",
+        "trick": "Opposite pairs of standard die: (1↔6), (2↔5), (3↔4)."
+      },
+      {
+        "id": "r-ms1-02",
+        "type": "mcq",
+        "topic": "Two Dice Positions (1 Common)",
+        "question": "Two views of a die show faces {2, 3, 5} and {5, 6, 4} (from 5 clockwise: 5→2→3 in view 1; 5→4→6 in view 2). Which face is opposite to 2?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "Listing clockwise from the common face 5: View 1 = (5, 2, 3); View 2 = (5, 4, 6). Matching positions: 2↔4, 3↔6, and 5↔1.",
+        "hinglishSolution": "Common face '5' se CLOCKWISE likho: View 1: 5 → 2 → 3. View 2: 5 → 4 → 6. Upar-neeche match karo: 2 ↔ 4, 3 ↔ 6, aur bacha hua 5 ↔ 1!",
+        "trick": "1-Common Dice Trick: Common number ko upar-neeche likh kar dono mein CLOCKWISE ghoom jao!"
+      },
+      {
+        "id": "r-ms1-03",
+        "type": "mcq",
+        "topic": "Two Dice Positions (2 Common)",
+        "question": "Two views of a die show faces {1, 3, 5} and {1, 3, 6}. Which face is opposite to 5?",
+        "options": [
+          "1",
+          "3",
+          "6",
+          "4"
+        ],
+        "correctIndex": 2,
+        "solution": "When two faces (1 and 3) are common in both views, the remaining two faces (5 and 6) must be opposite each other.",
+        "hinglishSolution": "Jab 2 views mein 2 faces (1 aur 3) SAME hon, toh bache hue dono faces (5 aur 6) hamesha ek doosre ke OPPOSITE hote hain!",
+        "trick": "2-Common Dice Trick: Common kaato → remaining face ↔ remaining face!"
+      },
+      {
+        "id": "r-ms1-04",
+        "type": "mcq",
+        "topic": "Painted Cube (All 6 Faces)",
+        "question": "A 4×4×4 cube is painted red on all 6 faces and cut into 64 unit cubes. How many unit cubes have NO face painted?",
+        "options": [
+          "4",
+          "8",
+          "12",
+          "16"
+        ],
+        "correctIndex": 1,
+        "solution": "No face painted = (n − 2)³ = (4 − 2)³ = 2³ = 8.",
+        "hinglishSolution": "Zero painted face (andar wale cubes) ka direct formula: (n − 2)³ = (4 − 2)³ = 2³ = 8!",
+        "trick": "Painted Cube Formulas: 3 faces = 8 (fixed corners), 2 faces = 12(n−2), 1 face = 6(n−2)², 0 faces = (n−2)³!"
+      },
+      {
+        "id": "r-ms1-05",
+        "type": "mcq",
+        "topic": "Painted Cube (2 Faces)",
+        "question": "A 5×5×5 cube is painted blue on all faces and cut into 125 unit cubes. How many unit cubes have EXACTLY 2 faces painted?",
+        "options": [
+          "24",
+          "36",
+          "48",
+          "54"
+        ],
+        "correctIndex": 1,
+        "solution": "2 faces painted = edges minus corners = 12(n − 2) = 12 × (5 − 2) = 36.",
+        "hinglishSolution": "2 faces painted hamesha EDGES pe milte hain! Formula: 12(n − 2) = 12 × (5 − 2) = 12 × 3 = 36.",
+        "trick": "Cube has 12 edges, har edge pe (n−2) beech wale cubes → 12(n−2)."
+      },
+      {
+        "id": "r-ms1-06",
+        "type": "mcq",
+        "topic": "Painted Cube (3 Faces)",
+        "question": "Any n×n×n cube (n ≥ 2) painted on all 6 faces is cut into unit cubes. How many unit cubes have EXACTLY 3 faces painted?",
+        "options": [
+          "6",
+          "8",
+          "12",
+          "Depends on n"
+        ],
+        "correctIndex": 1,
+        "solution": "Only the 8 corner cubes have 3 faces painted, regardless of n (for n ≥ 2).",
+        "hinglishSolution": "3 faces painted sirf CORNERS pe hote hain — aur cube mein hamesha 8 corners hote hain, chahe n kuch bhi ho (n ≥ 2)!",
+        "trick": "3 painted = ALWAYS 8! Zero calculation."
+      },
+      {
+        "id": "r-ms1-07",
+        "type": "mcq",
+        "topic": "Ranking (Total Students)",
+        "question": "Priya ranks 14th from the top and 27th from the bottom in a class. How many students are in the class?",
+        "options": [
+          "39",
+          "40",
+          "41",
+          "42"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = Top + Bottom − 1 = 14 + 27 − 1 = 40.",
+        "hinglishSolution": "Total = Top + Bottom − 1 = 14 + 27 − 1 = 40!",
+        "trick": "Same person, 2 ranks → T + B − 1."
+      },
+      {
+        "id": "r-ms1-08",
+        "type": "mcq",
+        "topic": "Ranking (Interchange)",
+        "question": "In a row, A is 10th from left and B is 15th from right. After swapping places, A becomes 18th from left. How many people are in the row?",
+        "options": [
+          "31",
+          "32",
+          "33",
+          "34"
+        ],
+        "correctIndex": 1,
+        "solution": "A's new position is B's old position (15th from right), which is now 18th from left. Total = 18 + 15 − 1 = 32.",
+        "hinglishSolution": "Swap ke baad A ki nayi seat B ki purani seat hai (15th from right = 18th from left)! Total = 18 + 15 − 1 = 32.",
+        "trick": "Interchange Shortcut: (Ek bande ki NEW rank) + (Doosre bande ki OLD rank) − 1!"
+      },
+      {
+        "id": "r-ms1-09",
+        "type": "mcq",
+        "topic": "Counting Squares (Grid)",
+        "question": "How many squares are there in a 3×3 grid?",
+        "options": [
+          "9",
+          "10",
+          "13",
+          "14"
+        ],
+        "correctIndex": 3,
+        "solution": "Sum of squares = 1² + 2² + 3² = 1 + 4 + 9 = 14.",
+        "hinglishSolution": "3×3 grid mein: 1×1 ke 9 squares + 2×2 ke 4 + 3×3 ka 1 = 14 squares! Formula: 1²+2²+3² = 14.",
+        "trick": "Square count in n×n grid = 1² + 2² + ... + n²!"
+      },
+      {
+        "id": "r-ms1-10",
+        "type": "mcq",
+        "topic": "Mirror Image Time",
+        "question": "If a clock shows 3:20, what time will its mirror image show?",
+        "options": [
+          "8:40",
+          "8:20",
+          "9:40",
+          "9:20"
+        ],
+        "correctIndex": 0,
+        "solution": "Subtract from 11:60 → 11:60 − 3:20 = 8:40.",
+        "hinglishSolution": "Mirror image time nikalne ke liye seedha 11:60 (ya 12:00) se minus kar do: 11:60 − 3:20 = 8:40!",
+        "trick": "Mirror Image = 11:60 − Time. Water Image = 18:30 − Time!"
+      }
+    ]
+  }
+}

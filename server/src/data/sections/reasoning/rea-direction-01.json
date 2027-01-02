@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-direction-01",
+  "title": "Direction Sense — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Direction Sense",
+  "chapterOrder": 4,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (1–2 Qs), Tcs_prime_2027.pdf (pp. 109–111), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-dir1-01",
+        "type": "mcq",
+        "topic": "Shortest Distance (Pythagoras)",
+        "question": "A man walks 3 km North, then turns right and walks 4 km East. How far is he from his starting point?",
+        "options": [
+          "4 km",
+          "5 km",
+          "6 km",
+          "7 km"
+        ],
+        "correctIndex": 1,
+        "solution": "Net displacement: 3 km North, 4 km East. Distance = √(3² + 4²) = √25 = 5 km.",
+        "hinglishSolution": "North = 3 km, East = 4 km. Seedha Pythagoras lagao: √(3² + 4²) = √(9+16) = √25 = 5 km.",
+        "trick": "Pythagorean triplets rat lo: (3,4,5), (5,12,13), (6,8,10), (8,15,17), (7,24,25). Pen uthane ki zaroorat nahi!"
+      },
+      {
+        "id": "r-dir1-02",
+        "type": "mcq",
+        "topic": "Net Displacement",
+        "question": "Riya walks 10 m North, turns right and walks 6 m, turns right again and walks 10 m, then turns left and walks 2 m. How far and in which direction is she from the start?",
+        "options": [
+          "8 m East",
+          "8 m West",
+          "4 m East",
+          "12 m East"
+        ],
+        "correctIndex": 0,
+        "solution": "Path: (0,0) → (0,10) → (6,10) → (6,0) → (8,0). She is 8 m East of the starting point.",
+        "hinglishSolution": "Coordinates track karo: N=+10, E=+6, S=-10, E=+2. North-South cancel (+10-10=0). East total = 6+2 = 8 m East.",
+        "trick": "NESW table banao: N ko S se aur E ko W se cancel karo — diagram se 2× fast aur error-free!"
+      },
+      {
+        "id": "r-dir1-03",
+        "type": "mcq",
+        "topic": "Shadow (Morning)",
+        "question": "One morning after sunrise, Amit and Neha were standing face to face. Amit's shadow fell exactly to his right. Which direction was Neha facing?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "In the morning, the Sun is in the East, so shadows fall to the West. Since West is to Amit's right, Amit faces South. Therefore Neha (facing him) faces North.",
+        "hinglishSolution": "Subah Suraj East mein hota hai → shadow hamesha WEST mein padegi. Shadow Amit ke RIGHT mein hai, aur West kiske right mein hota hai? South face karne wale ke! So Amit faces South → Neha (saamne) faces North.",
+        "trick": "Morning (Sun East → Shadow West): Facing North → Shadow LEFT; Facing South → Shadow RIGHT."
+      },
+      {
+        "id": "r-dir1-04",
+        "type": "mcq",
+        "topic": "Shadow (Evening)",
+        "question": "One evening just before sunset, two friends Vikram and Sonia were talking face to face. If Vikram's shadow was exactly to his left, which direction was Sonia facing?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "Just before sunset, the Sun is in the West, so shadows fall to the East. East is to the left of a person facing South, so Vikram faces South. Therefore Sonia (facing him) faces North.",
+        "hinglishSolution": "Shaam ko Suraj West mein hota hai → shadow EAST mein padegi. East kiske LEFT mein hota hai? South face karne wale ke! So Vikram faces South, isliye Sonia (face-to-face) faces North.",
+        "trick": "Evening (Sun West → Shadow East): Facing North → Shadow RIGHT; Facing South → Shadow LEFT."
+      },
+      {
+        "id": "r-dir1-05",
+        "type": "mcq",
+        "topic": "Degree Rotation",
+        "question": "A man is facing North-West. He turns 90° clockwise, then 180° anticlockwise, and finally 45° clockwise. Which direction is he facing now?",
+        "options": [
+          "West",
+          "South-West",
+          "South",
+          "North-West"
+        ],
+        "correctIndex": 0,
+        "solution": "Net rotation = +90° (CW) − 180° (ACW) + 45° (CW) = −45° (45° anticlockwise). From North-West, 45° anticlockwise is West.",
+        "hinglishSolution": "Clockwise ko (+) aur Anticlockwise ko (−) lo: +90 − 180 + 45 = −45° (yani 45° anticlockwise). North-West se 45° anticlockwise ghoomo → seedha West!",
+        "trick": "Kabhi step-by-step mat ghoomo! CW (+) aur ACW (−) jod kar ek hi baar net angle ghoom jao."
+      },
+      {
+        "id": "r-dir1-06",
+        "type": "mcq",
+        "topic": "Final Direction + Distance",
+        "question": "Karan walks 6 km East, then turns left and walks 8 km. What is the shortest distance back to the starting point?",
+        "options": [
+          "10 km",
+          "12 km",
+          "14 km",
+          "9 km"
+        ],
+        "correctIndex": 0,
+        "solution": "6 km East, then 8 km North. Shortest distance = √(6² + 8²) = √100 = 10 km.",
+        "hinglishSolution": "6 km East + 8 km North (left turn). Shortest distance = √(6² + 8²) = √(36+64) = √100 = 10 km.",
+        "trick": "(6, 8, 10) triplet (3, 4, 5 ka double hai)!"
+      },
+      {
+        "id": "r-dir1-07",
+        "type": "mcq",
+        "topic": "Multiple Turns",
+        "question": "From point A, Suresh walks 5 km South, turns right and walks 12 km. How far is he from point A?",
+        "options": [
+          "13 km",
+          "15 km",
+          "17 km",
+          "11 km"
+        ],
+        "correctIndex": 0,
+        "solution": "5 km South and 12 km West. Shortest distance = √(5² + 12²) = √169 = 13 km.",
+        "hinglishSolution": "5 km South + 12 km West. Distance = √(5² + 12²) = √(25+144) = √169 = 13 km.",
+        "trick": "(5, 12, 13) Pythagorean triplet yaad rakho!"
+      },
+      {
+        "id": "r-dir1-08",
+        "type": "mcq",
+        "topic": "Direction Renaming",
+        "question": "If South-East becomes North, and North-East becomes West, what will West become?",
+        "options": [
+          "South-East",
+          "North-East",
+          "South-West",
+          "North-West"
+        ],
+        "correctIndex": 0,
+        "solution": "Each direction shifts 135° anticlockwise (SE 135° → N 0°, NE 45° → W 270°). Applying −135° to West (270°): 270° − 135° = 135° = South-East.",
+        "hinglishSolution": "Rotation check karo: SE(135°) → N(0°) yani 135° anticlockwise! NE(45°) → W(270°) bhi 135° anticlockwise hai. Ab West(270°) se 135° anticlockwise = 135° = South-East!",
+        "trick": "Compass degrees (N=0, E=90, S=180, W=270) mein likh lo — direction renaming 5 seconds mein solve ho jata hai."
+      },
+      {
+        "id": "r-dir1-09",
+        "type": "mcq",
+        "topic": "Relative Position",
+        "question": "Village P is to the East of Village Q. Village R is to the North of Village P. Village S is to the South of Village Q. In which direction is Village S with respect to Village R?",
+        "options": [
+          "South-East",
+          "South-West",
+          "North-West",
+          "North-East"
+        ],
+        "correctIndex": 1,
+        "solution": "Coordinates: Q=(0,0), P=(1,0), R=(1,1), S=(0,-1). Vector R→S = (-1,-2) → South-West.",
+        "hinglishSolution": "Coordinates daalo: Q=(0,0), P=(1,0), R=(1,1), S=(0,-1). R se S ki taraf dekho: x kam (West) aur y kam (South) → South-West!",
+        "trick": "A with respect to B ka matlab hamesha 'B pe khade hokar A ko dekho' (A − B)."
+      },
+      {
+        "id": "r-dir1-10",
+        "type": "mcq",
+        "topic": "Starting Direction Backtrack",
+        "question": "A person walks 10 m, turns left, walks 5 m, turns right, walks 10 m and is now heading North. In which direction did he start?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "Net turn = 1 left + 1 right = 0°. Since he ends facing North, he started facing North.",
+        "hinglishSolution": "Total turns count karo: 1 Left + 1 Right = cancel (0° turn)! End mein North ja raha hai matlab start bhi North se hi kiya tha.",
+        "trick": "Equal number of Left and Right turns hamesha cancel ho jate hain!"
+      }
+    ]
+  }
+}

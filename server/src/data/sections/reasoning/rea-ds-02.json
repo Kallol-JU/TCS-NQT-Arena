@@ -1,0 +1,144 @@
+{
+  "id": "reasoning-ds-02",
+  "title": "Data Sufficiency — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Data Sufficiency",
+  "chapterOrder": 9,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 115–116), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ds2-01",
+        "type": "mcq",
+        "topic": "Coding DS",
+        "question": "What is the code for 'sun'?\nI. 'sun is bright' = 'la ma pa'\nII. 'is bright sky' = 'ma pa ka'",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Comparing both lines: 'is bright' = 'ma pa', so remaining word 'sun' = 'la'. Both statements are needed.",
+        "hinglishSolution": "Line 1 aur 2 mein 'is bright' common hai → 'ma pa'. Line 1 mein sirf 'sun' bacha = 'la'! Both together sufficient.",
+        "trick": "Common words cancel karke check karo ki target word akela bachta hai ya nahi."
+      },
+      {
+        "id": "r-ds2-02",
+        "type": "mcq",
+        "topic": "Speed DS",
+        "question": "How long does a train take to cross a 200 m platform?\nI. The train is 100 m long.\nII. The train travels at 36 km/hr (10 m/s).",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Time = (train length + platform length) / speed = (100+200)/10 = 30 s. Both are needed.",
+        "hinglishSolution": "Formula: Time = (Train + Platform) / Speed = (100 + 200) / 10 = 30 sec. Dono values zaroori hain → Both together!",
+        "trick": "36 km/hr = 10 m/s (multiply by 5/18)!"
+      },
+      {
+        "id": "r-ds2-03",
+        "type": "mcq",
+        "topic": "Average DS",
+        "question": "What is the average of three numbers a, b, c?\nI. a + b + c = 45\nII. a = 10 and b = 15",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "I alone directly gives average = (a+b+c)/3 = 45/3 = 15. II alone lacks c.",
+        "hinglishSolution": "Average = (a+b+c)/3. Statement I seedha sum = 45 deta hai → Avg = 45/3 = 15! II mein c gayab hai. So I alone sufficient!",
+        "trick": "Average nikalne ke liye alag-alag numbers nahi chahiye — sirf unka SUM kaafi hota hai!"
+      },
+      {
+        "id": "r-ds2-04",
+        "type": "mcq",
+        "topic": "Height DS",
+        "question": "Who is the tallest among A, B, C, and D?\nI. A is taller than B and C.\nII. D is shorter than C.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From I: A > B, C. From II: C > D. Together: A > C > D and A > B → A is definitely tallest!",
+        "hinglishSolution": "I: A > B, C. II: C > D. Milao: A > C > D aur A > B. So A sabse lamba hai! Both together sufficient.",
+        "trick": "B aur D ka aapas mein order na bhi pata ho, par 'tallest' (A) 100% unique mil gaya!"
+      },
+      {
+        "id": "r-ds2-05",
+        "type": "mcq",
+        "topic": "Number Comparison DS",
+        "question": "Is x > y?\nI. x² > y²\nII. x > 0 and y > 0",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "I alone fails for negatives (e.g. (-5)² > 2² even though -5 < 2). Adding II (both positive) guarantees x > y.",
+        "hinglishSolution": "I akela fail hota hai kyunki negative numbers mein (−5)² > 2² par −5 < 2 hota hai! II (x>0, y>0) add karte hi x > y pakka ho jata hai!",
+        "trick": "Squaring inequalities mein hamesha negative numbers (-5, -2) se counter-example test karo."
+      },
+      {
+        "id": "r-ds2-06",
+        "type": "mcq",
+        "topic": "Circle Area DS",
+        "question": "What is the area of circle C?\nI. The circumference of C is 44 cm.\nII. The diameter of C is 14 cm.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Either I alone or II alone is sufficient",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From circumference (2πr=44) we get r=7 → area. From diameter (2r=14) we get r=7 → area. Either alone is sufficient.",
+        "hinglishSolution": "Circle mein radius (r) mil jaye toh area pakka! I (circumference) se bhi r milta hai aur II (diameter) se bhi r milta hai → Either I or II alone!",
+        "trick": "Circle ka koi bhi ek dimension (r, d, ya circumference) diya ho → area always sufficient!"
+      },
+      {
+        "id": "r-ds2-07",
+        "type": "mcq",
+        "topic": "Missing Variable DS",
+        "question": "How many female members are in a family of 6?\nI. There are 2 married couples.\nII. There is 1 grandfather and 2 children.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 3,
+        "solution": "Gender of the 2 children is unknown (could be 2 boys, 2 girls, or 1 each). Not sufficient.",
+        "hinglishSolution": "2 couples se 2M + 2F pata chala, par 2 bachcho ka gender nahi diya! Total females 2, 3, ya 4 kuch bhi ho sakta hai → Not sufficient.",
+        "trick": "Gender counts mein jab tak har member ka gender confirm na ho, 'Not sufficient' maaro."
+      },
+      {
+        "id": "r-ds2-08",
+        "type": "mcq",
+        "topic": "Profit % DS",
+        "question": "What is the profit percentage on selling an article?\nI. The selling price is ₹1200.\nII. The cost price is 80% of the selling price.",
+        "options": [
+          "I alone is sufficient, II alone is not",
+          "II alone is sufficient, I alone is not",
+          "Both I and II together are necessary",
+          "Even both together are not sufficient"
+        ],
+        "correctIndex": 1,
+        "solution": "II alone gives CP/SP = 4/5 → Profit% = (1/4)×100 = 25% without needing the rupee value! I alone has no CP.",
+        "hinglishSolution": "Profit % ek RATIO hai — exact ₹ value nahi chahiye! II mein diya hai CP = 80% of SP → ratio 4:5 → Profit = 1/4 = 25%! So II alone sufficient!",
+        "trick": "Percentage/Ratio questions mein agar ek statement seedha ratio de de, toh woh akela sufficient hota hai!"
+      }
+    ]
+  }
+}

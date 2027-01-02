@@ -1,0 +1,160 @@
+{
+  "id": "reasoning-seating-03",
+  "title": "Seating Arrangements — Mock 3 (Mixed & Parallel)",
+  "sectionKey": "reasoning",
+  "chapter": "Seating Arrangements (Linear & Circular)",
+  "chapterOrder": 6,
+  "mockNumber": 3,
+  "durationSec": 1080,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (Mocks 1–3).",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-st3-01",
+        "type": "mcq",
+        "topic": "Linear Seating (Mock 1)",
+        "question": "Six friends A, B, C, D, E, F sit in a row facing North: A is at the extreme left; C is at the extreme right; B sits immediately to the right of A; D sits immediately to the right of B; F sits immediately to the left of C; E sits between D and F. Who sits 4th from the left?",
+        "options": [
+          "D",
+          "E",
+          "F",
+          "B"
+        ],
+        "correctIndex": 1,
+        "solution": "Order (L→R): A(1) – B(2) – D(3) – E(4) – F(5) – C(6). 4th from left is E.",
+        "hinglishSolution": "Order: A(1) – B(2) – D(3) – E(4) – F(5) – C(6). Left se 4th = E.",
+        "trick": "Fixed endpoints (A left, C right) ke baad clues chain karke seat fill karo."
+      },
+      {
+        "id": "r-st3-02",
+        "type": "mcq",
+        "topic": "Linear Seating (Mock 1)",
+        "question": "Six friends A, B, C, D, E, F sit in a row facing North: A is at the extreme left; C is at the extreme right; B sits immediately to the right of A; D sits immediately to the right of B; F sits immediately to the left of C; E sits between D and F. How many persons sit between B and C?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correctIndex": 1,
+        "solution": "Between B(2) and C(6) sit D(3), E(4), F(5) — 3 persons.",
+        "hinglishSolution": "B(2) aur C(6) ke beech D, E, F → 3 log.",
+        "trick": "|6 − 2| − 1 = 3."
+      },
+      {
+        "id": "r-st3-03",
+        "type": "mcq",
+        "topic": "Linear Seating (Mock 2)",
+        "question": "Six friends A–F sit in a row facing North in order A – F – C – E – B – D. Who sits immediately to the left of E?",
+        "options": [
+          "F",
+          "C",
+          "B",
+          "D"
+        ],
+        "correctIndex": 1,
+        "solution": "From left to right: A – F – C – E – B – D. Immediately left of E is C.",
+        "hinglishSolution": "Row: A – F – C – E – B – D. E ke turant left mein C baitha hai.",
+        "trick": "Immediate left = left side ka direct neighbor."
+      },
+      {
+        "id": "r-st3-04",
+        "type": "mcq",
+        "topic": "Linear Seating (Mock 3)",
+        "question": "Six friends A–F sit in a row facing North in order C – A – F – E – D – B. Who sits 2nd from the right?",
+        "options": [
+          "D",
+          "E",
+          "F",
+          "B"
+        ],
+        "correctIndex": 0,
+        "solution": "Right end is B(1st); 2nd from right is D.",
+        "hinglishSolution": "Right end se: B(1st), D(2nd) → D.",
+        "trick": "Right side se counting reverse direction mein karo."
+      },
+      {
+        "id": "r-st3-05",
+        "type": "mcq",
+        "topic": "Parallel Row Seating",
+        "question": "Eight persons sit in two parallel rows of 4 facing each other. Row 1 (facing South): A, B, C, D from left to right (their right side is West). Row 2 (facing North): P, Q, R, S sit directly opposite A, B, C, D respectively. Who faces B directly?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 1,
+        "solution": "P, Q, R, S sit directly opposite A, B, C, D respectively, so Q faces B.",
+        "hinglishSolution": "Row 1: A B C D. Row 2: P Q R S. B ke bilkul saamne Q baitha hai.",
+        "trick": "Parallel rows mein 'facing each other' ke liye seedha column match karo!"
+      },
+      {
+        "id": "r-st3-06",
+        "type": "mcq",
+        "topic": "Parallel Row Seating",
+        "question": "Eight persons sit in two parallel rows of 4 facing each other. Row 1 (facing South): A, B, C, D from left to right (their right side is West). Row 2 (facing North): P, Q, R, S sit directly opposite A, B, C, D respectively. Who sits diagonally opposite A?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 3,
+        "solution": "A is at one extreme end (above P), so diagonally opposite A is the opposite extreme end of Row 2 = S.",
+        "hinglishSolution": "A top-left corner pe hai → diagonally opposite corner = bottom-right corner = S!",
+        "trick": "Diagonally opposite = ek row ka left end ↔ doosri row ka right end."
+      },
+      {
+        "id": "r-st3-07",
+        "type": "mcq",
+        "topic": "Linear (Facing South)",
+        "question": "Five friends X, Y, Z, W, V sit in a row facing South. From the viewer's left to right they are X – Y – Z – W – V. Who sits immediately to Z's RIGHT (from Z's perspective)?",
+        "options": [
+          "Y",
+          "W",
+          "X",
+          "V"
+        ],
+        "correctIndex": 0,
+        "solution": "Facing South flips left/right! Z's right hand points towards the viewer's LEFT, which is Y.",
+        "hinglishSolution": "Dhyan se! Z SOUTH dekh raha hai — isliye Z ka RIGHT tumhara LEFT hoga! Tumhare left mein Y hai → Answer = Y!",
+        "trick": "Facing South = Left aur Right bilkul ULTA ho jata hai (viewer's perspective se)."
+      },
+      {
+        "id": "r-st3-08",
+        "type": "mcq",
+        "topic": "Linear (Total People)",
+        "question": "In a row of students facing North, Rahul is 12th from the left and 18th from the right. How many students are in the row?",
+        "options": [
+          "28",
+          "29",
+          "30",
+          "31"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = Left + Right − 1 = 12 + 18 − 1 = 29.",
+        "hinglishSolution": "Formula: Total = Left + Right − 1 = 12 + 18 − 1 = 29. (−1 kyunki Rahul 2 baar count ho gaya!)",
+        "trick": "Ek hi bande ki Left aur Right rank di ho → seedha (L + R − 1) karo!"
+      },
+      {
+        "id": "r-st3-09",
+        "type": "mcq",
+        "topic": "Circular (6 People)",
+        "question": "Six people sit symmetrically around a circular table. If A sits opposite D, how many people sit between A and D on either side?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "Total 6 people minus A and D = 4 remaining, split equally on both sides → 2 on each side.",
+        "hinglishSolution": "6 − 2 (A aur D) = 4 log bache. Dono sides equal batenge → 4 / 2 = 2 log har side!",
+        "trick": "Even circle mein opposite logo ke beech har side (N/2 − 1) log hote hain."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-critical-02",
+  "title": "Critical Reasoning — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Critical Reasoning",
+  "chapterOrder": 8,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 126–128), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-cr2-01",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'Apply sunscreen 20 minutes before stepping outdoors.'\nAssumptions:\nI. Sunscreen takes some time to become effective on the skin.\nII. People step outdoors only during the afternoon.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "Applying 20 minutes prior assumes absorption/activation time is needed (I). 'Only during afternoon' is unsupported (II).",
+        "hinglishSolution": "20 minute pehle lagane ki salah tabhi di jati hai jab sunscreen ko kaam karne mein thoda time lage (I TRUE). 'ONLY afternoon' extreme & unsupported hai (II FALSE).",
+        "trick": "Advisory statements mein 'kyun?' poochho — jawab hi implicit assumption hota hai!"
+      },
+      {
+        "id": "r-cr2-02",
+        "type": "mcq",
+        "topic": "Course of Action",
+        "question": "Statement: Frequent power outages are disrupting online exams at a university.\nCourses of Action:\nI. Install backup UPS/generators for exam halls.\nII. Cancel all university exams indefinitely.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "Backup power directly mitigates outages (I). Indefinite cancellation is disproportionate (II).",
+        "hinglishSolution": "Backup UPS lagana logical aur practical hai (I). Exams permanently cancel karna bekaar aur extreme hai (II).",
+        "trick": "Best Course of Action woh hai jo problem ko solve kare bina naya problem khada kiye."
+      },
+      {
+        "id": "r-cr2-03",
+        "type": "mcq",
+        "topic": "Statement & Argument",
+        "question": "Statement: Should companies adopt a mandatory 4-day workweek?\nArguments:\nI. Yes, studies in several pilot firms showed maintained output with improved employee well-being.\nII. No, because employees would simply become lazy.",
+        "options": [
+          "Only I is strong",
+          "Only II is strong",
+          "Both I and II are strong",
+          "Neither is strong"
+        ],
+        "correctIndex": 0,
+        "solution": "Argument I cites pilot evidence on output and well-being (strong). Argument II is a sweeping, unsupported generalization (weak).",
+        "hinglishSolution": "Argument I real pilot studies ki baat karta hai (Strong!). Argument II bina evidence ke sabko 'lazy' bolta hai (Weak/biased!).",
+        "trick": "Bina proof ke generalized opinion wale arguments hamesha WEAK hote hain."
+      },
+      {
+        "id": "r-cr2-04",
+        "type": "mcq",
+        "topic": "Statement & Conclusion",
+        "question": "Statement: No candidate without a valid ID card is allowed into the exam hall.\nConclusions:\nI. A candidate with a valid ID card will definitely pass the exam.\nII. Candidates without a valid ID card will be denied entry.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 1,
+        "solution": "II directly restates the rule. Entry permission has nothing to do with passing the exam (I false).",
+        "hinglishSolution": "Rule sirf ENTRY ke baare mein hai (II TRUE). ID card se pass hone ka koi link nahi (I FALSE)!",
+        "trick": "Strictly stay inside the scope of the statement — bahar ka logic mat jodo."
+      },
+      {
+        "id": "r-cr2-05",
+        "type": "mcq",
+        "topic": "Strong vs Weak Assumption",
+        "question": "Statement: 'Our new electric scooter offers a 150 km range on a single charge.' — Advertisement.\nAssumptions:\nI. Buyers care about driving range when choosing an electric scooter.\nII. Petrol scooters will disappear next month.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "Highlighting range in an ad assumes buyers value range (I). Claiming petrol scooters vanish next month is absurd (II).",
+        "hinglishSolution": "Ad mein 150 km range highlight karna matlab company maanti hai ki buyers range dekhte hain (I TRUE). Petrol scooters agle mahine gayab ho jayenge — completely unrealistic (II FALSE)!",
+        "trick": "Har advertisement ka assumption uske main highlighted feature ki desirability hoti hai."
+      },
+      {
+        "id": "r-cr2-06",
+        "type": "mcq",
+        "topic": "Cause & Effect",
+        "question": "Statement I: The government reduced import duty on raw cotton.\nStatement II: Domestic textile manufacturers lowered their production costs.",
+        "options": [
+          "I is cause, II is effect",
+          "II is cause, I is effect",
+          "Both are independent causes",
+          "Both are effects of a common cause"
+        ],
+        "correctIndex": 0,
+        "solution": "Lower import duty on raw material directly reduces manufacturing input costs.",
+        "hinglishSolution": "Raw cotton pe duty kam hui (I = Cause), toh manufacturers ki cost kam hui (II = Effect).",
+        "trick": "Time sequence check karo: pehle duty ghati, phir cost ghati."
+      },
+      {
+        "id": "r-cr2-07",
+        "type": "mcq",
+        "topic": "Inference",
+        "question": "Statement: 60% of the company's new hires this year are fresh graduates from engineering colleges.\nWhich must be true?",
+        "options": [
+          "40% of new hires are NOT fresh engineering graduates.",
+          "All non-engineering hires have 10+ years of experience.",
+          "More than half of all employees are freshers.",
+          "The company stopped hiring experienced staff."
+        ],
+        "correctIndex": 0,
+        "solution": "60% are fresh engineering graduates → exactly 40% are not (100% − 60% = 40%). The other options go beyond the given data.",
+        "hinglishSolution": "Simple math: 60% fresh engineering graduates hain, toh baaki 40% fresh engineering graduates NAHI hain! Baaki options mein 'all employees' ya '10+ years' extra assumption hai.",
+        "trick": "Statement sirf 'new hires' ki baat kar raha hai — 'all employees' ke baare mein conclusion mat nikalo."
+      },
+      {
+        "id": "r-cr2-08",
+        "type": "mcq",
+        "topic": "Course of Action",
+        "question": "Statement: A drinking-water pipeline burst in Ward 5, causing contamination fears.\nCourses of Action:\nI. Repair the burst pipe immediately and arrange safe tanker water.\nII. Advise residents to boil water until supply is certified safe.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Both immediate repair/supply (I) and a temporary boil-water advisory (II) are standard, practical, complementary actions.",
+        "hinglishSolution": "Pipe repair + tanker supply (I) bhi zaroori hai, aur safety ke liye boil-water advisory (II) bhi zaroori hai — dono practical aur complementary hain → Both follow!",
+        "trick": "Jab do actions alag-alag level pe (permanent fix + temporary safety) problem solve karein, dono follow karte hain!"
+      },
+      {
+        "id": "r-cr2-09",
+        "type": "mcq",
+        "topic": "Logical Deduction",
+        "question": "If it rains, the cricket match will be postponed. Today the cricket match was NOT postponed. What can be validly concluded?",
+        "options": [
+          "It did not rain.",
+          "It rained lightly.",
+          "The stadium was covered.",
+          "No conclusion possible."
+        ],
+        "correctIndex": 0,
+        "solution": "Contrapositive of 'If P then Q' is 'If NOT Q then NOT P'. Since match was NOT postponed, it did not rain.",
+        "hinglishSolution": "Logic rule: Agar 'P → Q' true hai, toh 'NOT Q → NOT P' hamesha TRUE hota hai! Match postpone NAHI hua → matlab baarish NAHI hui!",
+        "trick": "Contrapositive shortcut: (A → B) ≡ (¬B → ¬A)."
+      },
+      {
+        "id": "r-cr2-10",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'Library books overdue by more than 7 days will incur a ₹10/day fine.'\nAssumptions:\nI. The fine may encourage borrowers to return books on time.\nII. All library members borrow books only for exams.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "Fines are introduced to deter late returns (I). Assuming everyone borrows solely for exams is unwarranted (II).",
+        "hinglishSolution": "Fine lagane ka purpose hi late return rokna hai (I TRUE). Sab sirf exams ke liye book lete hain — galat assumption (II FALSE).",
+        "trick": "Penalty notice = deterrence assumption is ALWAYS implicit."
+      }
+    ]
+  }
+}

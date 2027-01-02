@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-coding-03",
+  "title": "Coding–Decoding & Alphabets — Mock 3 (IndiaBIX Artificial Language & Logic)",
+  "sectionKey": "reasoning",
+  "chapter": "Coding–Decoding & Alphabets",
+  "chapterOrder": 1,
+  "mockNumber": 3,
+  "durationSec": 720,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "IndiaBIX Logical Reasoning (Artificial Language & Essential Part) + TCS NQT PYQs.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-cod3-01",
+        "type": "mcq",
+        "topic": "Artificial Language (IndiaBIX)",
+        "question": "In an artificial language:\n'godabim' means 'kidney stones'\n'romzbim' means 'kidney beans'\n'romzbako' means 'wax beans'\nWhich word could mean 'wax statue'?",
+        "options": [
+          "wasibako",
+          "romzwasi",
+          "godawasi",
+          "bakobim"
+        ],
+        "correctIndex": 0,
+        "solution": "Comparing the first two words, 'bim' = 'kidney'. From the second and third words, 'romz' = 'beans', so 'bako' = 'wax'. Notice the modifier ('wax') comes at the end of the word. Thus 'wax statue' ends with 'bako' → 'wasibako'.",
+        "hinglishSolution": "Common parts kaato! 'godabim' aur 'romzbim' mein 'bim' common hai = kidney. 'romzbim' aur 'romzbako' mein 'romz' = beans. To 'bako' = wax bacha. Notice karo modifier (wax) word ke END mein lagta hai — isliye sirf 'wasibako' sahi hai!",
+        "trick": "Artificial Language mein 2 step lagao: (1) common code = common word, (2) position order (start ya end) verify karo."
+      },
+      {
+        "id": "r-cod3-02",
+        "type": "mcq",
+        "topic": "Artificial Language (IndiaBIX)",
+        "question": "In a code language:\n'migenlasan' means 'cupboard'\n'lasanpoen' means 'boardwalk'\n'cuopdansa' means 'pullman'\nWhich word could mean 'walkway'?",
+        "options": [
+          "poenmigen",
+          "cuopeisel",
+          "lasandansa",
+          "poenforc"
+        ],
+        "correctIndex": 3,
+        "solution": "Comparing 'migenlasan' (cupboard) and 'lasanpoen' (boardwalk), 'lasan' = 'board'. Therefore 'poen' = 'walk' (appears first). Thus 'walkway' must start with 'poen' and not reuse 'migen' (cup) → 'poenforc'.",
+        "hinglishSolution": "'migenlasan' = cupboard, 'lasanpoen' = boardwalk → common 'lasan' = board! Matlab 'migen' = cup aur 'poen' = walk. 'walkway' mein 'walk' start mein hai, aur 'migen' (cup) nahi aa sakta — isliye 'poenforc' sahi hai.",
+        "trick": "Options eliminate karo: jo option unrelated known word (jaise 'migen' = cup) use kare use turant kaat do."
+      },
+      {
+        "id": "r-cod3-03",
+        "type": "mcq",
+        "topic": "Essential Part (IndiaBIX)",
+        "question": "Choose the word that is a necessary (essential) part of the given word: HARVEST",
+        "options": [
+          "autumn",
+          "stockpile",
+          "tractor",
+          "crop"
+        ],
+        "correctIndex": 3,
+        "solution": "A harvest cannot exist without a crop to gather. Autumn, stockpile, and tractor may accompany a harvest but are not strictly essential.",
+        "hinglishSolution": "'HARVEST' (fasal kaatna) ke liye sabse zaroori cheez kya hai jiske bina harvest ho hi nahi sakta? 'crop' (fasal). Autumn season ya tractor zaroori nahi hain (haath se bhi aur dusre season mein bhi kat sakti hai).",
+        "trick": "Essential Part test: poochho 'Kya X ke bina ye cheez bilkul exist kar sakti hai?' Agar jawab NO hai, wahi answer hai."
+      },
+      {
+        "id": "r-cod3-04",
+        "type": "mcq",
+        "topic": "Essential Part (IndiaBIX)",
+        "question": "Choose the word that is a necessary (essential) part of the given word: DESERT",
+        "options": [
+          "cactus",
+          "arid",
+          "oasis",
+          "flat"
+        ],
+        "correctIndex": 1,
+        "solution": "By definition, a desert is an arid (extremely dry) region. Not all deserts have cacti, oases, or flat terrain (e.g., polar deserts or sand dunes).",
+        "hinglishSolution": "'DESERT' (registan) ki basic definition hi 'arid' (sookha) hona hai. Har desert mein cactus ya oasis nahi hota, aur dunes ke wajah se flat bhi zaroori nahi.",
+        "trick": "Exception socho: Antarctica bhi ek desert hai (cold desert) — wahan cactus nahi hai, par wo arid hai!"
+      },
+      {
+        "id": "r-cod3-05",
+        "type": "mcq",
+        "topic": "Essential Part (IndiaBIX)",
+        "question": "Choose the word that is a necessary (essential) part of the given word: BOOK",
+        "options": [
+          "fiction",
+          "pages",
+          "pictures",
+          "learning"
+        ],
+        "correctIndex": 1,
+        "solution": "Every physical book necessarily consists of pages. Fiction, pictures, and learning are optional or possible outcomes, not essential parts.",
+        "hinglishSolution": "Ek BOOK bina pages ke nahi ban sakti. Fiction, pictures ya learning optional hain — par pages mandatory part hain.",
+        "trick": "Material/component check: Book kis se banti hai? Pages se!"
+      },
+      {
+        "id": "r-cod3-06",
+        "type": "mcq",
+        "topic": "Essential Part (IndiaBIX)",
+        "question": "Choose the word that is a necessary (essential) part of the given word: LANGUAGE",
+        "options": [
+          "tongue",
+          "slang",
+          "writing",
+          "words"
+        ],
+        "correctIndex": 3,
+        "solution": "A language fundamentally consists of words (units of meaning). Written form, slang, and even spoken tongue (e.g., sign language) are not strictly necessary for every language.",
+        "hinglishSolution": "Sign language mein tongue ya writing nahi hoti, slang optional hai — par har language mein meaning ke liye 'words' zaroori hain.",
+        "trick": "Sign language ka example yaad rakho, turant 'tongue' aur 'writing' eliminate ho jayenge."
+      },
+      {
+        "id": "r-cod3-07",
+        "type": "mcq",
+        "topic": "Reverse & Shift Coding",
+        "question": "If 'PLANT' is coded as 'UOBMQ', how is 'TRAIN' coded in the same language?",
+        "options": [
+          "OJBSU",
+          "OJBQU",
+          "OKBSU",
+          "NJBSU"
+        ],
+        "correctIndex": 0,
+        "solution": "Reverse 'PLANT' → 'TNALP'. Shift each letter +1: T→U, N→O, A→B, L→M, P→Q = 'UOBMQ'. Reverse 'TRAIN' → 'NIART'. Shift +1: N→O, I→J, A→B, R→S, T→U = 'OJBSU'.",
+        "hinglishSolution": "Pehle word ko ulta (reverse) karo: PLANT → TNALP. Ab har letter mein +1 karo: T+1=U, N+1=O, A+1=B, L+1=M, P+1=Q ('UOBMQ'). Same for TRAIN: ulta = NIART → +1 karo = OJBSU.",
+        "trick": "Agar P aur Q (ya T aur U) diagonal corners pe match karein, samajh jao Reverse + Shift pattern hai!"
+      },
+      {
+        "id": "r-cod3-08",
+        "type": "mcq",
+        "topic": "Letter Value Sum Coding",
+        "question": "If CAT = 24 and DOG = 26, what is the code for LION?",
+        "options": [
+          "48",
+          "50",
+          "52",
+          "54"
+        ],
+        "correctIndex": 1,
+        "solution": "Sum of alphabetical positions (A=1..Z=26): C(3)+A(1)+T(20) = 24; D(4)+O(15)+G(7) = 26. LION: L(12)+I(9)+O(15)+N(14) = 50.",
+        "hinglishSolution": "Letters ki position jodo (A=1..Z=26): CAT = 3+1+20 = 24, DOG = 4+15+7 = 26. To LION = 12+9+15+14 = 50.",
+        "trick": "EJOTY (5,10,15,20,25) yaad rakho: O=15, N=14, L=12, I=9 → seedha 12+9+15+14=50."
+      },
+      {
+        "id": "r-cod3-09",
+        "type": "mcq",
+        "topic": "Odd One Out (Alphabets)",
+        "question": "Find the odd group of letters out: ACE, GIK, MOQ, STW",
+        "options": [
+          "ACE",
+          "GIK",
+          "MOQ",
+          "STW"
+        ],
+        "correctIndex": 3,
+        "solution": "ACE (+2,+2), GIK (+2,+2), MOQ (+2,+2). STW is S(19), T(20), W(23) which is (+1,+3).",
+        "hinglishSolution": "Gap check karo: A→C→E (+2,+2), G→I→K (+2,+2), M→O→Q (+2,+2). Par S→T→W mein (+1,+3) hai — ye odd one out hai!",
+        "trick": "Pehle sirf pehle 2 letters ka gap dekho: A-C(+2), G-I(+2), M-O(+2), S-T(+1). Turant mil gaya!"
+      },
+      {
+        "id": "r-cod3-10",
+        "type": "mcq",
+        "topic": "Substitution Coding",
+        "question": "If 'sky' is called 'star', 'star' is called 'cloud', 'cloud' is called 'earth', 'earth' is called 'tree', and 'tree' is called 'book', then where do the birds fly?",
+        "options": [
+          "cloud",
+          "sky",
+          "star",
+          "earth"
+        ],
+        "correctIndex": 2,
+        "solution": "Birds fly in the 'sky'. In the given code, 'sky' is called 'star'. Therefore, birds fly in the 'star'.",
+        "hinglishSolution": "Original answer socho: birds kahan udte hain? 'sky' mein. Ab dekho question mein 'sky' ko kya bola gaya hai — 'star'! Isliye answer = star.",
+        "trick": "Substitution coding mein pehle real-world answer pakdo, phir sirf ek step aage mapping check karo (chain follow mat karo)."
+      }
+    ]
+  }
+}

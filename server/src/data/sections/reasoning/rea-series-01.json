@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-series-01",
+  "title": "Number, Letter & Alphanumeric Series — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Number, Letter & Alphanumeric Series",
+  "chapterOrder": 2,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 103–105), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ser1-01",
+        "type": "mcq",
+        "topic": "Difference of Squares",
+        "question": "Find the missing number in the series: 3, 7, 16, 32, 57, ?",
+        "options": [
+          "88",
+          "91",
+          "93",
+          "96"
+        ],
+        "correctIndex": 2,
+        "solution": "Differences are +4 (2²), +9 (3²), +16 (4²), +25 (5²). Next difference = +36 (6²). 57 + 36 = 93.",
+        "hinglishSolution": "Lagatar numbers ka gap nikalo: 7-3=4 (2²), 16-7=9 (3²), 32-16=16 (4²), 57-32=25 (5²). Next gap 6²=36 hoga → 57 + 36 = 93.",
+        "trick": "Jab series dheere-dheere fast badhe, pehle difference nikalo — aksar squares (4,9,16,25) ya cubes (1,8,27,64) mil jate hain."
+      },
+      {
+        "id": "r-ser1-02",
+        "type": "mcq",
+        "topic": "Multiply & Add Pattern",
+        "question": "Find the next number: 5, 11, 23, 47, 95, ?",
+        "options": [
+          "189",
+          "190",
+          "191",
+          "193"
+        ],
+        "correctIndex": 2,
+        "solution": "Rule: ×2 + 1. 5×2+1=11, 11×2+1=23, 23×2+1=47, 47×2+1=95, 95×2+1=191.",
+        "hinglishSolution": "Har term pichhle term ke double se 1 zyada hai (×2 + 1): 5×2+1=11, 11×2+1=23, 23×2+1=47, 47×2+1=95. Next: 95×2 + 1 = 191.",
+        "trick": "Agar agla number lagbhag double dikhe, seedha ×2±k try karo!"
+      },
+      {
+        "id": "r-ser1-03",
+        "type": "mcq",
+        "topic": "Cube Minus 1",
+        "question": "What comes next: 0, 7, 26, 63, 124, ?",
+        "options": [
+          "215",
+          "216",
+          "217",
+          "219"
+        ],
+        "correctIndex": 0,
+        "solution": "Pattern is n³ − 1: 1³−1=0, 2³−1=7, 3³−1=26, 4³−1=63, 5³−1=124. Next: 6³−1 = 216−1 = 215.",
+        "hinglishSolution": "Sab numbers kisi na kisi cube ke 1 kam hain: 1³−1=0, 2³−1=7, 3³−1=26, 4³−1=63, 5³−1=124. Next: 6³−1 = 216−1 = 215.",
+        "trick": "1 se 10 tak cubes yaad rakho: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000. Turant click hoga!"
+      },
+      {
+        "id": "r-ser1-04",
+        "type": "mcq",
+        "topic": "Alternate Interleaved Series",
+        "question": "Find the missing number: 4, 10, 8, 15, 16, 20, 32, ?",
+        "options": [
+          "24",
+          "25",
+          "28",
+          "64"
+        ],
+        "correctIndex": 1,
+        "solution": "Two interleaved series: odd positions (4, 8, 16, 32: ×2) and even positions (10, 15, 20, ?: +5). Next = 20 + 5 = 25.",
+        "hinglishSolution": "Series upar-neeche jump kar rahi hai matlab 2 series mixed hain! Odd places: 4, 8, 16, 32 (×2). Even places: 10, 15, 20, ? (+5). Answer = 20+5 = 25.",
+        "trick": "Zig-zag series (chhota-bada-chhota-bada) dekhte hi alternate positions ko alag-alag solve karo."
+      },
+      {
+        "id": "r-ser1-05",
+        "type": "mcq",
+        "topic": "Wrong Number Series",
+        "question": "Find the wrong number in the series: 2, 5, 10, 17, 26, 38, 50",
+        "options": [
+          "17",
+          "26",
+          "38",
+          "50"
+        ],
+        "correctIndex": 2,
+        "solution": "Pattern is n² + 1: 1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17, 5²+1=26, 6²+1=37 (not 38), 7²+1=50.",
+        "hinglishSolution": "Formula hai n² + 1: 1+1=2, 4+1=5, 9+1=10, 16+1=17, 25+1=26, 36+1=37 (yahan 38 diya hai — galat!), 49+1=50.",
+        "trick": "Wrong number mein differences likh lo — jahan consecutive do differences toot jayein, unke beech wala number hi galat hota hai."
+      },
+      {
+        "id": "r-ser1-06",
+        "type": "mcq",
+        "topic": "Prime Difference Series",
+        "question": "Find the next number: 2, 5, 10, 17, 28, 41, ?",
+        "options": [
+          "56",
+          "58",
+          "60",
+          "62"
+        ],
+        "correctIndex": 1,
+        "solution": "Differences are consecutive prime numbers: +3, +5, +7, +11, +13. Next prime is +17. 41 + 17 = 58.",
+        "hinglishSolution": "Gap check karo: 5-2=3, 10-5=5, 17-10=7, 28-17=11, 41-28=13. Notice 9 missing hai — matlab ye ODD numbers nahi, PRIME numbers hain! Next prime = 17 → 41+17 = 58.",
+        "trick": "Dhyan rakho: 3, 5, 7 ke baad agar 11 aaye (9 skip ho), toh PRIME number series hai!"
+      },
+      {
+        "id": "r-ser1-07",
+        "type": "mcq",
+        "topic": "Letter Series (Increasing Gap)",
+        "question": "Find the next letter in the series: A, C, F, J, O, ?",
+        "options": [
+          "T",
+          "U",
+          "V",
+          "W"
+        ],
+        "correctIndex": 1,
+        "solution": "Positions: 1, 3, 6, 10, 15. Gaps: +2, +3, +4, +5. Next gap = +6 → 15+6 = 21 = U.",
+        "hinglishSolution": "Letters ko numbers mein badlo: A(1), C(3), F(6), J(10), O(15). Gap: +2, +3, +4, +5. Next gap +6 hoga → 15+6 = 21, jo hai U.",
+        "trick": "Letter series ko hamesha number series mein convert karo — dimaag 3× fast pattern pakadta hai."
+      },
+      {
+        "id": "r-ser1-08",
+        "type": "mcq",
+        "topic": "Letter Triplet Series",
+        "question": "Complete the series: AZ, BY, CX, DW, ?",
+        "options": [
+          "EV",
+          "EU",
+          "FV",
+          "FW"
+        ],
+        "correctIndex": 0,
+        "solution": "First letter increases (+1): A, B, C, D, E. Second letter decreases (−1): Z, Y, X, W, V. Answer: EV.",
+        "hinglishSolution": "First letter +1 ja raha hai (A→B→C→D→E) aur second letter -1 ja raha hai (Z→Y→X→W→V), yani opposite pairs! Next = EV.",
+        "trick": "Pair ke dono letters ka sum 27 ho toh opposite pair series hai."
+      },
+      {
+        "id": "r-ser1-09",
+        "type": "mcq",
+        "topic": "Alphanumeric Series",
+        "question": "Find the missing term: B2E, D5H, F12K, H27N, ?",
+        "options": [
+          "J56Q",
+          "J58Q",
+          "I58Q",
+          "J58P"
+        ],
+        "correctIndex": 1,
+        "solution": "1st letter (+2): B,D,F,H→J. Number (×2+1, ×2+2, ×2+3, ×2+4): 2→5(×2+1), 5→12(×2+2), 12→27(×2+3), 27→58(×2+4). 3rd letter (+3): E,H,K,N→Q. Answer: J58Q.",
+        "hinglishSolution": "Teeno parts alag solve karo! 1st letter (+2): B→D→F→H→J. Last letter (+3): E→H→K→N→Q. Beech ka number: 2×2+1=5, 5×2+2=12, 12×2+3=27, 27×2+4=58. Final: J58Q.",
+        "trick": "Alphanumeric series mein pehle letters solve karke 2–3 options hata do, phir sirf number check karo!"
+      },
+      {
+        "id": "r-ser1-10",
+        "type": "mcq",
+        "topic": "Repeated Letter Block",
+        "question": "Fill in the blanks to complete the pattern: a _ b b c _ a a _ b c c _ a b b c c",
+        "options": [
+          "a, c, b, a",
+          "a, b, b, a",
+          "c, a, b, a",
+          "a, c, a, b"
+        ],
+        "correctIndex": 0,
+        "solution": "Pattern repeats blocks of 6: 'aabbcc | aabbcc | aabbcc'. Blanks fill with: a, c, b, a.",
+        "hinglishSolution": "Total length count karo: 18 letters hain → 6-6 ke 3 blocks tod do: (a _ b b c _) | (a a _ b c c) | (_ a b b c c). Compare karne par har block 'aabbcc' hai! Blanks = a, c, b, a.",
+        "trick": "Total characters count karke equal blocks (3×4, 4×4, 3×6) mein divide kar do — 10 seconds mein solve ho jata hai."
+      }
+    ]
+  }
+}

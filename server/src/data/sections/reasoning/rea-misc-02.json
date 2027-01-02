@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-misc-02",
+  "title": "Clocks, Calendar & Analogy — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Dice, Cubes, Ranking, Clocks & Calendar",
+  "chapterOrder": 10,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (pp. 80–84), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ms2-01",
+        "type": "mcq",
+        "topic": "Clock Angle (3:30)",
+        "question": "What is the smaller angle between the hour and minute hands of a clock at 3:30?",
+        "options": [
+          "60°",
+          "75°",
+          "85°",
+          "90°"
+        ],
+        "correctIndex": 1,
+        "solution": "Angle = |30H − 5.5M| = |30(3) − 5.5(30)| = |90 − 165| = 75°.",
+        "hinglishSolution": "Formula lagao: |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°!",
+        "trick": "Clock Angle Formula: |30H − (11/2)M|. (Agar > 180° aaye toh 360° se minus kar do!)"
+      },
+      {
+        "id": "r-ms2-02",
+        "type": "mcq",
+        "topic": "Clock Angle (4:20)",
+        "question": "Find the angle between the hands of a clock at 4:20.",
+        "options": [
+          "0°",
+          "10°",
+          "15°",
+          "20°"
+        ],
+        "correctIndex": 1,
+        "solution": "Angle = |30(4) − 5.5(20)| = |120 − 110| = 10°.",
+        "hinglishSolution": "|30×4 − 5.5×20| = |120 − 110| = 10°! (Hour hand thoda aage ja chuka hota hai — isliye 0° nahi hota!)",
+        "trick": "Common trap: 4:20 pe angle 0° NAHI, 10° hota hai!"
+      },
+      {
+        "id": "r-ms2-03",
+        "type": "mcq",
+        "topic": "Right Angles in 12 Hours",
+        "question": "How many times are the hour and minute hands of a clock at a right angle (90°) in 12 hours?",
+        "options": [
+          "12",
+          "22",
+          "24",
+          "44"
+        ],
+        "correctIndex": 1,
+        "solution": "They form a 90° angle twice per hour except around 3:00 and 9:00, giving 22 times in 12 hours (44 times in 24 hours).",
+        "hinglishSolution": "Har hour mein 2 baar 90° banta hai, par 3 aur 9 baje ek-ek common ho jata hai → 24 − 2 = 22 times in 12 hrs!",
+        "trick": "12 Hours Fact Sheet: 0° (coincide) = 11 times, 180° (opposite) = 11 times, 90° = 22 times!"
+      },
+      {
+        "id": "r-ms2-04",
+        "type": "mcq",
+        "topic": "Calendar (Day Shift)",
+        "question": "If 1st January 2026 was a Thursday, what day of the week is 1st January 2027?",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "correctIndex": 1,
+        "solution": "2026 is a non-leap year (365 days = 52 weeks + 1 odd day). Thursday + 1 = Friday.",
+        "hinglishSolution": "2026 normal year hai (365 days = 1 odd day). Isliye next year same date +1 day aage badh jayegi: Thursday + 1 = Friday!",
+        "trick": "Normal year → +1 odd day; Leap year (Feb 29 cross ho toh) → +2 odd days!"
+      },
+      {
+        "id": "r-ms2-05",
+        "type": "mcq",
+        "topic": "Calendar (Odd Days)",
+        "question": "If 1st January 2027 is a Friday, what day of the week is Republic Day (26th January 2027)?",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "correctIndex": 1,
+        "solution": "Days elapsed = 26 − 1 = 25. 25 mod 7 = 4 odd days. Friday + 4 days = Tuesday.",
+        "hinglishSolution": "26 − 1 = 25 din aage. 25 ÷ 7 remainder = 4 odd days. Friday + 4 = Sat(1), Sun(2), Mon(3), Tue(4) → Tuesday!",
+        "trick": "Days gap ko 7 se divide karke sirf REMAINDER add karo!"
+      },
+      {
+        "id": "r-ms2-06",
+        "type": "mcq",
+        "topic": "Leap Year Rule",
+        "question": "Which of the following years is NOT a leap year?",
+        "options": [
+          "1600",
+          "2000",
+          "1900",
+          "2024"
+        ],
+        "correctIndex": 2,
+        "solution": "Century years must be divisible by 400 to be leap years. 1900 is divisible by 100 but NOT by 400, so it is NOT a leap year.",
+        "hinglishSolution": "Century years (ending in 00) ko 4 se nahi, 400 se divide karke check karo! 1900 ÷ 400 divide nahi hota → NOT a leap year.",
+        "trick": "Leap Year: Normal year ÷ 4; Century year ÷ 400!"
+      },
+      {
+        "id": "r-ms2-07",
+        "type": "mcq",
+        "topic": "Number Analogy",
+        "question": "6 : 36 :: 9 : ?",
+        "options": [
+          "72",
+          "81",
+          "90",
+          "63"
+        ],
+        "correctIndex": 1,
+        "solution": "6² = 36, so 9² = 81.",
+        "hinglishSolution": "Simple square relation: 6² = 36 → 9² = 81!",
+        "trick": "Number analogy mein priority: Prime → Cube → Square → ×/÷ → +/−."
+      },
+      {
+        "id": "r-ms2-08",
+        "type": "mcq",
+        "topic": "Word Analogy",
+        "question": "Doctor : Hospital :: Teacher : ?",
+        "options": [
+          "Book",
+          "Student",
+          "School",
+          "Board"
+        ],
+        "correctIndex": 2,
+        "solution": "A doctor works in a hospital; similarly, a teacher works in a school (profession : workplace).",
+        "hinglishSolution": "Relation hai Worker : Workplace! Doctor ka workplace Hospital → Teacher ka workplace School.",
+        "trick": "Exact relationship sentence banao ('X works in Y'), phir wahi sentence options pe fit karo."
+      },
+      {
+        "id": "r-ms2-09",
+        "type": "mcq",
+        "topic": "Letter Analogy",
+        "question": "ACE : BDF :: GIK : ?",
+        "options": [
+          "HJL",
+          "HIK",
+          "GJL",
+          "IKM"
+        ],
+        "correctIndex": 0,
+        "solution": "Each letter shifts +1: A→B, C→D, E→F. So G→H, I→J, K→L = HJL.",
+        "hinglishSolution": "Har letter +1 badha hai: A→B, C→D, E→F. Same GIK pe lagao: G→H, I→J, K→L = HJL.",
+        "trick": "First aur last letter check karke 5 seconds mein answer nikalo."
+      },
+      {
+        "id": "r-ms2-10",
+        "type": "mcq",
+        "topic": "Odd One Out",
+        "question": "Find the odd one out: 121, 144, 169, 195",
+        "options": [
+          "121",
+          "144",
+          "169",
+          "195"
+        ],
+        "correctIndex": 3,
+        "solution": "121 (11²), 144 (12²), and 169 (13²) are perfect squares; 195 is not (14² = 196).",
+        "hinglishSolution": "121 = 11², 144 = 12², 169 = 13² — yeh sab perfect squares hain! 195 square nahi hai (14² = 196 hota hai).",
+        "trick": "1 se 30 tak squares yaad rakho — TCS Reasoning & Quant dono mein 30% time bachta hai!"
+      }
+    ]
+  }
+}

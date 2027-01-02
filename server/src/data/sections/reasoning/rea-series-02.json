@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-series-02",
+  "title": "Number, Letter & Alphanumeric Series — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Number, Letter & Alphanumeric Series",
+  "chapterOrder": 2,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 103–105), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-ser2-01",
+        "type": "mcq",
+        "topic": "Double Difference Series",
+        "question": "Find the missing number: 4, 6, 12, 24, 44, ?",
+        "options": [
+          "70",
+          "72",
+          "74",
+          "78"
+        ],
+        "correctIndex": 2,
+        "solution": "1st diff: 2, 6, 12, 20. 2nd diff: 4, 6, 8. Next 2nd diff = 10 → next 1st diff = 30 → 44 + 30 = 74.",
+        "hinglishSolution": "Pehli baar gap nikalo: +2, +6, +12, +20. Ab gap ka bhi gap nikalo: +4, +6, +8. Next +10 hoga → 20+10 = 30. Final answer: 44 + 30 = 74.",
+        "trick": "Jab 1st difference se pattern na mile, toh ek level aur neeche (2nd difference) jao — TCS mein aksar 2-level diff aata hai."
+      },
+      {
+        "id": "r-ser2-02",
+        "type": "mcq",
+        "topic": "Fibonacci-type Series",
+        "question": "Find the next term: 3, 4, 7, 11, 18, 29, ?",
+        "options": [
+          "45",
+          "47",
+          "48",
+          "51"
+        ],
+        "correctIndex": 1,
+        "solution": "Each term is the sum of the two previous terms: 3+4=7, 4+7=11, 7+11=18, 11+18=29, 18+29=47.",
+        "hinglishSolution": "Har number apne pichhle 2 numbers ka sum hai: 3+4=7, 4+7=11, 7+11=18, 11+18=29. Next = 18 + 29 = 47.",
+        "trick": "Gap check karo: agar 1st difference wahi series wapas bana de, toh Fibonacci-type addition hai!"
+      },
+      {
+        "id": "r-ser2-03",
+        "type": "mcq",
+        "topic": "Square ± n Series",
+        "question": "Find the next number: 2, 6, 12, 20, 30, 42, ?",
+        "options": [
+          "52",
+          "54",
+          "56",
+          "58"
+        ],
+        "correctIndex": 2,
+        "solution": "Pattern is n(n+1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7=42, 7×8=56.",
+        "hinglishSolution": "Differences hain +4, +6, +8, +10, +12. Next difference = +14 → 42 + 14 = 56. (Formula: n×(n+1) = 7×8 = 56).",
+        "trick": "2, 6, 12, 20, 30, 42 — yeh 'n(n+1)' classic series hai, ise seedha yaad kar lo!"
+      },
+      {
+        "id": "r-ser2-04",
+        "type": "mcq",
+        "topic": "Decimal Series",
+        "question": "Find the missing number: 1.5, 3, 4.5, 6, 7.5, ?",
+        "options": [
+          "8.5",
+          "9",
+          "9.5",
+          "10"
+        ],
+        "correctIndex": 1,
+        "solution": "Arithmetic progression with common difference +1.5. Next term = 7.5 + 1.5 = 9.",
+        "hinglishSolution": "Har step mein +1.5 add ho raha hai: 1.5 → 3 → 4.5 → 6 → 7.5 → 9.",
+        "trick": "Decimals dekh ke ghabrao mat — sabko ×2 ya ×10 karke mentally integer bana lo."
+      },
+      {
+        "id": "r-ser2-05",
+        "type": "mcq",
+        "topic": "Wrong Number (Multiply Pattern)",
+        "question": "Find the wrong number: 3, 7, 15, 31, 65, 127",
+        "options": [
+          "15",
+          "31",
+          "65",
+          "127"
+        ],
+        "correctIndex": 2,
+        "solution": "Rule is ×2 + 1: 3→7→15→31→63 (not 65)→127.",
+        "hinglishSolution": "Pattern hai ×2 + 1: 3×2+1=7, 7×2+1=15, 15×2+1=31, 31×2+1=63 (yahan 65 galat hai!), 63×2+1=127.",
+        "trick": "Pehle ×2+1 check karke dekho — 31 ka double 62 + 1 = 63 hona chahiye tha."
+      },
+      {
+        "id": "r-ser2-06",
+        "type": "mcq",
+        "topic": "Multiply by 0.5, 1, 1.5, 2...",
+        "question": "What comes next: 8, 4, 4, 6, 12, ?",
+        "options": [
+          "24",
+          "30",
+          "32",
+          "36"
+        ],
+        "correctIndex": 1,
+        "solution": "Multipliers are ×0.5, ×1, ×1.5, ×2, ×2.5. Next = 12 × 2.5 = 30.",
+        "hinglishSolution": "Bahut famous TCS series! 8×0.5=4, 4×1=4, 4×1.5=6, 6×2=12. Next: 12×2.5 = 30.",
+        "trick": "Jab 2nd term 1st term ka AADHA ho aur 3rd term same rahe (e.g. 8, 4, 4...), toh 100% ×0.5, ×1, ×1.5, ×2 pattern hai!"
+      },
+      {
+        "id": "r-ser2-07",
+        "type": "mcq",
+        "topic": "Reverse Letter Step",
+        "question": "Find the next term: Z, X, U, Q, L, ?",
+        "options": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "correctIndex": 1,
+        "solution": "Positions: 26, 24, 21, 17, 12. Differences: −2, −3, −4, −5. Next: 12 − 6 = 6 = F.",
+        "hinglishSolution": "Positions likho: Z(26), X(24), U(21), Q(17), L(12). Ghat raha hai: -2, -3, -4, -5. Ab -6 karo → 12 - 6 = 6, jo hai F.",
+        "trick": "Descending letter series mein bhi number conversion hi sabse fast aur error-free method hai."
+      },
+      {
+        "id": "r-ser2-08",
+        "type": "mcq",
+        "topic": "Letter Pair with Skip",
+        "question": "Complete the series: AC, FH, KM, PR, ?",
+        "options": [
+          "UV",
+          "UW",
+          "VX",
+          "TV"
+        ],
+        "correctIndex": 1,
+        "solution": "Each first letter advances +5 (A→F→K→P→U) and each pair has a +2 gap (U+2=W). Answer: UW.",
+        "hinglishSolution": "Har pair ke pehle letter mein +5 ho raha hai: A(1)→F(6)→K(11)→P(16)→U(21). Aur pair ke andar +2 ka gap hai (U→W). Answer = UW.",
+        "trick": "Sirf 1st letters ka gap check karne se 2–3 options turant reject ho jate hain."
+      },
+      {
+        "id": "r-ser2-09",
+        "type": "mcq",
+        "topic": "Alphanumeric Decreasing",
+        "question": "Find the missing term: Z26, W23, T20, Q17, ?",
+        "options": [
+          "N14",
+          "M13",
+          "O15",
+          "N13"
+        ],
+        "correctIndex": 0,
+        "solution": "Letters shift −3 (Z,W,T,Q→N) and numbers match their alphabetical position (N=14). Answer: N14.",
+        "hinglishSolution": "Letter -3 ja raha hai: Z(26) → W(23) → T(20) → Q(17) → N(14). Number letter ki position hi hai. Answer = N14.",
+        "trick": "Pehle check kar lo ki number kahin letter ki position hi toh nahi hai!"
+      },
+      {
+        "id": "r-ser2-10",
+        "type": "mcq",
+        "topic": "Repeated Pattern Block",
+        "question": "Fill in the blanks: m _ n n o _ m m _ n o o _ m n n o o",
+        "options": [
+          "m, o, n, m",
+          "m, n, n, m",
+          "o, m, n, m",
+          "m, o, m, n"
+        ],
+        "correctIndex": 0,
+        "solution": "Pattern repeats blocks of 6: 'mmnnoo | mmnnoo | mmnnoo'. Blanks = m, o, n, m.",
+        "hinglishSolution": "Total 18 characters hain → 6-6 ke 3 blocks: (m _ n n o _) (m m _ n o o) (_ m n n o o). Har block 'mmnnoo' banega. Blanks = m, o, n, m.",
+        "trick": "Group size hamesha total length ka divisor hota hai (18 ke liye 3 ya 6)."
+      }
+    ]
+  }
+}

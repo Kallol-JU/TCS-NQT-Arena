@@ -21,10 +21,11 @@ export const SECTION_CATEGORIES = [
   { key: 'aptitude', label: 'Aptitude' },
   { key: 'verbal', label: 'Verbal' },
   { key: 'reasoning', label: 'Reasoning' },
+  { key: 'advanced_qr', label: 'Advanced Q&R' },
   { key: 'coding', label: 'Coding' },
 ];
 
-export const SUBJECT_CATEGORIES = ['aptitude', 'verbal', 'reasoning', 'coding'];
+export const SUBJECT_CATEGORIES = ['aptitude', 'verbal', 'reasoning', 'advanced_qr', 'coding'];
 
 export const MCQ_SECTIONS = ['numerical', 'verbal', 'reasoning', 'advanced_qr'];
 export const TOTAL_MCQ_COUNT = 20 + 20 + 20 + 15; // 75 auto-graded MCQs

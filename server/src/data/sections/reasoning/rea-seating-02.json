@@ -1,0 +1,160 @@
+{
+  "id": "reasoning-seating-02",
+  "title": "Seating Arrangements — Mock 2 (Circular)",
+  "sectionKey": "reasoning",
+  "chapter": "Seating Arrangements (Linear & Circular)",
+  "chapterOrder": 6,
+  "mockNumber": 2,
+  "durationSec": 1080,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (5–10 Qs), Tcs_prime_2027.pdf (pp. 132–134).",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-st2-01",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 1)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit around a circular table facing the centre. Order going to the RIGHT (anticlockwise) starting from Arun is: Harsh is immediate right of Arun; Chetan is 2nd to the right of Arun; Divya is 3rd to the right of Arun; Gita sits opposite Arun; Esha sits 2nd to the right of Divya; Bhavna sits between Esha and Farhan; Farhan sits immediately to the left of Arun. Who sits directly opposite Arun?",
+        "options": [
+          "Gita",
+          "Esha",
+          "Divya",
+          "Bhavna"
+        ],
+        "correctIndex": 0,
+        "solution": "Clockwise/anticlockwise 4 steps from Arun (pos 0) is pos 4 = Gita.",
+        "hinglishSolution": "8 logo ke circle mein opposite seat = +4 steps. Arun(0) → Gita(4) opposite hain!",
+        "trick": "Facing centre: 8 log → opposite = position + 4. Aur 'RIGHT' = anticlockwise, 'LEFT' = clockwise!"
+      },
+      {
+        "id": "r-st2-02",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 1)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit around a circular table facing the centre. Order going to the RIGHT (anticlockwise) starting from Arun is: Harsh is immediate right of Arun; Chetan is 2nd to the right of Arun; Divya is 3rd to the right of Arun; Gita sits opposite Arun; Esha sits 2nd to the right of Divya; Bhavna sits between Esha and Farhan; Farhan sits immediately to the left of Arun. Who sits immediately to the right of Chetan?",
+        "options": [
+          "Harsh",
+          "Divya",
+          "Gita",
+          "Esha"
+        ],
+        "correctIndex": 1,
+        "solution": "Anticlockwise (right) order: Arun → Harsh → Chetan → Divya → Gita → Esha → Bhavna → Farhan. Right of Chetan is Divya.",
+        "hinglishSolution": "Circle (right/ACW): Arun → Harsh → Chetan → Divya → Gita → Esha → Bhavna → Farhan. Chetan ke immediate right = Divya.",
+        "trick": "Circular seating ko ek linear array [0..7] mein likho: index+1 = Right, index−1 = Left (mod 8)!"
+      },
+      {
+        "id": "r-st2-03",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 1)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit around a circular table facing the centre. Order going to the RIGHT (anticlockwise) starting from Arun is: Harsh is immediate right of Arun; Chetan is 2nd to the right of Arun; Divya is 3rd to the right of Arun; Gita sits opposite Arun; Esha sits 2nd to the right of Divya; Bhavna sits between Esha and Farhan; Farhan sits immediately to the left of Arun. Who sits directly opposite Bhavna?",
+        "options": [
+          "Chetan",
+          "Divya",
+          "Harsh",
+          "Esha"
+        ],
+        "correctIndex": 0,
+        "solution": "Bhavna is at pos 6. Opposite = (6 + 4) mod 8 = pos 2 = Chetan.",
+        "hinglishSolution": "Bhavna index 6 pe hai. Opposite = (6+4) mod 8 = 2 → Chetan!",
+        "trick": "Hamesha (pos + 4) mod 8 karo — diagram mein ghumna nahi padega."
+      },
+      {
+        "id": "r-st2-04",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 1)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit around a circular table facing the centre. Order going to the RIGHT (anticlockwise) starting from Arun is: Harsh is immediate right of Arun; Chetan is 2nd to the right of Arun; Divya is 3rd to the right of Arun; Gita sits opposite Arun; Esha sits 2nd to the right of Divya; Bhavna sits between Esha and Farhan; Farhan sits immediately to the left of Arun. Who sits 3rd to the left of Divya?",
+        "options": [
+          "Arun",
+          "Farhan",
+          "Bhavna",
+          "Harsh"
+        ],
+        "correctIndex": 0,
+        "solution": "Divya is at pos 3. Left (clockwise) 3 steps = 3 − 3 = pos 0 = Arun.",
+        "hinglishSolution": "Divya index 3 pe hai. Facing centre mein LEFT = index − 1. Toh 3rd left = 3 − 3 = 0 → Arun!",
+        "trick": "Check: Left = minus (−), Right = plus (+). Super accurate shortcut!"
+      },
+      {
+        "id": "r-st2-05",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 2)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit in a circle facing the centre. Farhan is immediate right of Arun; Divya is 2nd to the right of Arun; Chetan sits between Divya and Harsh; Harsh sits opposite Arun; Esha sits immediate right of Harsh; Gita sits immediate left of Arun; Bhavna sits between Esha and Gita. Who sits opposite Farhan?",
+        "options": [
+          "Esha",
+          "Bhavna",
+          "Gita",
+          "Chetan"
+        ],
+        "correctIndex": 0,
+        "solution": "Array (ACW/right): 0:Arun, 1:Farhan, 2:Divya, 3:Chetan, 4:Harsh, 5:Esha, 6:Bhavna, 7:Gita. Opposite Farhan(1) is (1+4)=5: Esha.",
+        "hinglishSolution": "Order (right): 0:Arun, 1:Farhan, 2:Divya, 3:Chetan, 4:Harsh, 5:Esha, 6:Bhavna, 7:Gita. Farhan(1) ke opposite = 1+4 = 5 → Esha!",
+        "trick": "Ek opposite pair fix hote hi (Arun ↔ Harsh), baaki 3 opposite pairs bhi seedha lock ho jate hain."
+      },
+      {
+        "id": "r-st2-06",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 2)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit in a circle facing the centre. Farhan is immediate right of Arun; Divya is 2nd to the right of Arun; Chetan sits between Divya and Harsh; Harsh sits opposite Arun; Esha sits immediate right of Harsh; Gita sits immediate left of Arun; Bhavna sits between Esha and Gita. Who sits immediately to the left of Bhavna?",
+        "options": [
+          "Gita",
+          "Esha",
+          "Harsh",
+          "Arun"
+        ],
+        "correctIndex": 1,
+        "solution": "Bhavna is at pos 6. Immediate left (index − 1) = pos 5 = Esha.",
+        "hinglishSolution": "Bhavna = 6. Left = 6 − 1 = 5 → Esha!",
+        "trick": "Array mein LEFT matlab pichhla number, RIGHT matlab agla number."
+      },
+      {
+        "id": "r-st2-07",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 2)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit in a circle facing the centre. Farhan is immediate right of Arun; Divya is 2nd to the right of Arun; Chetan sits between Divya and Harsh; Harsh sits opposite Arun; Esha sits immediate right of Harsh; Gita sits immediate left of Arun; Bhavna sits between Esha and Gita. Who sits 2nd to the right of Chetan?",
+        "options": [
+          "Esha",
+          "Harsh",
+          "Bhavna",
+          "Gita"
+        ],
+        "correctIndex": 0,
+        "solution": "Chetan is at pos 3. 2nd to right = 3 + 2 = pos 5 = Esha.",
+        "hinglishSolution": "Chetan = 3. Right mein 2nd = 3 + 2 = 5 → Esha!",
+        "trick": "Facing centre vs facing outward confuse mat karna: centre = Right is ACW; outward = Right is CW."
+      },
+      {
+        "id": "r-st2-08",
+        "type": "mcq",
+        "topic": "Circular Seating (Set 2)",
+        "question": "Eight friends Arun, Bhavna, Chetan, Divya, Esha, Farhan, Gita and Harsh sit in a circle facing the centre. Farhan is immediate right of Arun; Divya is 2nd to the right of Arun; Chetan sits between Divya and Harsh; Harsh sits opposite Arun; Esha sits immediate right of Harsh; Gita sits immediate left of Arun; Bhavna sits between Esha and Gita. Which pair sits adjacent to Gita?",
+        "options": [
+          "Bhavna and Arun",
+          "Esha and Arun",
+          "Bhavna and Farhan",
+          "Harsh and Arun"
+        ],
+        "correctIndex": 0,
+        "solution": "Gita is at pos 7. Neighbours are pos 6 (Bhavna) and pos 0 (Arun).",
+        "hinglishSolution": "Gita = 7 (mod 8). Neighbours = 6 (Bhavna) aur 0 (Arun).",
+        "trick": "Cyclic table mein index 7 aur 0 ek doosre ke padosi hote hain!"
+      },
+      {
+        "id": "r-st2-09",
+        "type": "mcq",
+        "topic": "Circular Seating (Facing Outward)",
+        "question": "Six friends sit around a circle facing OUTWARD (away from the centre). If A is at the top (12 o'clock) and B is immediately to A's RIGHT, where is B?",
+        "options": [
+          "At 2 o'clock",
+          "At 10 o'clock",
+          "At 6 o'clock",
+          "At 4 o'clock"
+        ],
+        "correctIndex": 0,
+        "solution": "Standing at 12 o'clock facing outward (North), your right hand points East — towards 2 o'clock (clockwise around the circle).",
+        "hinglishSolution": "Khud ko 12 o'clock pe khada socho, face baahar (North) ki taraf. Tumhara RIGHT hand kis taraf hai? East (2 o'clock / clockwise)! Facing centre hota toh 10 o'clock hota.",
+        "trick": "Facing Centre → Right = Anticlockwise. Facing Outward → Right = Clockwise!"
+      }
+    ]
+  }
+}

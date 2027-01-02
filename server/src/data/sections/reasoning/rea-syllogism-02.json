@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-syllogism-02",
+  "title": "Syllogisms — Mock 2 (Only a Few & Possibility)",
+  "sectionKey": "reasoning",
+  "chapter": "Syllogisms",
+  "chapterOrder": 5,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 124–125), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-syl2-01",
+        "type": "mcq",
+        "topic": "No + No (No Link)",
+        "question": "Statements:\n1. No cup is a plate.\n2. No plate is a bowl.\nConclusions:\nI. No cup is a bowl.\nII. Some cups are bowls.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "No + No yields NO definite conclusion between Cup and Bowl. Since 'No' and 'Some' form a complementary pair, Either I or II follows.",
+        "hinglishSolution": "Do 'No' statements se third pair ke beech koi definite link nahi banta! Dono alag-alag FALSE hain, par complementary pair (No + Some) ki wajah se Either I or II follows.",
+        "trick": "Rule: No + No = NO definite conclusion! (Par Some+No pair pe Either-Or check zaroor karna.)"
+      },
+      {
+        "id": "r-syl2-02",
+        "type": "mcq",
+        "topic": "Only (Reverse All)",
+        "question": "Statements:\n1. Only engineers are coders.\n2. Some engineers are managers.\nConclusions:\nI. All coders are engineers.\nII. Some coders are managers.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "'Only A are B' means 'All B are A' (and B cannot overlap with anything else). So I is true. Coders need not overlap with managers (II false).",
+        "hinglishSolution": "'Only A are B' ko ulta padho = 'All B are A' → All coders are engineers (I TRUE). Managers aur coders ka link fix nahi (II FALSE).",
+        "trick": "'ONLY A are B' = 'ALL B are A'! (Aur B kisi aur circle ko touch nahi kar sakta.)"
+      },
+      {
+        "id": "r-syl2-03",
+        "type": "mcq",
+        "topic": "All + No + Some",
+        "question": "Statements:\n1. All stars are moons.\n2. No moon is a planet.\n3. Some planets are comets.\nConclusions:\nI. Some comets are not moons.\nII. No star is a planet.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Stars ⊂ Moons and Moons ∩ Planets = ∅ → No star is a planet (II true). Comets inside Planets cannot be Moons → I true.",
+        "hinglishSolution": "Stars Moons ke andar hain, Moons Planet se alag hain → No star is planet (II TRUE). Jo comets planet mein hain wo moon nahi ho sakte → I TRUE.",
+        "trick": "Jo cheez 'No' circle ke andar aa jaye, wo door wale circle se hamesha 'Some NOT' rakhti hai."
+      },
+      {
+        "id": "r-syl2-04",
+        "type": "mcq",
+        "topic": "Positive Only Rule",
+        "question": "Statements:\n1. All birds are kites.\n2. Some kites are eagles.\nConclusions:\nI. No bird is an eagle.\nII. Some eagles are kites.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 1,
+        "solution": "All statements are positive, so a negative definite conclusion (I) cannot follow. II is the simple converse of statement 2 (true).",
+        "hinglishSolution": "Statements dono POSITIVE hain — isse kabhi definite NEGATIVE conclusion (I) nahi nikal sakta! II statement 2 ka seedha reverse hai → TRUE.",
+        "trick": "Golden Rule: Saare statements positive → definite negative conclusion turant FALSE maaro!"
+      },
+      {
+        "id": "r-syl2-05",
+        "type": "mcq",
+        "topic": "Only a Few + Possibility",
+        "question": "Statements:\n1. Only a few bikes are cars.\n2. Only a few cars are vans.\nConclusions:\nI. All bikes being cars is a possibility.\nII. All vans being cars is a possibility.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 1,
+        "solution": "From 'Only a few bikes are cars', some bikes are NOT cars → I is FALSE. Statement 2 restricts 'some cars are not vans', NOT vans inside cars → all vans can be inside cars (II true).",
+        "hinglishSolution": "Dhyan se dekho! 'Only a few bikes are cars' → kuch bikes cars NAHI hain, toh ALL bikes cars kabhi nahi ban sakte (I FALSE). Par statement 2 'cars' pe restriction lagata hai, 'vans' pe nahi — isliye ALL vans cars ke andar aa sakte hain (II TRUE)!",
+        "trick": "'Only a few A are B' mein ALL A being B = FALSE, par ALL B being A = TRUE possibility!"
+      },
+      {
+        "id": "r-syl2-06",
+        "type": "mcq",
+        "topic": "Some Not + Possibility",
+        "question": "Statements:\n1. Some rivers are not lakes.\n2. All lakes are oceans.\nConclusions:\nI. All rivers being oceans is a possibility.\nII. Some oceans are lakes.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Some rivers are outside lakes, which still allows all rivers inside oceans (I true). Converse of 'All lakes are oceans' is 'Some oceans are lakes' (II true).",
+        "hinglishSolution": "Rivers lakes ke baahar ho sakte hain par phir bhi saare oceans ke andar aa sakte hain → I TRUE. 'All lakes are oceans' se 'Some oceans are lakes' seedha TRUE (II).",
+        "trick": "Diagram banate waqt minimum overlap aur maximum overlap dono mind mein check karo."
+      },
+      {
+        "id": "r-syl2-07",
+        "type": "mcq",
+        "topic": "Basic Converse",
+        "question": "Statements:\n1. Some students are players.\n2. All players are runners.\nConclusions:\nI. Some runners are students.\nII. Some runners are players.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "The students who are players are also runners → I true. Converse of statement 2 gives II true.",
+        "hinglishSolution": "Jo students players hain wo runners bhi hain → I TRUE. Aur 'All players are runners' ka converse 'Some runners are players' → II TRUE.",
+        "trick": "Both positive + connected middle term → dono 'Some' conclusions TRUE."
+      },
+      {
+        "id": "r-syl2-08",
+        "type": "mcq",
+        "topic": "All + Some Not",
+        "question": "Statements:\n1. All laptops are gadgets.\n2. No gadget is cheap.\nConclusions:\nI. Some laptops are not cheap.\nII. Some gadgets are laptops.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "No laptop is cheap implies Some laptops are not cheap (I true). All laptops are gadgets implies Some gadgets are laptops (II true).",
+        "hinglishSolution": "Saare laptops gadgets hain aur koi gadget cheap nahi → koi laptop cheap nahi (isliye 'Some laptops are not cheap' bhi TRUE hai!). Aur II converse of statement 1 hai → TRUE.",
+        "trick": "Remember: 'NO A is B' hamesha imply karta hai 'SOME A are NOT B'!"
+      },
+      {
+        "id": "r-syl2-09",
+        "type": "mcq",
+        "topic": "Either-Or (Some + Some Not)",
+        "question": "Statements:\n1. Some teachers are writers.\n2. Some writers are singers.\nConclusions:\nI. Some teachers are singers.\nII. Some teachers are not singers.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "No definite link between teachers and singers (both individually false). 'Some' + 'Some not' with same subject-predicate order forms a complementary pair → Either I or II follows.",
+        "hinglishSolution": "Teachers aur Singers mein koi pakka link nahi → dono alag FALSE. Par 'Some + Some not' complementary pair hai → Either I or II follows!",
+        "trick": "Complementary pairs: (Some + No), (Some + Some not), (All + Some not)."
+      },
+      {
+        "id": "r-syl2-10",
+        "type": "mcq",
+        "topic": "Direct Negative",
+        "question": "Statements:\n1. No gold is silver.\n2. All silver is metal.\nConclusions:\nI. Some metal is not gold.\nII. No gold is metal.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "The part of metal that is silver cannot be gold (I true). The remaining metal might be gold (II false).",
+        "hinglishSolution": "Silver wala metal kabhi gold nahi ho sakta → Some metal is not gold (I TRUE). Baaki metal gold ho sakta hai → II FALSE.",
+        "trick": "No A is B + All B is C → 'Some C are NOT A' (always TRUE), 'No A is C' (FALSE)."
+      }
+    ]
+  }
+}

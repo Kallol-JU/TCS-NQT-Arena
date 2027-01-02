@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-syllogism-01",
+  "title": "Syllogisms — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Syllogisms",
+  "chapterOrder": 5,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 124–125), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-syl1-01",
+        "type": "mcq",
+        "topic": "Basic All + All",
+        "question": "Statements:\n1. All pens are books.\n2. All books are bags.\nConclusions:\nI. All pens are bags.\nII. Some bags are pens.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Venn: Pens ⊂ Books ⊂ Bags. So every pen is a bag (I true) and therefore some bags are pens (II true).",
+        "hinglishSolution": "Diagram: Pens andar, Books beech mein, Bags sabse bahar. So saare Pens Bags ke andar hain (I TRUE) aur kuch Bags mein Pens hain (II TRUE).",
+        "trick": "All A are B → Some B are A hamesha TRUE hota hai!"
+      },
+      {
+        "id": "r-syl1-02",
+        "type": "mcq",
+        "topic": "All + No",
+        "question": "Statements:\n1. All dogs are animals.\n2. No animal is a robot.\nConclusions:\nI. No dog is a robot.\nII. Some robots are dogs.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "Dogs ⊂ Animals and Animals ∩ Robots = ∅. Hence Dogs ∩ Robots = ∅, so I is true and II is false.",
+        "hinglishSolution": "Saare Dogs Animals ke andar hain, aur Animals ka Robot se bilkul rishta nahi (No). Toh Dogs ka bhi Robot se koi rishta nahi! I TRUE, II FALSE.",
+        "trick": "All + No = No (agar inner circle ke baahar 'No' laga ho, toh inner se bhi 'No' hi hoga)."
+      },
+      {
+        "id": "r-syl1-03",
+        "type": "mcq",
+        "topic": "Some + Some (No Definite Link)",
+        "question": "Statements:\n1. Some cars are buses.\n2. Some buses are trains.\nConclusions:\nI. Some cars are trains.\nII. No car is a train.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "No definite relationship links Cars and Trains, so neither holds alone. However, 'Some' and 'No' form a complementary pair → Either I or II follows.",
+        "hinglishSolution": "Cars aur Trains ke beech koi pakka link nahi diya — dono individually FALSE hain. PAR ye ek complementary pair hai (Some + No, same subjects), isliye Either I or II follows!",
+        "trick": "Either–Or ki 3 rules: (1) Dono individually FALSE, (2) Same subject-predicate, (3) Pair: Some+No ya Some+Some not."
+      },
+      {
+        "id": "r-syl1-04",
+        "type": "mcq",
+        "topic": "Some + All",
+        "question": "Statements:\n1. Some apples are mangoes.\n2. All mangoes are fruits.\nConclusions:\nI. Some apples are fruits.\nII. All apples are fruits.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "The apples that are mangoes must also be fruits (I true). Remaining apples need not be fruits (II false).",
+        "hinglishSolution": "Jo apples mangoes ke andar hain, wo fruits bhi zaroor honge (I TRUE). Baaki apples ke baare mein kuch nahi kaha (II FALSE).",
+        "trick": "Some + All = Some! (All kabhi guaranteed nahi hota.)"
+      },
+      {
+        "id": "r-syl1-05",
+        "type": "mcq",
+        "topic": "No + Some",
+        "question": "Statements:\n1. No phone is a laptop.\n2. Some laptops are tablets.\nConclusions:\nI. Some tablets are not phones.\nII. No tablet is a phone.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "The tablets that are laptops cannot be phones (I true). Remaining tablets might be phones (II false).",
+        "hinglishSolution": "Jo tablets laptops ke circle mein hain, wo kabhi phone nahi ho sakte → Some tablets are not phones (I TRUE). Baaki tablets phone ho bhi sakte hain → II FALSE.",
+        "trick": "Some A are B + No B is C → ALWAYS 'Some A are NOT C'!"
+      },
+      {
+        "id": "r-syl1-06",
+        "type": "mcq",
+        "topic": "Possibility Case",
+        "question": "Statements:\n1. Some cats are rats.\n2. No rat is a bat.\nConclusions:\nI. Some cats being bats is a possibility.\nII. All cats being bats is a possibility.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "The part of cats outside rats can be bats (I true). The part of cats inside rats cannot be bats, so all cats cannot be bats (II false).",
+        "hinglishSolution": "Cats ka jo hissa rats mein nahi hai, wo bat ho sakta hai (I TRUE). Par jo cats rats hain, wo kabhi bat nahi ho sakte — isliye ALL cats bats kabhi nahi ho sakte (II FALSE)!",
+        "trick": "Possibility mein check karo: koi negative rule violate ho raha hai kya? Agar nahi, toh possibility TRUE hai."
+      },
+      {
+        "id": "r-syl1-07",
+        "type": "mcq",
+        "topic": "Only a Few (Modern TCS Pattern)",
+        "question": "Statements:\n1. Only a few doctors are singers.\n2. All singers are poets.\nConclusions:\nI. Some doctors are poets.\nII. Some doctors are not singers.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "'Only a few' means BOTH 'Some are' AND 'Some are NOT'. Thus II is directly true. Since those singer-doctors are poets, I is also true.",
+        "hinglishSolution": "'Only a few A are B' ka matlab 2 cheezein hoti hain: 'Some A are B' + 'Some A are NOT B'. Isliye II seedha TRUE hai. Aur jo doctors singers hain wo poets bhi hain → I bhi TRUE!",
+        "trick": "Only a few = Some + Some Not! Ye TCS NQT mein bahut repeat hota hai."
+      },
+      {
+        "id": "r-syl1-08",
+        "type": "mcq",
+        "topic": "All + Some (Reverse False)",
+        "question": "Statements:\n1. All chairs are tables.\n2. Some tables are desks.\nConclusions:\nI. Some chairs are desks.\nII. All tables are chairs.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 3,
+        "solution": "Desks may overlap only with non-chair tables (I false). All A are B never implies All B are A (II false).",
+        "hinglishSolution": "Desks sirf tables ke baahar wale hisse se overlap kar sakte hain → I FALSE. Aur 'All chairs are tables' se 'All tables are chairs' kabhi nahi banta → II FALSE.",
+        "trick": "Do positive statements mein agar middle term 'table' dono jagah SOME (50) ho, toh extreme terms mein koi definite relation nahi banta!"
+      },
+      {
+        "id": "r-syl1-09",
+        "type": "mcq",
+        "topic": "Three Statements Chain",
+        "question": "Statements:\n1. All roses are flowers.\n2. All flowers are plants.\n3. No plant is a rock.\nConclusions:\nI. No rose is a rock.\nII. Some plants are roses.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Roses ⊂ Flowers ⊂ Plants, and Plants ∩ Rocks = ∅. Hence no rose is a rock (I true) and some plants are roses (II true).",
+        "hinglishSolution": "Roses ⊂ Flowers ⊂ Plants, aur Plants aur Rocks bilkul alag hain. So No rose is a rock (I TRUE) aur Some plants are roses (II TRUE).",
+        "trick": "Concentric circles draw karo — 2 seconds mein saare conclusions clear!"
+      },
+      {
+        "id": "r-syl1-10",
+        "type": "mcq",
+        "topic": "All + Some Not",
+        "question": "Statements:\n1. All keys are locks.\n2. All doors are locks.\nConclusions:\nI. Some keys are doors.\nII. No key is a door.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Keys and Doors both lie inside Locks but may or may not overlap. Neither holds alone, and Some + No form a complementary pair → Either I or II follows.",
+        "hinglishSolution": "Keys aur Doors dono Locks ke andar hain, par aapas mein overlap karein ya na karein — fix nahi! Dono individually FALSE, par 'Some + No' complementary pair hai → Either I or II follows.",
+        "trick": "Same rule: A aur B dono C ke andar hon aur aapas mein link na ho → Some A are B + No A is B = Either-Or!"
+      }
+    ]
+  }
+}

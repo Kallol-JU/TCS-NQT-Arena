@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-critical-01",
+  "title": "Critical Reasoning — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Critical Reasoning",
+  "chapterOrder": 8,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 126–128), TUF.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-cr1-01",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'Please switch off your mobile phones during the seminar.' — Notice at the auditorium entrance.\nAssumptions:\nI. People attending the seminar carry mobile phones.\nII. Mobile phones can disturb the seminar.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 2,
+        "solution": "The notice makes sense only if attendees may carry phones (I) and ringing/usage disturbs the session (II). Both are implicit.",
+        "hinglishSolution": "Ye notice tabhi lagaya gaya hai jab: (I) log phone laate hain, aur (II) phone seminar disturb karta hai. Dono assumptions implicit hain!",
+        "trick": "Negation Test: Assumption ko 'NOT' karke dekho — agar statement meaningless ho jaye, toh woh implicit hai!"
+      },
+      {
+        "id": "r-cr1-02",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'The company launched a free trial for its new cloud software to attract small businesses.'\nAssumptions:\nI. Small businesses may try software more willingly if there is no upfront cost.\nII. All small businesses will immediately buy the paid plan.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "Lowering risk via a free trial assumes businesses are likelier to try it (I). 'All' and 'immediately' are extreme and unassumed (II false).",
+        "hinglishSolution": "Free trial dene ka reason yahi hai ki log bina risk ke try karein (I TRUE). Par 'ALL' small businesses 'immediately' kharid lenge — yeh extreme hai (II FALSE)!",
+        "trick": "Extreme words (ALL, ONLY, IMMEDIATELY, NEVER, DEFINITELY) wale assumptions lagbhag hamesha FALSE hote hain."
+      },
+      {
+        "id": "r-cr1-03",
+        "type": "mcq",
+        "topic": "Statement & Argument",
+        "question": "Statement: Should plastic bags be completely banned?\nArguments:\nI. Yes, they cause severe environmental pollution and clog drainage systems.\nII. No, plastic bags are convenient and cheap for shoppers.",
+        "options": [
+          "Only I is strong",
+          "Only II is strong",
+          "Both I and II are strong",
+          "Neither is strong"
+        ],
+        "correctIndex": 0,
+        "solution": "Environmental harm and drainage clogging represent a major, well-supported public issue (strong). Minor convenience alone does not outweigh severe ecological harm (weak in comparison).",
+        "hinglishSolution": "Argument I bada aur factual reason deta hai (pollution + drainage block = Strong!). Sirf 'convenient hai' bolna bade harm ke saamne weak argument hai.",
+        "trick": "Strong argument = factual, major impact, practical. Weak argument = trivial, emotional, ya comparison bina logic ke."
+      },
+      {
+        "id": "r-cr1-04",
+        "type": "mcq",
+        "topic": "Statement & Conclusion",
+        "question": "Statement: All employees who completed the certification received a bonus. Rohan received a bonus.\nConclusions:\nI. Rohan completed the certification.\nII. Only certified employees received bonuses.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 3,
+        "solution": "The statement says certified → bonus, NOT bonus → certified. Rohan could have received a bonus for another reason (e.g. performance).",
+        "hinglishSolution": "TCS ka classic trap! 'All certified got bonus' ka matlab ye nahi ki 'ONLY certified got bonus'. Rohan ko performance bonus bhi mil sakta hai! Dono FALSE.",
+        "trick": "A → B kabhi bhi B → A imply nahi karta! (Only 'not B → not A' valid hota hai.)"
+      },
+      {
+        "id": "r-cr1-05",
+        "type": "mcq",
+        "topic": "Course of Action",
+        "question": "Statement: A sudden increase in cyber-phishing emails has led to several employees sharing their passwords.\nCourses of Action:\nI. Conduct mandatory phishing-awareness training and enforce 2FA.\nII. Shut down the company email system permanently.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "Training + 2FA is practical and directly addresses the problem (I). Shutting down email permanently is extreme and impractical (II).",
+        "hinglishSolution": "Problem hai phishing emails. Solution I (training + 2FA) practical aur targeted hai. Solution II (email permanently band kar dena) bilkul extreme aur impractical hai!",
+        "trick": "Course of Action mein extreme steps (ban everything, fire everyone, shut down permanently) hamesha reject karo."
+      },
+      {
+        "id": "r-cr1-06",
+        "type": "mcq",
+        "topic": "Cause & Effect",
+        "question": "Statement I: The local river overflowed after three days of torrential rain.\nStatement II: Several low-lying roads in the town were flooded and closed to traffic.",
+        "options": [
+          "I is cause, II is effect",
+          "II is cause, I is effect",
+          "Both are independent causes",
+          "Both are effects of independent causes"
+        ],
+        "correctIndex": 0,
+        "solution": "River overflowing due to heavy rain directly caused flooding and road closures in low-lying areas.",
+        "hinglishSolution": "Nadi overflow hui (Statement I = Cause), jiski wajah se sadak pe paani bhar gaya aur road band karni padi (Statement II = Effect).",
+        "trick": "Logical order test: 'Because I, therefore II' natural lag raha hai → I Cause, II Effect!"
+      },
+      {
+        "id": "r-cr1-07",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'To reduce traffic congestion, the city plans to double metro train frequency during peak hours.'\nAssumptions:\nI. More frequent metro trains will encourage commuters to use public transport.\nII. Private cars will be banned from the city.",
+        "options": [
+          "Only I is implicit",
+          "Only II is implicit",
+          "Both I and II are implicit",
+          "Neither is implicit"
+        ],
+        "correctIndex": 0,
+        "solution": "Increasing metro frequency assumes commuters will shift to metro (I). Banning private cars is neither stated nor required (II).",
+        "hinglishSolution": "Metro frequency badhane ka maqsad yahi hai ki log metro use karein (I implicit). Private cars ban karne ki koi baat nahi hui (II FALSE).",
+        "trick": "Wahi assumption maano jo statement ke direct purpose ko support kare — extra policies imagine mat karo."
+      },
+      {
+        "id": "r-cr1-08",
+        "type": "mcq",
+        "topic": "Statement & Inference",
+        "question": "Statement: Every year, over 70% of campus placements in the CS department come from software product and IT services firms.\nInference: Core hardware firms account for less than 30% of CS placements each year.",
+        "options": [
+          "Definitely true",
+          "Probably true",
+          "Probably false",
+          "Definitely false"
+        ],
+        "correctIndex": 0,
+        "solution": "If >70% come from software/IT firms, all remaining categories combined (including core hardware) must be <30%.",
+        "hinglishSolution": "Total = 100%. Software + IT > 70% → bache hue SAARE sectors mila ke < 30% hi honge! So Definitely True.",
+        "trick": "Math-based inference sabse safe hote hain — 100% − 70% = 30%!"
+      },
+      {
+        "id": "r-cr1-09",
+        "type": "mcq",
+        "topic": "Statement & Conclusion",
+        "question": "Statement: Most students who practiced daily mock tests scored above 80%.\nConclusions:\nI. Daily mock tests improve the likelihood of scoring above 80%.\nII. Everyone who scores above 80% practiced daily.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "'Most' supports likelihood/correlation (I). 'Everyone' is an invalid universal reversal (II).",
+        "hinglishSolution": "Statement 'MOST' bolta hai → probability/likelihood wali conclusion I TRUE hai. 'EVERYONE' reverse claim II galat hai!",
+        "trick": "Conclusion ki strength kabhi statement ki strength se zyada nahi ho sakti ('Most' → 'Everyone' = FALSE)."
+      },
+      {
+        "id": "r-cr1-10",
+        "type": "mcq",
+        "topic": "Cause & Effect",
+        "question": "Statement I: Sales of umbrellas increased sharply across the city this week.\nStatement II: Sales of raincoats also doubled during the same week.",
+        "options": [
+          "I is cause, II is effect",
+          "II is cause, I is effect",
+          "Both are effects of a common cause",
+          "Both are independent causes"
+        ],
+        "correctIndex": 2,
+        "solution": "Umbrellas don't cause raincoat sales; both rise together due to a common cause (heavy monsoon/rain).",
+        "hinglishSolution": "Chhate bikne se raincoat nahi bikte, aur raincoat bikne se chhate nahi! Dono ka ek common cause hai = Baarish (Monsoon)!",
+        "trick": "Jab 2 events ek hi time pe same trend dikhayein aur ek doosre ko cause na karein → Common Cause!"
+      }
+    ]
+  }
+}

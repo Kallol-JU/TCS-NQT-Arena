@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-direction-02",
+  "title": "Direction Sense — Mock 2",
+  "sectionKey": "reasoning",
+  "chapter": "Direction Sense",
+  "chapterOrder": 4,
+  "mockNumber": 2,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (1–2 Qs), Tcs_prime_2027.pdf (pp. 109–111), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-dir2-01",
+        "type": "mcq",
+        "topic": "Shortest Distance (8, 15, 17)",
+        "question": "A drone flies 8 km West, then turns right and flies 15 km North. What is the straight-line distance from launch?",
+        "options": [
+          "16 km",
+          "17 km",
+          "19 km",
+          "23 km"
+        ],
+        "correctIndex": 1,
+        "solution": "Distance = √(8² + 15²) = √(64 + 225) = √289 = 17 km.",
+        "hinglishSolution": "8 km West aur 15 km North. Distance = √(8² + 15²) = √(64+225) = √289 = 17 km.",
+        "trick": "(8, 15, 17) triplet yaad rakho!"
+      },
+      {
+        "id": "r-dir2-02",
+        "type": "mcq",
+        "topic": "Net North-East Displacement",
+        "question": "Meena walks 12 m East, then 16 m North, then 3 m West, then 4 m South. How far is she from her starting point?",
+        "options": [
+          "12 m",
+          "15 m",
+          "18 m",
+          "21 m"
+        ],
+        "correctIndex": 1,
+        "solution": "Net East = 12−3 = 9 m. Net North = 16−4 = 12 m. Distance = √(9² + 12²) = √(81+144) = √225 = 15 m.",
+        "hinglishSolution": "East-West: 12−3 = 9 m East. North-South: 16−4 = 12 m North. Distance = √(9²+12²) = √225 = 15 m.",
+        "trick": "(9, 12, 15) = (3, 4, 5) × 3!"
+      },
+      {
+        "id": "r-dir2-03",
+        "type": "mcq",
+        "topic": "Clockwise Turn Chain",
+        "question": "Facing East, Ravi turns 90° clockwise, then 270° anticlockwise, then 45° clockwise. Which direction is he facing now?",
+        "options": [
+          "North-East",
+          "North-West",
+          "South-East",
+          "West"
+        ],
+        "correctIndex": 1,
+        "solution": "Start East (90°). Net turn = +90° − 270° + 45° = −135°. Final angle = 90° − 135° = −45° ≡ 315°, which is North-West.",
+        "hinglishSolution": "Start East (90°). CW (+) aur ACW (−): +90 − 270 + 45 = −135°. 90° − 135° = −45° ≡ 315° → North-West!",
+        "trick": "Negative angle aaye toh bas +360° add kar do: −45° + 360° = 315° (NW)."
+      },
+      {
+        "id": "r-dir2-04",
+        "type": "mcq",
+        "topic": "Opposite Turns Cancel",
+        "question": "Starting from her office, Tina walks 20 m West, turns left, walks 15 m, turns left, walks 20 m, and turns right to walk 5 m. How far is she from her office?",
+        "options": [
+          "10 m",
+          "15 m",
+          "20 m",
+          "25 m"
+        ],
+        "correctIndex": 2,
+        "solution": "Path: (0,0) → (−20,0) → (−20,−15) → (0,−15) → (0,−20). She is 20 m South of her office.",
+        "hinglishSolution": "Coordinates track karo: W=20 → (−20,0). Left turn (South) 15 → (−20,−15). Left turn (East) 20 → (0,−15). Right turn (South) 5 → (0,−20). Total distance = 20 m South.",
+        "trick": "Left from West = South, Left from South = East, Right from East = South!"
+      },
+      {
+        "id": "r-dir2-05",
+        "type": "mcq",
+        "topic": "Shadow at Noon",
+        "question": "At 12:00 noon directly under the sun, Arjun stands facing North. Where does his shadow fall?",
+        "options": [
+          "To his left",
+          "To his right",
+          "Behind him",
+          "No shadow (directly beneath)"
+        ],
+        "correctIndex": 3,
+        "solution": "At solar noon (sun directly overhead), no directional shadow falls to any side.",
+        "hinglishSolution": "Classic TCS trick question! Noon (12:00 PM) mein Suraj bilkul sar ke upar hota hai — isliye shadow kisi direction mein nahi padti (No shadow / directly beneath).",
+        "trick": "Morning = West, Evening = East, Noon = NO directional shadow!"
+      },
+      {
+        "id": "r-dir2-06",
+        "type": "mcq",
+        "topic": "Left-Right Count Shortcut",
+        "question": "A cyclist starts facing South, takes 3 right turns and 1 left turn. Which direction is he facing now?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "3R − 1L = 2R = 180° opposite of South = North.",
+        "hinglishSolution": "3 Right − 1 Left = 2 Right = 180° turn (exact opposite)! South ka opposite = North.",
+        "trick": "2 Right = 2 Left = EXACT OPPOSITE. 4 Right = 4 Left = SAME direction."
+      },
+      {
+        "id": "r-dir2-07",
+        "type": "mcq",
+        "topic": "Direction Between Two Points",
+        "question": "Point X is 10 m North of Y. Point Z is 10 m East of X. In which direction is Y with respect to Z?",
+        "options": [
+          "North-East",
+          "North-West",
+          "South-West",
+          "South-East"
+        ],
+        "correctIndex": 2,
+        "solution": "Y=(0,0), X=(0,10), Z=(10,10). From Z to Y: Δx = −10 (West), Δy = −10 (South) → South-West.",
+        "hinglishSolution": "Y=(0,0), X=(0,10), Z=(10,10). Z pe khade hokar Y ko dekho: neeche (South) aur left (West) → South-West.",
+        "trick": "Coordinate subtraction: Y − Z = (−10, −10) → (−, −) = South-West!"
+      },
+      {
+        "id": "r-dir2-08",
+        "type": "mcq",
+        "topic": "Return Trip Heading",
+        "question": "A bus drives 14 km North, then 8 km East, then 14 km South. Which direction must it drive to return directly to the starting point?",
+        "options": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "correctIndex": 1,
+        "solution": "Net position is 8 km East of start. To return directly, it must drive 8 km West.",
+        "hinglishSolution": "North 14 aur South 14 cancel! Bus abhi start se 8 km East pe hai, toh wapas start pe aane ke liye West ki taraf chalna padega.",
+        "trick": "Return direction = net displacement direction ka ulta (East → West)."
+      },
+      {
+        "id": "r-dir2-09",
+        "type": "mcq",
+        "topic": "Clockwise Clock Hands",
+        "question": "At 3:00 PM, if the minute hand points North, which direction does the hour hand point?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 2,
+        "solution": "At 3:00 PM, minute hand is at 12 (North) and hour hand is at 3 (90° clockwise from 12 = East).",
+        "hinglishSolution": "3:00 PM pe minute hand 12 pe (North) aur hour hand 3 pe hota hai — 12 se 90° clockwise = East!",
+        "trick": "12 = North, 3 = East, 6 = South, 9 = West."
+      },
+      {
+        "id": "r-dir2-10",
+        "type": "mcq",
+        "topic": "Backtrack with 3 Turns",
+        "question": "Dev walked a distance, turned right, turned right again, and finally turned left. He is now moving South. Which direction was he originally walking?",
+        "options": [
+          "North",
+          "East",
+          "West",
+          "South"
+        ],
+        "correctIndex": 1,
+        "solution": "Net forward turn = 2R − 1L = 1R (+90° CW). Reversing 1R gives 1L (−90° ACW) from South = East!",
+        "hinglishSolution": "Forward turns: R + R + L = 1 Right (90° CW). Starting direction nikalne ke liye ULTA (1 Left) ghoomo: South se 1 Left = East!",
+        "trick": "Start nikalne ke liye net turn ko reverse karo: final direction se ULTA ghoom jao!"
+      }
+    ]
+  }
+}

@@ -1,78 +1,18 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useGet, mcq, role, roleClass, BANDS, TOTAL_MCQ, TOTAL_DURATION_MIN, NAMES } from '../lib';
+import { useGet, BANDS, TOTAL_MCQ, TOTAL_DURATION_MIN } from '../lib';
 
 const TABS = [
   { key: 'full_mock', label: 'Full Mock', desc: 'Complete TCS NQT mock tests in the updated exam pattern.' },
   { key: 'aptitude', label: 'Aptitude', desc: 'Chapter-wise Numerical Ability mock tests (2–3 mocks per chapter based on weightage).' },
   { key: 'verbal', label: 'Verbal', desc: 'Chapter-wise Verbal Ability mock tests (2–3 mocks per chapter based on weightage).' },
-  { key: 'reasoning', label: 'Reasoning', desc: 'Chapter-wise Reasoning Ability mock tests (2–3 mocks per chapter based on weightage).' },
+  { key: 'reasoning', label: 'Reasoning', desc: 'Chapter-wise Foundation Reasoning mock tests with Hinglish solutions & shortcut tricks.' },
+  { key: 'advanced_qr', label: 'Advanced Q&R', desc: 'Part B Advanced Quantitative & Reasoning chapter-wise mock tests (Digital / Prime level).' },
   { key: 'coding', label: 'Coding', desc: 'Chapter-wise Coding practice mocks (2–3 mocks per chapter based on weightage).' },
 ];
 
-function AttemptsTable({ attempts, isSectional, sectionKey }) {
-  if (!attempts?.length) return null;
-  return (
-    <div className="overflow-x-auto border-t border-slate-100">
-      <table className="w-full text-left text-sm">
-        <thead className="bg-slate-50/80 text-xs font-medium text-slate-500">
-          <tr>
-            <th className="px-5 py-2.5">User</th>
-            <th className="px-4 py-2.5">Attempt</th>
-            <th className="px-4 py-2.5">Date</th>
-            <th className="px-4 py-2.5">Score</th>
-            {!isSectional && <th className="px-4 py-2.5">Role</th>}
-            <th className="px-5 py-2.5 text-right">Action</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y divide-slate-100">
-          {attempts.map((a, i) => {
-            const r = !isSectional && a.scores ? role(a.scores) : null;
-            const sectionalScore = a.scores && sectionKey ? a.scores[sectionKey] : null;
-            return (
-              <tr key={i} className="hover:bg-slate-50/60">
-                <td className="px-5 py-2.5 font-medium text-slate-800">{a.username}</td>
-                <td className="px-4 py-2.5 text-slate-600 tabular-nums">#{a.attemptNumber}</td>
-                <td className="px-4 py-2.5 text-xs text-slate-500 tabular-nums">
-                  {new Date(a.completedAt ?? a.startedAt).toLocaleString()}
-                </td>
-                <td className="px-4 py-2.5 text-slate-700 tabular-nums">
-                  {a.scores ? (
-                    isSectional ? (
-                      `${NAMES[sectionKey] || sectionKey}: ${sectionalScore ?? 0}`
-                    ) : (
-                      `MCQ ${mcq(a.scores)}/${TOTAL_MCQ} · Code ${a.scores.coding}/2`
-                    )
-                  ) : (
-                    <span className="text-amber-700">In progress</span>
-                  )}
-                </td>
-                {!isSectional && (
-                  <td className="px-4 py-2.5">
-                    {r ? <span className={`badge ${roleClass(r)}`}>{r}</span> : <span className="text-xs text-slate-400">—</span>}
-                  </td>
-                )}
-                <td className="px-5 py-2.5 text-right">
-                  {a.mine && a.scores && (
-                    <Link
-                      className="text-xs font-medium text-blue-700 hover:text-blue-800 hover:underline"
-                      to={`/result/${a.attemptId}`}
-                    >
-                      Review →
-                    </Link>
-                  )}
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
 function MockCard({ m }) {
-  const active = m.attempts.find(a => a.mine && a.status === 'active');
+  const active = (m.attempts || []).find(a => a.mine && a.status === 'active');
   const durMin = m.sectionConfig ? Math.round(m.sectionConfig.seconds / 60) : TOTAL_DURATION_MIN;
   const itemCount = m.sectionConfig ? m.sectionConfig.count : null;
 
@@ -90,13 +30,10 @@ function MockCard({ m }) {
           </div>
           <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
             {m.isSectional ? (
-              <span>{itemCount} items · {durMin} min</span>
+              <span>{itemCount} items · {durMin} min · Unlimited attempts</span>
             ) : (
-              !m.isSmokeTest && <span>{TOTAL_MCQ} MCQ + 8 Recall + 1 Email + 2 Coding · {TOTAL_DURATION_MIN} min</span>
+              !m.isSmokeTest && <span>{TOTAL_MCQ} MCQ + 8 Recall + 1 Email + 2 Coding · {TOTAL_DURATION_MIN} min · Unlimited attempts</span>
             )}
-            <span className="tabular-nums">
-              {m.max == null ? `Attempts: ${m.used} (Unlimited)` : `Attempts: ${m.used}/${m.max} (${m.remaining} left)`}
-            </span>
           </div>
         </div>
 
@@ -104,22 +41,12 @@ function MockCard({ m }) {
           <Link className="btn primary" to={`/exam/${active.attemptId}`}>
             Resume Test
           </Link>
-        ) : m.max == null || m.remaining > 0 ? (
-          <Link className="btn primary" to={`/instructions/${m.id}`}>
-            Start Attempt {m.used + 1}
-          </Link>
         ) : (
-          <span className="badge bg-slate-100 text-slate-500 ring-slate-500/20">
-            Max attempts used
-          </span>
+          <Link className="btn primary" to={`/instructions/${m.id}`}>
+            Start Test
+          </Link>
         )}
       </div>
-
-      <AttemptsTable
-        attempts={m.attempts}
-        isSectional={m.isSectional}
-        sectionKey={m.sectionConfig?.key}
-      />
     </section>
   );
 }
@@ -139,7 +66,6 @@ export default function Dashboard() {
   const activeTab = TABS.find(t => t.key === tab) || TABS[0];
   const fullMocks = data.full_mock || [];
   const realFullMocks = fullMocks.filter(m => !m.isSmokeTest);
-  const fullCompleted = realFullMocks.filter(m => m.attempts.some(a => a.mine && a.scores)).length;
 
   const chapters = tab === 'full_mock' ? [] : (data[tab] || []);
   const chapterMockCount = chapters.reduce((n, ch) => n + ch.mocks.length, 0);
@@ -159,14 +85,14 @@ export default function Dashboard() {
         <div className="flex items-center gap-3 text-xs font-medium text-slate-600">
           <span className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 shadow-xs tabular-nums">
             {activeTab.key === 'full_mock'
-              ? `${fullCompleted}/${realFullMocks.length} full mocks attempted`
+              ? `${realFullMocks.length} full ${realFullMocks.length === 1 ? 'mock' : 'mocks'} available`
               : `${chapters.length} chapters · ${chapterMockCount} tests`}
           </span>
         </div>
       </div>
 
-      {/* 5-Section Switcher */}
-      <div className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs sm:grid-cols-5">
+      {/* 6-Section Switcher */}
+      <div className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs sm:grid-cols-6">
         {TABS.map(t => {
           const isActive = tab === t.key;
           const count = t.key === 'full_mock'

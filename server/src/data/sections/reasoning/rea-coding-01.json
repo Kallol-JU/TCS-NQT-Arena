@@ -1,0 +1,176 @@
+{
+  "id": "reasoning-coding-01",
+  "title": "Coding–Decoding & Alphabets — Mock 1",
+  "sectionKey": "reasoning",
+  "chapter": "Coding–Decoding & Alphabets",
+  "chapterOrder": 1,
+  "mockNumber": 1,
+  "durationSec": 900,
+  "perItemTimed": false,
+  "calculatorEnabled": false,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus (4–5 Qs), Tcs_prime_2027.pdf (pp. 106–108), PrepInsta.",
+  "sections": {
+    "reasoning": [
+      {
+        "id": "r-cd1-01",
+        "type": "mcq",
+        "topic": "Letter Shift (+2)",
+        "question": "In a certain code language, 'SYSTEM' is written as 'UAUVGO'. How will 'CODING' be written in that code?",
+        "options": [
+          "DPEJOH",
+          "EQFKPI",
+          "FRGLQJ",
+          "AMBGLE"
+        ],
+        "correctIndex": 1,
+        "solution": "Each letter shifts forward by +2 positions: C→E, O→Q, D→F, I→K, N→P, G→I, giving EQFKPI.",
+        "hinglishSolution": "Pehle word dekho: SYSTEM → UAUVGO. Har letter +2 aage badha hai (S+2=U, Y+2=A, S+2=U, T+2=V, E+2=G, M+2=O). Same rule CODING pe lagao: C→E, O→Q, D→F, I→K, N→P, G→I = EQFKPI.",
+        "trick": "EJOTY (5-10-15-20-25) yaad rakho! Pehle 2 letters aur last letter check karke options eliminate kar lo — time bachega."
+      },
+      {
+        "id": "r-cd1-02",
+        "type": "mcq",
+        "topic": "Reverse + Shift (+2)",
+        "question": "If 'CLOUD' is coded as 'FWQNE', how is 'PLANT' coded in the same language?",
+        "options": [
+          "VPCNR",
+          "RNCPV",
+          "VPCMQ",
+          "UOBMQ"
+        ],
+        "correctIndex": 0,
+        "solution": "Reverse the word first (CLOUD → DUOLC), then shift each letter +2 (DUOLC → FWQNE). For PLANT: reverse → TNALP, shift +2 → VPCNR.",
+        "hinglishSolution": "Seedha comparison mein pattern nahi mil raha? Reverse karke dekho! CLOUD ka ulta = DUOLC. Ab har letter mein +2 karo: D→F, U→W, O→Q, L→N, C→E = FWQNE. Ab PLANT ka ulta = TNALP → +2 karo = VPCNR.",
+        "trick": "Jab first letter aur code ka first letter bilkul alag lag raha ho, toh word ko ULTA (reverse) karke compare karna 1st trick hai."
+      },
+      {
+        "id": "r-cd1-03",
+        "type": "mcq",
+        "topic": "Opposite Letter Pair",
+        "question": "In a code language, 'MANGO' is written as 'NZMTL'. What is the code for 'TIGER'?",
+        "options": [
+          "GRTUI",
+          "HSTVI",
+          "GRTVI",
+          "FQSVI"
+        ],
+        "correctIndex": 2,
+        "solution": "Each letter is replaced by its opposite letter (sum of positions = 27): M↔N, A↔Z, N↔M, G↔T, O↔L. Thus TIGER → GRTVI.",
+        "hinglishSolution": "Har letter ko uske opposite letter (sum = 27) se replace kiya gaya hai: A↔Z, B↔Y, M↔N. MANGO: M(13)→N(14), A(1)→Z(26), N(14)→M(13), G(7)→T(20), O(15)→L(12). Same TIGER pe: T→G, I→R, G→T, E→V, R→I = GRTVI.",
+        "trick": "Opposite pairs trick: AZ (A-Z), BY (By), CX (Six), DW (Dew), EV (Evening), FU (Full), GT (GT Road), HS (High School), IR (Indian Railway), JQ (Jungle Queen), KP (Kanpur), LO (Love), MN (Man)."
+      },
+      {
+        "id": "r-cd1-04",
+        "type": "mcq",
+        "topic": "Alternating Shift (+1, -1)",
+        "question": "If 'APPLE' is coded as 'BOQKF', how will 'WATER' be coded?",
+        "options": [
+          "XBUFS",
+          "XZUDS",
+          "VBSFQ",
+          "XZUFS"
+        ],
+        "correctIndex": 1,
+        "solution": "Letters shift alternately by +1 and -1: A(+1)=B, P(-1)=O, P(+1)=Q, L(-1)=K, E(+1)=F. For WATER: W(+1)=X, A(-1)=Z, T(+1)=U, E(-1)=D, R(+1)=Q → XZUDS.",
+        "hinglishSolution": "Pattern hai alternating +1, -1! APPLE mein: A+1=B, P-1=O, P+1=Q, L-1=K, E+1=F. Same rule WATER pe: W+1=X, A-1=Z (cyclic), T+1=U, E-1=D, R+1=Q. Final code: XZUDS.",
+        "trick": "Agar letters kabhi aage aur kabhi peeche ja rahe hon, toh alternating (+1, -1) ya (+2, -2) pattern turant check karo. Remember A - 1 = Z!"
+      },
+      {
+        "id": "r-cd1-05",
+        "type": "mcq",
+        "topic": "Number Coding (Position Sum)",
+        "question": "In a certain code, CAT = 24 and DOG = 26. What will READ be coded as?",
+        "options": [
+          "26",
+          "28",
+          "30",
+          "32"
+        ],
+        "correctIndex": 1,
+        "solution": "Sum of alphabetical positions (A=1..Z=26): C+A+T = 3+1+20 = 24; D+O+G = 4+15+7 = 26. So READ = 18+5+1+4 = 28.",
+        "hinglishSolution": "Har letter ki normal alphabet position jodi gayi hai: CAT = 3+1+20 = 24, DOG = 4+15+7 = 26. Ab READ = R(18) + E(5) + A(1) + D(4) = 28.",
+        "trick": "Number chhota ho (20–80 range) toh sidha letter positions ka SUM nikalo. EJOTY se 5 seconds mein count ho jata hai."
+      },
+      {
+        "id": "r-cd1-06",
+        "type": "mcq",
+        "topic": "Reverse Position Sum",
+        "question": "If Z = 1, Y = 2, ..., A = 26, and GO = 32, what is the code for SHE?",
+        "options": [
+          "45",
+          "47",
+          "49",
+          "51"
+        ],
+        "correctIndex": 2,
+        "solution": "Reverse position = 27 − normal position. GO = (27−7)+(27−15) = 20+12 = 32. SHE = (27−19)+(27−8)+(27−5) = 8+19+22 = 49.",
+        "hinglishSolution": "Yahan ulta numbering hai (Z=1 se A=26). Shortcut: reverse position = 27 − normal position. GO = 20+12 = 32. SHE ke liye: S(27-19=8) + H(27-8=19) + E(27-5=22) = 49.",
+        "trick": "Reverse sum ka formula: (27 × number of letters) − normal sum! SHE: 27×3 − (19+8+5) = 81 − 32 = 49. Super fast!"
+      },
+      {
+        "id": "r-cd1-07",
+        "type": "mcq",
+        "topic": "Chinese Coding (Common Words)",
+        "question": "In a code language:\n'sky is blue' = 'pa ka la'\n'blue water cold' = 'la ma na'\n'cold sky bright' = 'na pa sa'\nWhat is the code for 'bright'?",
+        "options": [
+          "pa",
+          "la",
+          "na",
+          "sa"
+        ],
+        "correctIndex": 3,
+        "solution": "Comparing 1 & 2: 'blue' = 'la'. Comparing 1 & 3: 'sky' = 'pa'. Comparing 2 & 3: 'cold' = 'na'. The remaining word in line 3 is 'bright' = 'sa'.",
+        "hinglishSolution": "Do-do lines compare karo: Line 1 & 2 mein common word 'blue' → common code 'la'. Line 1 & 3 mein 'sky' → 'pa'. Line 2 & 3 mein 'cold' → 'na'. Ab Line 3 mein sirf 'bright' bacha aur code mein sirf 'sa' bacha!",
+        "trick": "Chinese coding mein sabse pehle woh word pakdo jo 2 sentences mein common ho, uske baad elimination se target word 5 seconds mein nikal jayega."
+      },
+      {
+        "id": "r-cd1-08",
+        "type": "mcq",
+        "topic": "Progressive Shift (+1,+2,+3,+4)",
+        "question": "In a code language, 'CODE' is written as 'DQGI'. How is 'JAVA' written in that code?",
+        "options": [
+          "KBXB",
+          "KCYE",
+          "LCYE",
+          "KCYD"
+        ],
+        "correctIndex": 1,
+        "solution": "Position shifts increase by 1 for each letter: C(+1)=D, O(+2)=Q, D(+3)=G, E(+4)=I. For JAVA: J(+1)=K, A(+2)=C, V(+3)=Y, A(+4)=E → KCYE.",
+        "hinglishSolution": "Har next letter mein shift +1 badh raha hai: CODE mein C+1=D, O+2=Q, D+3=G, E+4=I. Same rule JAVA pe: J+1=K, A+2=C, V+3=Y, A+4=E = KCYE.",
+        "trick": "Gap check karke sequence likho (+1, +2, +3, +4). Sirf pehle aur aakhri letter ka gap match kar lo, aksar wahi se option pakda jata hai."
+      },
+      {
+        "id": "r-cd1-09",
+        "type": "mcq",
+        "topic": "Substitution Coding",
+        "question": "If 'red' is called 'blue', 'blue' is called 'green', 'green' is called 'yellow', and 'yellow' is called 'black', what is the colour of clear sky?",
+        "options": [
+          "Blue",
+          "Green",
+          "Yellow",
+          "Red"
+        ],
+        "correctIndex": 1,
+        "solution": "A clear sky is normally 'blue'. In the given code, 'blue' is called 'green', so the answer is Green.",
+        "hinglishSolution": "Pehle real-world answer socho: clear sky ka colour kya hota hai? 'Blue'. Ab question mein dekho 'blue' ko kya bola gaya hai? 'blue is called green'. Isliye sahi answer = Green!",
+        "trick": "'is called' wale questions mein kabhi chain follow mat karo — sirf 1 step aage dekho! Real answer = Blue → Blue is called Green."
+      },
+      {
+        "id": "r-cd1-10",
+        "type": "mcq",
+        "topic": "Letter Position Product",
+        "question": "If BE = 10 and CF = 18, what is DG equal to?",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "32"
+        ],
+        "correctIndex": 2,
+        "solution": "Positions are multiplied: B(2)×E(5) = 10, C(3)×F(6) = 18. Therefore D(4)×G(7) = 28.",
+        "hinglishSolution": "Yahan letter positions ko multiply kiya gaya hai: B=2, E=5 → 2×5 = 10. C=3, F=6 → 3×6 = 18. So D=4, G=7 → 4×7 = 28.",
+        "trick": "Do-letter word se 2-digit number (10, 18, 28) bane toh '+' se pehle '×' check karo."
+      }
+    ]
+  }
+}
