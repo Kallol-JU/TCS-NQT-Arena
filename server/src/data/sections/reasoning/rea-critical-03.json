@@ -5,7 +5,7 @@
   "chapter": "Critical Reasoning",
   "chapterOrder": 8,
   "mockNumber": 3,
-  "durationSec": 780,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "IndiaBIX Logical Reasoning — Course of Action & Logical Problems.",
@@ -170,6 +170,86 @@
         "solution": "From the first two statements: Lily > Mara > Gail. Hence Gail cannot run faster than Lily → False.",
         "hinglishSolution": "Order banao: Lily > Mara > Gail. 3rd statement ulta bol raha hai (Gail > Lily) → False!",
         "trick": "Inequality chain (L > M > G) mein sabse chhota kabhi sabse bade se bada nahi ho sakta."
+      },
+      {
+        "id": "r-crt3-11",
+        "type": "mcq",
+        "topic": "Paradox Resolution",
+        "question": "A store lowered its prices by 20%, yet total profit fell even though units sold increased by 20%. Why?",
+        "options": [
+          "Cost remained fixed so profit margin per unit shrank disproportionately",
+          "Customers stopped buying",
+          "Prices actually rose",
+          "Revenue doubled"
+        ],
+        "correctIndex": 0,
+        "solution": "Suppose CP=80, SP=100 (profit=20). After 20% cut, SP=80 (profit=0!). Even with +20% volume, profit drops.",
+        "hinglishSolution": "SP 100→80 aur CP 80 hi raha to per-unit profit 20 se 0 ho jaayega! Isliye volume badhne pe bhi profit gir gaya.",
+        "trick": "Margin × Volume = Profit! Margin crash ho to volume nahi bacha sakta."
+      },
+      {
+        "id": "r-crt3-12",
+        "type": "mcq",
+        "topic": "Necessary Assumption",
+        "question": "Statement: 'To reduce traffic, we should expand the metro network.' Necessary assumption:",
+        "options": [
+          "Metros are free",
+          "Some drivers will switch to metro if expanded",
+          "Cars will be banned",
+          "Traffic only happens on Sundays"
+        ],
+        "correctIndex": 1,
+        "solution": "Expanding metro reduces traffic only if commuters switch from roads to metro.",
+        "hinglishSolution": "Traffic tabhi kam hoga jab kuch drivers road chhodkar metro lenge!",
+        "trick": "Negation test: agar koi switch nahi karega, to plan fail ho jaayega → assumption confirmed!"
+      },
+      {
+        "id": "r-crt3-13",
+        "type": "mcq",
+        "topic": "Strengthen Argument",
+        "question": "Claim: 'Remote work improves employee productivity.' Which strengthens it?",
+        "options": [
+          "Office rent is expensive",
+          "A 1-year study showed 18% more tasks completed per hour remotely",
+          "Some workers own pets",
+          "Commutes happen in mornings"
+        ],
+        "correctIndex": 1,
+        "solution": "Hard quantitative evidence of higher output directly strengthens the claim.",
+        "hinglishSolution": "18% zyada task completion = direct data proof → Strengthens!",
+        "trick": "Empirical stats/study results = strongest strengthener!"
+      },
+      {
+        "id": "r-crt3-14",
+        "type": "mcq",
+        "topic": "Weaken Argument",
+        "question": "Claim: 'Eating chocolate causes high exam scores because top students eat more chocolate.' Which weakens it?",
+        "options": [
+          "Chocolate tastes sweet",
+          "Wealthier students afford both tutoring and more chocolate (confounding variable)",
+          "Exams happen in winter",
+          "Dark chocolate is bitter"
+        ],
+        "correctIndex": 1,
+        "solution": "Exposing a third confounding variable (wealth/tutoring) breaks the false causation.",
+        "hinglishSolution": "Correlation ≠ Causation! Third factor (wealth/tutoring) explain karta hai dono ko → Weakens!",
+        "trick": "Confounding variable / reverse causation = best weakener!"
+      },
+      {
+        "id": "r-crt3-15",
+        "type": "mcq",
+        "topic": "Evaluating Conclusion",
+        "question": "Statement: 'Most software bugs are found during integration testing.' Conclusion: 'Unit testing is useless.'",
+        "options": [
+          "Valid",
+          "Invalid (fallacy)",
+          "Definitely true",
+          "Follows partially"
+        ],
+        "correctIndex": 1,
+        "solution": "Integration finding most bugs does NOT prove unit testing catches none or is useless.",
+        "hinglishSolution": "Integration mein zyada bugs milte hain iska matlab ye nahi ki unit testing useless hai → Invalid!",
+        "trick": "Watch out for unjustified jumps from 'most' to 'useless/all'."
       }
     ]
   }

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-tw-02",
+  "title": "Time & Work + Pipes & Cisterns — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Time & Work + Pipes & Cisterns",
+  "chapterOrder": 5,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Pipes & Cisterns + Time & Work (Primary), Syllabus Module 5, Tcs_prime_2027.pdf.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-tw2-01",
+        "type": "mcq",
+        "topic": "Pipes with Outlet (IndiaBIX)",
+        "question": "Pipes A and B can fill a tank in 5 and 6 hours respectively. Pipe C can empty it in 12 hours. If all three are opened together, the tank will be filled in:",
+        "options": [
+          "1 13/17 hrs",
+          "2 8/11 hrs",
+          "3 9/17 hrs",
+          "4 1/2 hrs"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM = 60. A=+12, B=+10, C=−5. Net = +17/hr. Time = 60/17 = 3 9/17 hrs.",
+        "hinglishSolution": "LCM = 60. A=+12, B=+10, C=−5 (outlet minus!). Net = +17/hr. Time = 60÷17 = 3 9/17 hrs!",
+        "trick": "Outlet pipe ko hamesha NEGATIVE efficiency lo!"
+      },
+      {
+        "id": "a-tw2-02",
+        "type": "mcq",
+        "topic": "Leak Problem (IndiaBIX)",
+        "question": "A pump can fill a tank with water in 2 hours. Because of a leak, it took 2 1/3 hours to fill the tank. The leak can drain all the water in:",
+        "options": [
+          "4 1/3 hrs",
+          "7 hrs",
+          "8 hrs",
+          "14 hrs"
+        ],
+        "correctIndex": 3,
+        "solution": "2 1/3 = 7/3 hrs. Leak rate = 1/2 − 3/7 = 1/14. So leak empties in 14 hours.",
+        "hinglishSolution": "Pump = 1/2, (Pump − Leak) = 3/7. Leak = 1/2 − 3/7 = 1/14 → 14 hours!",
+        "trick": "Shortcut: (a × b) / (b − a) = (2 × 7/3) / (1/3) = 14!"
+      },
+      {
+        "id": "a-tw2-03",
+        "type": "mcq",
+        "topic": "Pipe Turned Off (IndiaBIX)",
+        "question": "Two pipes A and B can fill a cistern in 37 1/2 min and 45 min respectively. Both are opened. The cistern will be filled in just half an hour if B is turned off after:",
+        "options": [
+          "5 min",
+          "9 min",
+          "10 min",
+          "15 min"
+        ],
+        "correctIndex": 1,
+        "solution": "A runs full 30 min: 30 / 37.5 = 4/5 of tank. Remaining 1/5 is filled by B in (1/5)×45 = 9 minutes.",
+        "hinglishSolution": "A pure 30 min chala: 30 ÷ 37.5 = 4/5 tank A ne bhar diya! Bacha 1/5 tank B ne bhara → 45 ÷ 5 = 9 minutes!",
+        "trick": "Jo pipe end tak chala, pehle uska kaam ghata do — ek line ka answer!"
+      },
+      {
+        "id": "a-tw2-04",
+        "type": "mcq",
+        "topic": "Speed Ratio Pipes (IndiaBIX)",
+        "question": "One pipe can fill a tank three times as fast as another pipe. If together they fill it in 36 minutes, the slower pipe alone will fill it in:",
+        "options": [
+          "81 min",
+          "108 min",
+          "144 min",
+          "192 min"
+        ],
+        "correctIndex": 2,
+        "solution": "Efficiency ratio 3:1 → Combined = 4 units. Total work = 4 × 36 = 144 units. Slower (1 unit/min) = 144 min.",
+        "hinglishSolution": "Fast = 3, Slow = 1 → Total rate = 4. Work = 4 × 36 = 144. Slow pipe = 144 ÷ 1 = 144 min!",
+        "trick": "Work = Combined Efficiency × Combined Time!"
+      },
+      {
+        "id": "a-tw2-05",
+        "type": "mcq",
+        "topic": "Similar Taps (IndiaBIX)",
+        "question": "A tap can fill a tank in 6 hours. After half the tank is filled, three more similar taps are opened. Total time taken to fill the tank is:",
+        "options": [
+          "3 hrs 15 min",
+          "3 hrs 45 min",
+          "4 hrs",
+          "4 hrs 15 min"
+        ],
+        "correctIndex": 1,
+        "solution": "First half by 1 tap = 3 hrs. Remaining half by 4 taps = 3/4 hr = 45 min. Total = 3 hrs 45 min.",
+        "hinglishSolution": "Aadha tank 1 tap se = 3 hrs. Baaki aadha 4 taps se = 3 hrs ÷ 4 = 45 min. Total = 3 hrs 45 min!",
+        "trick": "1 tap = 3 hrs, 4 taps = 4× fast = 45 min!"
+      },
+      {
+        "id": "a-tw2-06",
+        "type": "mcq",
+        "topic": "Alternate Pipes (IndiaBIX)",
+        "question": "Three taps A, B and C can fill a tank in 12, 15, and 20 hours respectively. If A is open all the time and B and C are open for one hour each alternately, the tank will be full in:",
+        "options": [
+          "6 hrs",
+          "6 2/3 hrs",
+          "7 hrs",
+          "7 1/2 hrs"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM = 60. A=5, B=4, C=3. Hr1(A+B)=9, Hr2(A+C)=8 → 17 units/2 hrs. In 6 hrs: 3×17 = 51. Remaining 9 filled by (A+B) in 1 hr. Total = 7 hrs.",
+        "hinglishSolution": "LCM = 60. A=5, B=4, C=3. 2 hr cycle: (5+4)+(5+3) = 17 units. 6 hr mein = 51. Bacha 9 → 7th hr mein (A+B) bhar denge. Total = 7 hrs!",
+        "trick": "Cycle tab tak repeat karo jab tak remaining ek turn se kam na ho jaaye!"
+      },
+      {
+        "id": "a-tw2-07",
+        "type": "mcq",
+        "topic": "Closed Mid-Way (IndiaBIX)",
+        "question": "Three pipes A, B and C can fill a tank in 6 hours. After working together for 2 hours, C is closed and A and B fill the remaining part in 7 hours. Hours taken by C alone:",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "correctIndex": 2,
+        "solution": "2 hrs = 1/3 filled. Remaining 2/3 by A+B in 7 hrs → A+B rate = 2/21. C rate = 1/6 − 2/21 = 1/14 → 14 hrs.",
+        "hinglishSolution": "2/6 = 1/3 bhar gaya. Bacha 2/3 (A+B ne 7 hr mein bhara) → A+B full in 10.5 hrs. C = 1/6 − 1/10.5 = 1/14 → 14 hrs!",
+        "trick": "Remaining work = 1 − 2/6 = 2/3."
+      },
+      {
+        "id": "a-tw2-08",
+        "type": "mcq",
+        "topic": "Chain Rule (MDH)",
+        "question": "If 12 men working 8 hours a day can finish a work in 15 days, how many days will 16 men working 10 hours a day take?",
+        "options": [
+          "8 days",
+          "9 days",
+          "10 days",
+          "12 days"
+        ],
+        "correctIndex": 1,
+        "solution": "M₁D₁H₁ = M₂D₂H₂ → 12 × 15 × 8 = 16 × D₂ × 10 → D₂ = 1440 / 160 = 9 days.",
+        "hinglishSolution": "Formula: M₁ × D₁ × H₁ = M₂ × D₂ × H₂. 12×15×8 = 16×D₂×10 → D₂ = 9 days!",
+        "trick": "MDH / W = constant — Chain rule ka ram-baan!"
+      },
+      {
+        "id": "a-tw2-09",
+        "type": "mcq",
+        "topic": "Half-Time Filling (IndiaBIX)",
+        "question": "A tanker can be filled by pipes A and B in 60 min and 40 min respectively. How many minutes will it take if B is used for half the time and A and B together for the other half?",
+        "options": [
+          "15 min",
+          "20 min",
+          "27.5 min",
+          "30 min"
+        ],
+        "correctIndex": 3,
+        "solution": "LCM = 120. A=2, B=3. Avg rate = (B + A+B)/2 = (3 + 5)/2 = 4 units/min. Time = 120 / 4 = 30 min.",
+        "hinglishSolution": "LCM = 120. A=2, B=3. Aadha time B (3), aadha time A+B (5) → Average rate = (3+5)÷2 = 4/min. Time = 120÷4 = 30 min!",
+        "trick": "Equal time split ho to seedha average efficiency lo!"
+      },
+      {
+        "id": "a-tw2-10",
+        "type": "mcq",
+        "topic": "Machines Timing (IndiaBIX)",
+        "question": "Machines P, Q, and R can print a batch in 8, 10, and 12 hours respectively. All start at 9:00 AM, P stops at 11:00 AM, and Q & R finish. Approximately when does printing finish?",
+        "options": [
+          "11:30 AM",
+          "12:00 noon",
+          "12:30 PM",
+          "1:00 PM"
+        ],
+        "correctIndex": 3,
+        "solution": "LCM = 120. P=15, Q=12, R=10. In 2 hrs (9–11 AM): 37×2 = 74 done. Remaining 46 by Q+R (22/hr) ≈ 2.09 hrs → ~1:00 PM.",
+        "hinglishSolution": "LCM = 120. P=15, Q=12, R=10. 2 ghante (9–11 AM) mein 74 done. Bacha 46 ÷ (12+10=22) ≈ 2 hrs → 11 AM + 2 hrs = 1:00 PM!",
+        "trick": "Approx time pooche to round cleanly: 46/22 ≈ 2 hrs!"
+      },
+      {
+        "id": "a-tw2-11",
+        "type": "mcq",
+        "topic": "Two Inlet Pipes",
+        "question": "Pipe A fills a tank in 20 min and Pipe B in 30 min. Opened together, they fill it in:",
+        "options": [
+          "10 min",
+          "12 min",
+          "15 min",
+          "18 min"
+        ],
+        "correctIndex": 1,
+        "solution": "(20×30)/(20+30) = 600/50 = 12 min.",
+        "hinglishSolution": "LCM=60: A=3, B=2 → 60÷5 = 12 min!",
+        "trick": "ab/(a+b)!"
+      },
+      {
+        "id": "a-tw2-12",
+        "type": "mcq",
+        "topic": "Inlet + Outlet",
+        "question": "A pipe fills a tank in 6 hrs and an outlet empties it in 12 hrs. Together, time to fill:",
+        "options": [
+          "8 hrs",
+          "10 hrs",
+          "12 hrs",
+          "18 hrs"
+        ],
+        "correctIndex": 2,
+        "solution": "Net = 1/6 − 1/12 = 1/12 → 12 hrs.",
+        "hinglishSolution": "LCM=12: +2 −1 = +1/hr → 12 hrs!",
+        "trick": "ab/(b−a) = 72/6 = 12!"
+      },
+      {
+        "id": "a-tw2-13",
+        "type": "mcq",
+        "topic": "MDH Food Provisions",
+        "question": "A fort has food for 40 men for 30 days. After 10 days, 10 men leave. How many MORE days will the remaining food last?",
+        "options": [
+          "24 days",
+          "26 2/3 days",
+          "30 days",
+          "32 days"
+        ],
+        "correctIndex": 1,
+        "solution": "Food left = 40×20 = 800 man-days. Remaining men = 30. Days = 800/30 = 26 2/3 days.",
+        "hinglishSolution": "40×20 = 30×D → D = 80/3 = 26 2/3 days!",
+        "trick": "Remaining man-days ÷ new headcount!"
+      },
+      {
+        "id": "a-tw2-14",
+        "type": "mcq",
+        "topic": "Double Efficiency",
+        "question": "A is twice as efficient as B. Together they finish a job in 14 days. How long does A alone take?",
+        "options": [
+          "18 days",
+          "21 days",
+          "28 days",
+          "42 days"
+        ],
+        "correctIndex": 1,
+        "solution": "Total eff = 2+1 = 3. Work = 3×14 = 42. A (2/day) = 21 days.",
+        "hinglishSolution": "Total = 3×14 = 42 units. A = 42÷2 = 21 days!",
+        "trick": "A = (1 + 1/2)×14 = 21!"
+      },
+      {
+        "id": "a-tw2-15",
+        "type": "mcq",
+        "topic": "Half Tank Fill",
+        "question": "A pipe fills a tank in 8 hours. Two identical pipes together will fill HALF the tank in:",
+        "options": [
+          "1 hr",
+          "2 hrs",
+          "3 hrs",
+          "4 hrs"
+        ],
+        "correctIndex": 1,
+        "solution": "2 pipes full tank = 4 hrs → half tank = 2 hrs.",
+        "hinglishSolution": "2 pipes → 4 hr full → 2 hr half!",
+        "trick": "Simple scaling!"
+      }
+    ]
+  }
+}

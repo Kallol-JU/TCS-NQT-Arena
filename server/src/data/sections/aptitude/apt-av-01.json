@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-av-01",
+  "title": "Averages — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Averages",
+  "chapterOrder": 9,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Average (Primary), TCS NQT PYQs, Syllabus Module 9 (1–2 Qs).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-av1-01",
+        "type": "mcq",
+        "topic": "Cricket Run Rate (IndiaBIX)",
+        "question": "In the first 10 overs of a cricket game, the run rate was only 3.2. What should be the run rate in the remaining 40 overs to reach the target of 282 runs?",
+        "options": [
+          "6.25",
+          "6.5",
+          "6.75",
+          "7.0"
+        ],
+        "correctIndex": 0,
+        "solution": "Runs scored = 10×3.2 = 32. Remaining = 282−32 = 250. Required run rate = 250 / 40 = 6.25.",
+        "hinglishSolution": "10 overs mein = 32 runs. Baaki chahiye = 282 − 32 = 250 runs (40 overs mein) → 250 ÷ 40 = 6.25!",
+        "trick": "25/4 = 6.25!"
+      },
+      {
+        "id": "a-av1-02",
+        "type": "mcq",
+        "topic": "Weighted Family Age (IndiaBIX)",
+        "question": "A family consists of 2 grandparents (avg 67), 2 parents (avg 35), and 3 grandchildren (avg 6). What is the average age of the family?",
+        "options": [
+          "28 4/7 yrs",
+          "31 5/7 yrs",
+          "32 1/7 yrs",
+          "33 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = 134 + 70 + 18 = 222. Members = 7. Average = 222/7 = 31 5/7 years.",
+        "hinglishSolution": "Total age = (67×2) + (35×2) + (6×3) = 222. Total log = 7. Avg = 222 ÷ 7 = 31 5/7 yrs!",
+        "trick": "Average ka average mat lo — Total ÷ Count karo!"
+      },
+      {
+        "id": "a-av1-03",
+        "type": "mcq",
+        "topic": "Missing Sale (IndiaBIX)",
+        "question": "A grocer has sales of Rs. 6435, Rs. 6927, Rs. 6855, Rs. 7230, and Rs. 6562 for 5 months. What sale is needed in the 6th month to get an average of Rs. 6,500?",
+        "options": [
+          "Rs. 4,991",
+          "Rs. 5,991",
+          "Rs. 6,001",
+          "Rs. 6,991"
+        ],
+        "correctIndex": 0,
+        "solution": "Target sum = 6×6500 = 39,000. 5-month sum = 34,009. Needed = 39,000 − 34,009 = Rs. 4,991.",
+        "hinglishSolution": "Deviation trick (6500 se): −65 + 427 + 355 + 730 + 62 = +1509 extra! So 6th month = 6500 − 1509 = Rs. 4,991!",
+        "trick": "Bade numbers mein deviation method 5× faster hai!"
+      },
+      {
+        "id": "a-av1-04",
+        "type": "mcq",
+        "topic": "Positive Count (IndiaBIX)",
+        "question": "The average of 20 numbers is zero. Of them, at the most, how many may be greater than zero?",
+        "options": [
+          "0",
+          "1",
+          "10",
+          "19"
+        ],
+        "correctIndex": 3,
+        "solution": "Sum = 0. If 19 numbers are positive (sum = a), the 20th number can be −a. So at most 19 can be positive.",
+        "hinglishSolution": "Sum 0 rakhna hai → 19 numbers positive ho sakte hain (total = +a), 20th akela −a hoga!",
+        "trick": "IndiaBIX logical average classic: n − 1!"
+      },
+      {
+        "id": "a-av1-05",
+        "type": "mcq",
+        "topic": "Weight Replacement (IndiaBIX)",
+        "question": "The average weight of 8 persons increases by 2.5 kg when a new person replaces one weighing 65 kg. What is the weight of the new person?",
+        "options": [
+          "76 kg",
+          "76.5 kg",
+          "85 kg",
+          "88 kg"
+        ],
+        "correctIndex": 2,
+        "solution": "Total increase = 8 × 2.5 = 20 kg. New weight = 65 + 20 = 85 kg.",
+        "hinglishSolution": "8 logon ka 2.5 kg badha → total increase = 20 kg. Naya banda = 65 + 20 = 85 kg!",
+        "trick": "New = Old + (n × avg change)!"
+      },
+      {
+        "id": "a-av1-06",
+        "type": "mcq",
+        "topic": "TCS NQT 2019 PYQ",
+        "question": "A student scored an average of 78 marks in 4 tests. What score must he achieve on the 5th test to raise his average to 80?",
+        "options": [
+          "84",
+          "86",
+          "88",
+          "90"
+        ],
+        "correctIndex": 2,
+        "solution": "Target sum = 5×80 = 400. Current sum = 4×78 = 312. Needed = 400 − 312 = 88.",
+        "hinglishSolution": "Har test ka +2 badhana hai → 4×2 = +8 extra chahiye → 80 + 8 = 88!",
+        "trick": "Needed = NewAvg + (OldN × increase) = 80 + 8 = 88!"
+      },
+      {
+        "id": "a-av1-07",
+        "type": "mcq",
+        "topic": "Batsman Average",
+        "question": "A batsman makes a score of 87 runs in the 17th inning and thus increases his average by 3. Find his average after the 17th inning.",
+        "options": [
+          "36",
+          "39",
+          "42",
+          "45"
+        ],
+        "correctIndex": 1,
+        "solution": "Let old avg = x. 16x + 87 = 17(x+3) → x = 36. New avg = 39.",
+        "hinglishSolution": "Shortcut: 16 innings mein +3 dena pada (=48 extra). To naya avg = 87 − 48 = 39!",
+        "trick": "New Avg = Score − (n − 1) × jump = 87 − 48 = 39!"
+      },
+      {
+        "id": "a-av1-08",
+        "type": "mcq",
+        "topic": "Misread Observation",
+        "question": "While finding the average of 20 students' marks, one mark was wrongly read as 40 instead of 80. How much will the true average exceed the wrong average?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "Difference = 80 − 40 = 40. Change in average = 40 / 20 = +2.",
+        "hinglishSolution": "Galti = +40. 20 students mein baant do → 40 ÷ 20 = +2!",
+        "trick": "Avg change = (True − Wrong) / n!"
+      },
+      {
+        "id": "a-av1-09",
+        "type": "mcq",
+        "topic": "Consecutive Odd Numbers",
+        "question": "The average of 5 consecutive odd numbers is 27. What is the largest number?",
+        "options": [
+          "29",
+          "31",
+          "33",
+          "35"
+        ],
+        "correctIndex": 1,
+        "solution": "Average = middle (3rd) number = 27. Numbers: 23, 25, 27, 29, 31. Largest = 31.",
+        "hinglishSolution": "Middle number = 27. 2 odd steps aage jao: 29, 31!",
+        "trick": "Consecutive odd/even mein average hamesha beech wala number hota hai!"
+      },
+      {
+        "id": "a-av1-10",
+        "type": "mcq",
+        "topic": "Consecutive Even",
+        "question": "The average of 6 consecutive even numbers is 25. What is the smallest number?",
+        "options": [
+          "18",
+          "20",
+          "22",
+          "24"
+        ],
+        "correctIndex": 1,
+        "solution": "Middle pair averages 25 → 24 and 26. Full list: 20, 22, 24, 26, 28, 30. Smallest = 20.",
+        "hinglishSolution": "25 beech mein → 24, 26. 2 steps peeche: 22, 20!",
+        "trick": "Even count → avg is midpoint of middle pair!"
+      },
+      {
+        "id": "a-av1-11",
+        "type": "mcq",
+        "topic": "Multiply Each",
+        "question": "The average of 10 numbers is 14. If each number is multiplied by 3, the new average is:",
+        "options": [
+          "17",
+          "28",
+          "42",
+          "56"
+        ],
+        "correctIndex": 2,
+        "solution": "14 × 3 = 42.",
+        "hinglishSolution": "Har number ×3 → avg bhi ×3: 14×3 = 42!",
+        "trick": "Scaling applies directly to mean!"
+      },
+      {
+        "id": "a-av1-12",
+        "type": "mcq",
+        "topic": "First n Natural",
+        "question": "What is the average of the first 50 natural numbers?",
+        "options": [
+          "24.5",
+          "25",
+          "25.5",
+          "26"
+        ],
+        "correctIndex": 2,
+        "solution": "(1 + 50) / 2 = 25.5.",
+        "hinglishSolution": "(n+1)/2 = 51/2 = 25.5!",
+        "trick": "(First + Last) / 2."
+      },
+      {
+        "id": "a-av1-13",
+        "type": "mcq",
+        "topic": "First 5 Primes",
+        "question": "Find the average of the first 5 prime numbers.",
+        "options": [
+          "5.2",
+          "5.4",
+          "5.6",
+          "5.8"
+        ],
+        "correctIndex": 2,
+        "solution": "(2 + 3 + 5 + 7 + 11) / 5 = 28 / 5 = 5.6.",
+        "hinglishSolution": "Primes: 2, 3, 5, 7, 11 (1 prime nahi hai!). Sum = 28 ÷ 5 = 5.6!",
+        "trick": "Trap: 1 is NOT prime, 2 IS prime!"
+      },
+      {
+        "id": "a-av1-14",
+        "type": "mcq",
+        "topic": "Teacher Joins",
+        "question": "Average age of 24 students is 15. When teacher joins, avg becomes 16. Teacher's age is:",
+        "options": [
+          "38",
+          "39",
+          "40",
+          "41"
+        ],
+        "correctIndex": 2,
+        "solution": "16 + 24×1 = 40.",
+        "hinglishSolution": "Naya banda sabko +1 de gaya (24×1) + khud 16 = 40!",
+        "trick": "New = NewAvg + OldN×jump!"
+      },
+      {
+        "id": "a-av1-15",
+        "type": "mcq",
+        "topic": "Temperature",
+        "question": "Mon–Wed avg temp = 30°C, Tue–Thu avg = 32°C. If Thu = 36°C, find Mon.",
+        "options": [
+          "28°C",
+          "30°C",
+          "32°C",
+          "34°C"
+        ],
+        "correctIndex": 1,
+        "solution": "Thu − Mon = 3×(32−30) = 6 → Mon = 36 − 6 = 30°C.",
+        "hinglishSolution": "Diff = 3×2 = 6°C. Mon = 36 − 6 = 30°C!",
+        "trick": "Sliding window trick!"
+      }
+    ]
+  }
+}

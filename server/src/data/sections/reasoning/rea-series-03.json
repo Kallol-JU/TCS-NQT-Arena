@@ -5,7 +5,7 @@
   "chapter": "Number, Letter & Alphanumeric Series",
   "chapterOrder": 2,
   "mockNumber": 3,
-  "durationSec": 720,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "IndiaBIX Logical Reasoning — Number Series (indiabix.com/logical-reasoning/number-series/).",
@@ -170,6 +170,86 @@
         "solution": "Differences double each step: +1, +2, +4, +8. Next difference is +16. 17 + 16 = 33.",
         "hinglishSolution": "Gap check karo: 3−2=1, 5−3=2, 9−5=4, 17−9=8. Gap double ho raha hai! Next gap 16 → 17+16 = 33.",
         "trick": "Alternative rule: (×2 − 1) har baar: 2×2−1=3, 3×2−1=5, 5×2−1=9, 9×2−1=17, 17×2−1=33."
+      },
+      {
+        "id": "r-ser3-11",
+        "type": "mcq",
+        "topic": "Wrong Number Series",
+        "question": "Find the WRONG number in the series: 2, 4, 8, 16, 30, 64",
+        "options": [
+          "4",
+          "8",
+          "30",
+          "64"
+        ],
+        "correctIndex": 2,
+        "solution": "Powers of 2: 2, 4, 8, 16, 32, 64. 30 should be 32.",
+        "hinglishSolution": "Har term double hona chahiye: 16×2 = 32 (30 galat hai!).",
+        "trick": "Check ratios in doubling series."
+      },
+      {
+        "id": "r-ser3-12",
+        "type": "mcq",
+        "topic": "Alphanumeric Series",
+        "question": "Find the next term: A1, C4, E9, G16, ?",
+        "options": [
+          "I25",
+          "H25",
+          "I20",
+          "J25"
+        ],
+        "correctIndex": 0,
+        "solution": "Letters +2: A, C, E, G, I. Numbers: 1², 2², 3², 4², 5² = 25 → I25.",
+        "hinglishSolution": "Letter +2 → I. Number square → 5² = 25 → I25!",
+        "trick": "Letter aur Number alag-alag track karo!"
+      },
+      {
+        "id": "r-ser3-13",
+        "type": "mcq",
+        "topic": "Cube Series",
+        "question": "Find the missing term: 1, 8, 27, 64, 125, ?",
+        "options": [
+          "196",
+          "216",
+          "225",
+          "343"
+        ],
+        "correctIndex": 1,
+        "solution": "1³, 2³, 3³, 4³, 5³, 6³ = 216.",
+        "hinglishSolution": "Consecutive cubes → 6³ = 216!",
+        "trick": "Cubes 1–15 rat lo."
+      },
+      {
+        "id": "r-ser3-14",
+        "type": "mcq",
+        "topic": "Repeating Letter Block",
+        "question": "Complete the continuous pattern by choosing the missing letters: ab_a_bba_bb_",
+        "options": [
+          "baaa",
+          "baba",
+          "abba",
+          "bbaa"
+        ],
+        "correctIndex": 0,
+        "solution": "Inserting 'baaa' yields: abba | abba | abba (repeating 4-letter block 'abba').",
+        "hinglishSolution": "12 letters = 3 equal blocks of 4: 'abba | abba | abba' → missing letters = b, a, a, a!",
+        "trick": "Total length count karke equal blocks (3/4/5) mein divide karo!"
+      },
+      {
+        "id": "r-ser3-15",
+        "type": "mcq",
+        "topic": "Decreasing Diffs",
+        "question": "Find the next term: 100, 90, 81, 73, 66, ?",
+        "options": [
+          "58",
+          "59",
+          "60",
+          "61"
+        ],
+        "correctIndex": 2,
+        "solution": "Diffs: −10, −9, −8, −7, −6 → 66 − 6 = 60.",
+        "hinglishSolution": "Diffs: −10, −9, −8, −7, −6 → 66 − 6 = 60!",
+        "trick": "First-level difference check!"
       }
     ]
   }

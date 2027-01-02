@@ -5,7 +5,7 @@
   "chapter": "Direction Sense",
   "chapterOrder": 4,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (1–2 Qs), Tcs_prime_2027.pdf (pp. 109–111), PrepInsta.",
@@ -170,6 +170,86 @@
         "solution": "Net forward turn = 2R − 1L = 1R (+90° CW). Reversing 1R gives 1L (−90° ACW) from South = East!",
         "hinglishSolution": "Forward turns: R + R + L = 1 Right (90° CW). Starting direction nikalne ke liye ULTA (1 Left) ghoomo: South se 1 Left = East!",
         "trick": "Start nikalne ke liye net turn ko reverse karo: final direction se ULTA ghoom jao!"
+      },
+      {
+        "id": "r-dir2-11",
+        "type": "mcq",
+        "topic": "Shortest Distance (9-12-15)",
+        "question": "Maya walks 9 km West, then 12 km North. How far is she from her starting point?",
+        "options": [
+          "15 km",
+          "18 km",
+          "21 km",
+          "13 km"
+        ],
+        "correctIndex": 0,
+        "solution": "√(9² + 12²) = √225 = 15 km.",
+        "hinglishSolution": "(3,4,5)×3 = (9, 12, 15) → 15 km!",
+        "trick": "Scale the 3-4-5 triplet!"
+      },
+      {
+        "id": "r-dir2-12",
+        "type": "mcq",
+        "topic": "Sunset Shadow",
+        "question": "At sunset, Arjun meets Vikram. Arjun's shadow falls exactly to Vikram's right. Which direction is Vikram facing?",
+        "options": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "At sunset, sun is West → shadow falls East. East is to the right when facing North.",
+        "hinglishSolution": "Sunset = shadow East. East right mein tab hoga jab Vikram NORTH face kare!",
+        "trick": "Evening + shadow Right → North!"
+      },
+      {
+        "id": "r-dir2-13",
+        "type": "mcq",
+        "topic": "Net Displacement",
+        "question": "A delivery rider goes 10 km North, 6 km East, 10 km South, and 2 km West. How far and in which direction is he from start?",
+        "options": [
+          "4 km East",
+          "4 km West",
+          "8 km East",
+          "2 km North"
+        ],
+        "correctIndex": 0,
+        "solution": "N/S: 10−10 = 0. E/W: 6E−2W = 4 km East.",
+        "hinglishSolution": "N-S cancel (10−10=0). E-W = 6−2 = 4 km East!",
+        "trick": "Always pair N-S and E-W separately!"
+      },
+      {
+        "id": "r-dir2-14",
+        "type": "mcq",
+        "topic": "Degrees Turn",
+        "question": "Facing North-West, you turn 135° clockwise. Which direction do you face now?",
+        "options": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "correctIndex": 0,
+        "solution": "NW + 45° = N; +90° more = East (total 135° CW).",
+        "hinglishSolution": "NW → (+45°) N → (+90°) East!",
+        "trick": "1 compass step = 45°."
+      },
+      {
+        "id": "r-dir2-15",
+        "type": "mcq",
+        "topic": "Pythagoras (8-15-17)",
+        "question": "A hiker moves 8 km South, then 15 km East. Straight-line distance from start?",
+        "options": [
+          "16 km",
+          "17 km",
+          "19 km",
+          "23 km"
+        ],
+        "correctIndex": 1,
+        "solution": "√(8² + 15²) = √289 = 17 km.",
+        "hinglishSolution": "Triplet (8, 15, 17) → 17 km!",
+        "trick": "17² = 289."
       }
     ]
   }

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-di-01",
+  "title": "Data Interpretation — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Data Interpretation",
+  "chapterOrder": 15,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 10 (2–3 Qs), Tcs_prime_2027.pdf (pp. 85–89).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-di1-01",
+        "type": "mcq",
+        "topic": "Table DI — Growth %",
+        "question": "Revenue (in Rs. Crore):\n\n| Company | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Alpha | 100 | 120 | 150 | 180 |\n| Beta | 80 | 100 | 120 | 160 |\n| Gamma | 60 | 80 | 100 | 140 |\n\nWhat was Alpha's percentage growth from 2023 to 2024?",
+        "options": [
+          "20%",
+          "25%",
+          "30%",
+          "33.3%"
+        ],
+        "correctIndex": 1,
+        "solution": "(150 − 120) / 120 × 100 = 30/120 × 100 = 25%.",
+        "hinglishSolution": "Alpha: 2023 = 120, 2024 = 150. Jump = 30. Growth % = (30÷120)×100 = 25%!",
+        "trick": "Growth % = (New − Old) / Old × 100."
+      },
+      {
+        "id": "a-di1-02",
+        "type": "mcq",
+        "topic": "Table DI — Total",
+        "question": "Revenue (in Rs. Crore):\n\n| Company | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Alpha | 100 | 120 | 150 | 180 |\n| Beta | 80 | 100 | 120 | 160 |\n| Gamma | 60 | 80 | 100 | 140 |\n\nWhat is the combined revenue of all three companies in 2025?",
+        "options": [
+          "440 Cr",
+          "460 Cr",
+          "480 Cr",
+          "500 Cr"
+        ],
+        "correctIndex": 2,
+        "solution": "180 + 160 + 140 = 480 Crore.",
+        "hinglishSolution": "2025 column add karo: 180 + 160 + 140 = 480 Cr!",
+        "trick": "Notice 2022 total = 240, 2025 total = 480 (exact double!)."
+      },
+      {
+        "id": "a-di1-03",
+        "type": "mcq",
+        "topic": "Table DI — Ratio",
+        "question": "Revenue (in Rs. Crore):\n\n| Company | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Alpha | 100 | 120 | 150 | 180 |\n| Beta | 80 | 100 | 120 | 160 |\n| Gamma | 60 | 80 | 100 | 140 |\n\nWhat is the ratio of Alpha's total revenue (2022–2025) to Beta's total revenue (2022–2025)?",
+        "options": [
+          "55 : 46",
+          "5 : 4",
+          "11 : 9",
+          "25 : 23"
+        ],
+        "correctIndex": 0,
+        "solution": "Alpha = 100+120+150+180 = 550. Beta = 80+100+120+160 = 460. Ratio = 55 : 46.",
+        "hinglishSolution": "Alpha sum = 550, Beta sum = 460 → 0 kaat do → 55 : 46!",
+        "trick": "Column/row sums jaldi se side mein note kar lo."
+      },
+      {
+        "id": "a-di1-04",
+        "type": "mcq",
+        "topic": "Table DI — Overall %",
+        "question": "Revenue (in Rs. Crore):\n\n| Company | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Alpha | 100 | 120 | 150 | 180 |\n| Beta | 80 | 100 | 120 | 160 |\n| Gamma | 60 | 80 | 100 | 140 |\n\nBy what percentage did the combined revenue of all three companies grow from 2022 to 2025?",
+        "options": [
+          "75%",
+          "80%",
+          "100%",
+          "120%"
+        ],
+        "correctIndex": 2,
+        "solution": "2022 total = 240; 2025 total = 480. Growth = (240/240)×100 = 100%.",
+        "hinglishSolution": "2022 = 240, 2025 = 480 → double ho gaya = 100% growth!",
+        "trick": "Double = 100% increase!"
+      },
+      {
+        "id": "a-di1-05",
+        "type": "mcq",
+        "topic": "Table DI — Average",
+        "question": "Revenue (in Rs. Crore):\n\n| Company | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|\n| Alpha | 100 | 120 | 150 | 180 |\n| Beta | 80 | 100 | 120 | 160 |\n| Gamma | 60 | 80 | 100 | 140 |\n\nWhat is Gamma's average annual revenue over the 4 years?",
+        "options": [
+          "85 Cr",
+          "90 Cr",
+          "95 Cr",
+          "100 Cr"
+        ],
+        "correctIndex": 2,
+        "solution": "(60 + 80 + 100 + 140) / 4 = 380 / 4 = 95 Crore.",
+        "hinglishSolution": "Gamma total = 380. 4 saal ka avg = 380 ÷ 4 = 95 Cr!",
+        "trick": "380 / 4 = 95."
+      },
+      {
+        "id": "a-di1-06",
+        "type": "mcq",
+        "topic": "Branch DI — Pass %",
+        "question": "Students passing (out of 200 per branch):\n\n| Branch (Total 200) | Passed 2023 | Passed 2024 |\n|---|---|---|\n| CSE | 160 | 180 |\n| ECE | 140 | 150 |\n| ME | 120 | 130 |\n\nWhat is the pass percentage of CSE in 2024?",
+        "options": [
+          "80%",
+          "85%",
+          "90%",
+          "95%"
+        ],
+        "correctIndex": 2,
+        "solution": "(180 / 200) × 100 = 90%.",
+        "hinglishSolution": "200 mein se 180 pass → 180 ÷ 2 = 90%!",
+        "trick": "Base 200 ho to seedha 2 se divide karo!"
+      },
+      {
+        "id": "a-di1-07",
+        "type": "mcq",
+        "topic": "Branch DI — Total Passed",
+        "question": "Students passing (out of 200 per branch):\n\n| Branch (Total 200) | Passed 2023 | Passed 2024 |\n|---|---|---|\n| CSE | 160 | 180 |\n| ECE | 140 | 150 |\n| ME | 120 | 130 |\n\nHow many total students passed across all three branches in 2023?",
+        "options": [
+          "400",
+          "420",
+          "440",
+          "460"
+        ],
+        "correctIndex": 1,
+        "solution": "160 + 140 + 120 = 420.",
+        "hinglishSolution": "160 + 140 + 120 = 420 students!",
+        "trick": "AP sum: 3 × middle (140) = 420!"
+      },
+      {
+        "id": "a-di1-08",
+        "type": "mcq",
+        "topic": "Branch DI — Total Difference",
+        "question": "Students passing (out of 200 per branch):\n\n| Branch (Total 200) | Passed 2023 | Passed 2024 |\n|---|---|---|\n| CSE | 160 | 180 |\n| ECE | 140 | 150 |\n| ME | 120 | 130 |\n\nHow many more students passed in 2024 than in 2023 across all branches?",
+        "options": [
+          "30",
+          "35",
+          "40",
+          "45"
+        ],
+        "correctIndex": 2,
+        "solution": "2024 total = 460; 2023 total = 420. Difference = 40.",
+        "hinglishSolution": "Branch-wise jump jodo: +20 (CSE) + 10 (ECE) + 10 (ME) = +40!",
+        "trick": "Bade totals jodne se fast: seedha differences add karo!"
+      },
+      {
+        "id": "a-di1-09",
+        "type": "mcq",
+        "topic": "Branch DI — Average",
+        "question": "Students passing (out of 200 per branch):\n\n| Branch (Total 200) | Passed 2023 | Passed 2024 |\n|---|---|---|\n| CSE | 160 | 180 |\n| ECE | 140 | 150 |\n| ME | 120 | 130 |\n\nWhat is the average number of CSE students passing per year (2023–2024)?",
+        "options": [
+          "165",
+          "170",
+          "175",
+          "180"
+        ],
+        "correctIndex": 1,
+        "solution": "(160 + 180) / 2 = 170.",
+        "hinglishSolution": "160 aur 180 ka exact beech = 170!",
+        "trick": "Midpoint formula."
+      },
+      {
+        "id": "a-di1-10",
+        "type": "mcq",
+        "topic": "Branch DI — Failed Students",
+        "question": "Students passing (out of 200 per branch):\n\n| Branch (Total 200) | Passed 2023 | Passed 2024 |\n|---|---|---|\n| CSE | 160 | 180 |\n| ECE | 140 | 150 |\n| ME | 120 | 130 |\n\nHow many ME students failed across 2023 and 2024 combined?",
+        "options": [
+          "120",
+          "130",
+          "140",
+          "150"
+        ],
+        "correctIndex": 3,
+        "solution": "Total ME students over 2 yrs = 400. Passed = 120 + 130 = 250. Failed = 400 − 250 = 150.",
+        "hinglishSolution": "2023 fail = 80, 2024 fail = 70. Total failed = 80 + 70 = 150!",
+        "trick": "Total = 400, Passed = 250 → Failed = 150."
+      },
+      {
+        "id": "a-di1-11",
+        "type": "mcq",
+        "topic": "Table DI — Growth Gamma",
+        "question": "Using the revenue table (Gamma: 2022=60, 2023=80, 2024=100, 2025=140), what is Gamma's % growth from 2022 to 2025?",
+        "options": [
+          "100%",
+          "120%",
+          "133.3%",
+          "150%"
+        ],
+        "correctIndex": 2,
+        "solution": "(140−60)/60 × 100 = 80/60 × 100 = 133.3%.",
+        "hinglishSolution": "80 ÷ 60 = 4/3 = 133.3%!",
+        "trick": "4/3 = 133.33%!"
+      },
+      {
+        "id": "a-di1-12",
+        "type": "mcq",
+        "topic": "Table DI — Beta Avg",
+        "question": "Using the revenue table (Beta: 2022=80, 2023=100, 2024=120, 2025=160), what is Beta's average revenue?",
+        "options": [
+          "110 Cr",
+          "115 Cr",
+          "120 Cr",
+          "125 Cr"
+        ],
+        "correctIndex": 1,
+        "solution": "460 / 4 = 115 Cr.",
+        "hinglishSolution": "(80+100+120+160)÷4 = 460÷4 = 115!",
+        "trick": "Quick division!"
+      },
+      {
+        "id": "a-di1-13",
+        "type": "mcq",
+        "topic": "Table DI — Max Jump",
+        "question": "Between 2024 and 2025 (Alpha: 150→180, Beta: 120→160, Gamma: 100→140), which company had the highest % growth?",
+        "options": [
+          "Alpha",
+          "Beta",
+          "Gamma",
+          "Tie (Beta & Gamma)"
+        ],
+        "correctIndex": 2,
+        "solution": "Alpha: 30/150=20%, Beta: 40/120=33.3%, Gamma: 40/100=40%.",
+        "hinglishSolution": "Gamma = +40 on 100 = 40% (highest)!",
+        "trick": "Same absolute jump → smaller base wins %!"
+      },
+      {
+        "id": "a-di1-14",
+        "type": "mcq",
+        "topic": "Branch DI — Pass % 2023",
+        "question": "Using the student table (Total 200 each; 2023 passed: CSE=160, ECE=140, ME=120), what is the overall pass % in 2023?",
+        "options": [
+          "65%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "correctIndex": 1,
+        "solution": "420 / 600 × 100 = 70%.",
+        "hinglishSolution": "420 ÷ 600 = 70%!",
+        "trick": "Total passed ÷ 600!"
+      },
+      {
+        "id": "a-di1-15",
+        "type": "mcq",
+        "topic": "Branch DI — Ratio",
+        "question": "Using the student table (2024 passed: CSE=180, ECE=150, ME=130), ratio of CSE to ECE passed in 2024:",
+        "options": [
+          "5 : 4",
+          "6 : 5",
+          "7 : 6",
+          "9 : 8"
+        ],
+        "correctIndex": 1,
+        "solution": "180 : 150 = 6 : 5.",
+        "hinglishSolution": "30 se kaato: 180:150 = 6:5!",
+        "trick": "Simple ratio!"
+      }
+    ]
+  }
+}

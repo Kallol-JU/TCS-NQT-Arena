@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-ap-02",
+  "title": "Ages & Partnership — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Ages & Partnership",
+  "chapterOrder": 7,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Ages & Partnership, Tcs_prime_2027.pdf (pp. 41–46), TCS NQT PYQs.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-ap2-01",
+        "type": "mcq",
+        "topic": "Working Partner Salary",
+        "question": "A and B invest equally in a business. A is a working partner and receives 10% of the total profit as salary, and the rest is divided equally. If total profit is Rs. 10,000, what is A's total share?",
+        "options": [
+          "Rs. 5,000",
+          "Rs. 5,400",
+          "Rs. 5,500",
+          "Rs. 6,000"
+        ],
+        "correctIndex": 2,
+        "solution": "A's salary = 10% of 10,000 = 1,000. Remaining 9,000 split equally = 4,500 each. A total = Rs. 5,500.",
+        "hinglishSolution": "Salary pehle nikalo: 1,000. Bacha 9,000 → aadha-aadha = 4,500 each. A ka total = 1000 + 4500 = Rs. 5,500!",
+        "trick": "Active partner salary hamesha profit ratio split se PEHLE deduct hoti hai!"
+      },
+      {
+        "id": "a-ap2-02",
+        "type": "mcq",
+        "topic": "Capital Withdrawal",
+        "question": "A and B start a business with Rs. 10,000 each. After 4 months, A withdraws half his capital. Find the ratio of their profits at the end of the year.",
+        "options": [
+          "1 : 2",
+          "2 : 3",
+          "3 : 4",
+          "4 : 5"
+        ],
+        "correctIndex": 1,
+        "solution": "A = 10×4 + 5×8 = 80. B = 10×12 = 120. Ratio = 80 : 120 = 2 : 3.",
+        "hinglishSolution": "A ke 2 phases: 10×4 + 5×8 = 80. B ka 1 phase: 10×12 = 120. Ratio = 80:120 = 2 : 3!",
+        "trick": "Capital badle to har phase ka (Capital × Months) add karo!"
+      },
+      {
+        "id": "a-ap2-03",
+        "type": "mcq",
+        "topic": "Charity in Partnership",
+        "question": "A and B invest in a business in the ratio 3 : 2. If 5% of total profit goes to charity and A's share is Rs. 855, what is the total profit?",
+        "options": [
+          "Rs. 1,425",
+          "Rs. 1,500",
+          "Rs. 1,537",
+          "Rs. 1,576"
+        ],
+        "correctIndex": 1,
+        "solution": "95% profit split 3:2. A gets 3/5 of 95% = 57%. 57% = 855 → 1% = 15 → Total = Rs. 1,500.",
+        "hinglishSolution": "A ka share = (3/5) × 95% = 57%. 57% = 855 → 1% = 15 → 100% = Rs. 1,500!",
+        "trick": "IndiaBIX classic! Direct % nikal kar equate karo."
+      },
+      {
+        "id": "a-ap2-04",
+        "type": "mcq",
+        "topic": "3-Partner Ratio",
+        "question": "A, B, and C invest in the ratio 3 : 4 : 5 for time periods in the ratio 4 : 3 : 2. What is their profit ratio?",
+        "options": [
+          "3 : 4 : 5",
+          "6 : 6 : 5",
+          "12 : 12 : 15",
+          "6 : 4 : 5"
+        ],
+        "correctIndex": 1,
+        "solution": "Profit = Investment × Time = (3×4) : (4×3) : (5×2) = 12 : 12 : 10 = 6 : 6 : 5.",
+        "hinglishSolution": "Seedha multiply karo: 12 : 12 : 10 → 2 kaat do → 6 : 6 : 5!",
+        "trick": "P = I × T | I = P / T | T = P / I."
+      },
+      {
+        "id": "a-ap2-05",
+        "type": "mcq",
+        "topic": "Capital Ratio from P & T",
+        "question": "A, B, and C rented a pasture — their profit ratio is 5 : 7 : 8 for 14, 8, and 7 months respectively. What is the ratio of their investments?",
+        "options": [
+          "20 : 49 : 64",
+          "20 : 45 : 64",
+          "5 : 7 : 8",
+          "10 : 21 : 32"
+        ],
+        "correctIndex": 0,
+        "solution": "Investment = P/T = 5/14 : 7/8 : 8/7. Multiply by LCM(14, 8, 7) = 56 → 20 : 49 : 64.",
+        "hinglishSolution": "I = P ÷ T: 5/14 : 7/8 : 8/7. LCM 56 se multiply karo → 20 : 49 : 64!",
+        "trick": "IndiaBIX Partnership classic!"
+      },
+      {
+        "id": "a-ap2-06",
+        "type": "mcq",
+        "topic": "Ages Constant Diff",
+        "question": "The ratio of the present ages of a father and son is 7 : 2. If the difference between their ages is 25 years, find the father's age.",
+        "options": [
+          "30 years",
+          "35 years",
+          "40 years",
+          "42 years"
+        ],
+        "correctIndex": 1,
+        "solution": "Difference = 7 − 2 = 5 units = 25 → 1 unit = 5 → Father = 7×5 = 35 years.",
+        "hinglishSolution": "Diff = 5 units = 25 → 1 unit = 5 → Father = 7×5 = 35!",
+        "trick": "Do logon ki age ka difference ZINDAGI BHAR same rehta hai!"
+      },
+      {
+        "id": "a-ap2-07",
+        "type": "mcq",
+        "topic": "Past Ages Sum",
+        "question": "The sum of the present ages of a father and his son is 60 years. Six years ago, father's age was five times the age of the son. What is the son's present age?",
+        "options": [
+          "12 years",
+          "14 years",
+          "16 years",
+          "18 years"
+        ],
+        "correctIndex": 1,
+        "solution": "6 yrs ago, sum = 60 − 12 = 48. Ratio 5:1 → 6 units = 48 → Son 6 yrs ago = 8 → Present = 14 years.",
+        "hinglishSolution": "6 saal pehle sum = 60 − 12 = 48. Ratio 5:1 → 6 units = 48 → Son = 8 (6 saal pehle) → aaj = 14 years!",
+        "trick": "Sum ko target year mein shift karo, equations mat banao!"
+      },
+      {
+        "id": "a-ap2-08",
+        "type": "mcq",
+        "topic": "Constant Diff Formula",
+        "question": "A mother is 20 years older than her daughter. After 5 years, the mother will be twice as old as the daughter. What is the daughter's present age?",
+        "options": [
+          "10 years",
+          "15 years",
+          "20 years",
+          "25 years"
+        ],
+        "correctIndex": 1,
+        "solution": "Age diff stays 20. When M = 2D (5 yrs later), diff = D = 20 → Daughter present = 20 − 5 = 15 years.",
+        "hinglishSolution": "Age diff hamesha 20 rahega! Jab mother double hogi, tab daughter = 20 (diff ke barabar). Aaj daughter = 20 − 5 = 15 years!",
+        "trick": "Jab ratio 2:1 ho, chhote ki age = unka age difference!"
+      },
+      {
+        "id": "a-ap2-09",
+        "type": "mcq",
+        "topic": "Ages Product",
+        "question": "The ratio of present ages of A and B is 3 : 4 and the product of their ages is 108. Find the sum of their present ages.",
+        "options": [
+          "18",
+          "21",
+          "24",
+          "28"
+        ],
+        "correctIndex": 1,
+        "solution": "(3x)(4x) = 12x² = 108 → x² = 9 → x = 3. Sum = 7×3 = 21.",
+        "hinglishSolution": "12x² = 108 → x² = 9 → x = 3. Sum = (3+4)×3 = 21!",
+        "trick": "Product question mein x² aata hai, square root lena mat bhoolo!"
+      },
+      {
+        "id": "a-ap2-10",
+        "type": "mcq",
+        "topic": "5 Years Ago",
+        "question": "The sum of ages of A and B is 50 years. What was the sum of their ages 7 years ago?",
+        "options": [
+          "36",
+          "40",
+          "43",
+          "45"
+        ],
+        "correctIndex": 0,
+        "solution": "50 − 2×7 = 36.",
+        "hinglishSolution": "Dono 7-7 saal peeche jaayenge: 50 − 14 = 36!",
+        "trick": "n people → subtract n×k!"
+      },
+      {
+        "id": "a-ap2-11",
+        "type": "mcq",
+        "topic": "Join Late",
+        "question": "A invests Rs. 6,000 for 12 months. How much should B invest for 6 months to get equal profit?",
+        "options": [
+          "Rs. 6,000",
+          "Rs. 9,000",
+          "Rs. 12,000",
+          "Rs. 15,000"
+        ],
+        "correctIndex": 2,
+        "solution": "6000×12 = B×6 → B = Rs. 12,000.",
+        "hinglishSolution": "Time aadha → capital double = Rs. 12,000!",
+        "trick": "I×T = constant!"
+      },
+      {
+        "id": "a-ap2-12",
+        "type": "mcq",
+        "topic": "Ages Sum Ratio",
+        "question": "Ages of P and Q are 1 : 2. Sum = 36. After 4 years, what is the ratio of their ages?",
+        "options": [
+          "4 : 7",
+          "5 : 8",
+          "3 : 5",
+          "2 : 3"
+        ],
+        "correctIndex": 0,
+        "solution": "P=12, Q=24. After 4 yrs: 16 : 28 = 4 : 7.",
+        "hinglishSolution": "Aaj 12, 24. 4 saal baad: 16:28 = 4:7!",
+        "trick": "Exact age nikalo, phir add karo."
+      },
+      {
+        "id": "a-ap2-13",
+        "type": "mcq",
+        "topic": "Rent Pasture",
+        "question": "A puts 10 cows for 6 months and B puts 15 cows for 4 months in a pasture. If rent is Rs. 1,200, what does A pay?",
+        "options": [
+          "Rs. 500",
+          "Rs. 600",
+          "Rs. 700",
+          "Rs. 800"
+        ],
+        "correctIndex": 1,
+        "solution": "10×6 = 60, 15×4 = 60 → 1:1 → Rs. 600 each.",
+        "hinglishSolution": "60 : 60 = equal → Rs. 600!",
+        "trick": "Cows × Months = share!"
+      },
+      {
+        "id": "a-ap2-14",
+        "type": "mcq",
+        "topic": "Average Age Family",
+        "question": "The average age of a husband and wife was 23 at their marriage 5 years ago. Today they have a 1-year-old child. Average age of family is:",
+        "options": [
+          "18 yrs",
+          "19 yrs",
+          "20 yrs",
+          "21 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "H+W now = 46+10 = 56. Plus child (1) = 57. Avg = 57/3 = 19 yrs.",
+        "hinglishSolution": "5 saal pehle 46 → aaj 56 + 1 (baby) = 57 ÷ 3 = 19 yrs!",
+        "trick": "IndiaBIX classic!"
+      },
+      {
+        "id": "a-ap2-15",
+        "type": "mcq",
+        "topic": "Diff After Years",
+        "question": "If A is 12 years older than B today, how many years older will A be after 20 years?",
+        "options": [
+          "12 yrs",
+          "20 yrs",
+          "32 yrs",
+          "8 yrs"
+        ],
+        "correctIndex": 0,
+        "solution": "Age difference never changes → 12 years.",
+        "hinglishSolution": "Age gap ZINDAGI BHAR same rehta hai → 12 yrs!",
+        "trick": "Don't overthink!"
+      }
+    ]
+  }
+}

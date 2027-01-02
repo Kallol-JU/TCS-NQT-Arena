@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-pct-01",
+  "title": "Percentages — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Percentages",
+  "chapterOrder": 2,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Percentage, TCS NQT 2026–27 Syllabus Module 2 (2–3 Qs), Tcs_prime_2027.pdf (pp. 23–28).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-pct1-01",
+        "type": "mcq",
+        "topic": "Elections (IndiaBIX)",
+        "question": "Three candidates contested an election and received 1136, 7636, and 11628 votes respectively. What percentage of the total votes did the winning candidate get?",
+        "options": [
+          "57%",
+          "60%",
+          "65%",
+          "90%"
+        ],
+        "correctIndex": 0,
+        "solution": "Total votes = 1136 + 7636 + 11628 = 20400. Winner % = (11628 / 20400) × 100 = 57%.",
+        "hinglishSolution": "Total votes jodo: 1136 + 7636 + 11628 = 20,400. Winner ke votes = 11,628. Percentage = (11628 ÷ 20400) × 100 = 57%!",
+        "trick": "IndiaBIX classic! Total check karo 20400 → 50% = 10200, bache 1428 = 7×204 → 57%!"
+      },
+      {
+        "id": "a-pct1-02",
+        "type": "mcq",
+        "topic": "Population Growth (IndiaBIX)",
+        "question": "The population of a town increased from 1,75,000 to 2,62,500 in a decade. The average percent increase of population per year is:",
+        "options": [
+          "4.37%",
+          "5%",
+          "6%",
+          "8.75%"
+        ],
+        "correctIndex": 1,
+        "solution": "Total increase = 87,500. Total % increase = (87,500 / 1,75,000) × 100 = 50%. Average per year (10 yrs) = 50% / 10 = 5%.",
+        "hinglishSolution": "10 saal mein increase = 2,62,500 − 1,75,000 = 87,500 (jo 1,75,000 ka theek aadha yaani 50% hai). 10 saal se divide karo: 50% ÷ 10 = 5%/year!",
+        "trick": "Notice ratio: 87,500 / 1,75,000 = 1/2 = 50%! Calculation 2 second ki."
+      },
+      {
+        "id": "a-pct1-03",
+        "type": "mcq",
+        "topic": "Successive % Change",
+        "question": "A number is first increased by 20% and then decreased by 20%. What is the net percentage change?",
+        "options": [
+          "No change",
+          "4% increase",
+          "4% decrease",
+          "2% decrease"
+        ],
+        "correctIndex": 2,
+        "solution": "Net % = (+20) + (−20) + (20×−20)/100 = −4%, i.e. 4% decrease.",
+        "hinglishSolution": "Successive formula: a + b + ab/100 = 20 − 20 − 400/100 = −4% (yaani 4% decrease).",
+        "trick": "Same % badhe aur ghate to HAMESHA x²/100% DECREASE hota hai!"
+      },
+      {
+        "id": "a-pct1-04",
+        "type": "mcq",
+        "topic": "Price & Consumption",
+        "question": "If the price of sugar rises by 25%, by what percentage must a household reduce its consumption so that expenditure remains unchanged?",
+        "options": [
+          "15%",
+          "20%",
+          "25%",
+          "30%"
+        ],
+        "correctIndex": 1,
+        "solution": "Reduction % = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%.",
+        "hinglishSolution": "Price 1/4 badha (+25%), to consumption 1/5 (= 20%) kam karna padega!",
+        "trick": "Fraction trick: 1/4 ↑ → 1/5 ↓ (20%). R/(100+R) × 100!"
+      },
+      {
+        "id": "a-pct1-05",
+        "type": "mcq",
+        "topic": "Passing Marks",
+        "question": "A student has to obtain 40% of the total marks to pass. He gets 220 marks and fails by 20 marks. What are the maximum marks?",
+        "options": [
+          "500",
+          "550",
+          "600",
+          "650"
+        ],
+        "correctIndex": 2,
+        "solution": "Passing marks = 220 + 20 = 240. So 40% of Max = 240 → Max = 240 / 0.4 = 600.",
+        "hinglishSolution": "Pass hone ke liye chahiye: 220 + 20 = 240 marks. Ye 40% hai. To 100% = (240 ÷ 40) × 100 = 600!",
+        "trick": "40% = 240 → 1% = 6 → 100% = 600!"
+      },
+      {
+        "id": "a-pct1-06",
+        "type": "mcq",
+        "topic": "IndiaBIX Classic",
+        "question": "A fruit seller had some apples. He sells 40% apples and still has 420 apples. How many apples did he originally have?",
+        "options": [
+          "588",
+          "600",
+          "672",
+          "700"
+        ],
+        "correctIndex": 3,
+        "solution": "Remaining = 60% = 420. Total = (420 / 60) × 100 = 700.",
+        "hinglishSolution": "40% bech diye to bache 60%. 60% = 420 → 1% = 7 → 100% = 700 apples!",
+        "trick": "Hamesha 'remaining %' ko 'remaining count' ke equal rakho."
+      },
+      {
+        "id": "a-pct1-07",
+        "type": "mcq",
+        "topic": "Successive Population",
+        "question": "A town has a population of 10,000. It increases by 10% in the first year and 20% in the second year. What is the population after 2 years?",
+        "options": [
+          "13,000",
+          "13,200",
+          "12,800",
+          "13,500"
+        ],
+        "correctIndex": 1,
+        "solution": "10,000 × 1.10 × 1.20 = 13,200.",
+        "hinglishSolution": "Step-by-step: Year 1 = 10,000 + 10% = 11,000. Year 2 = 11,000 + 20% (2,200) = 13,200!",
+        "trick": "Net % = 10 + 20 + 2 = 32%. Seedha 10,000 ka 132% = 13,200!"
+      },
+      {
+        "id": "a-pct1-08",
+        "type": "mcq",
+        "topic": "Comparison %",
+        "question": "Two numbers are respectively 20% and 50% more than a third number. What percentage is the first number of the second?",
+        "options": [
+          "75%",
+          "80%",
+          "85%",
+          "70%"
+        ],
+        "correctIndex": 1,
+        "solution": "Assume 3rd = 100. Then 1st = 120, 2nd = 150. Required % = (120 / 150) × 100 = 80%.",
+        "hinglishSolution": "Teesra number 100 maano! Pehla = 120, doosra = 150. Percentage = (120 ÷ 150) × 100 = 80%.",
+        "trick": "Base number ko hamesha 100 assume karo — fractions gayab!"
+      },
+      {
+        "id": "a-pct1-09",
+        "type": "mcq",
+        "topic": "Reverse %",
+        "question": "If A's salary is 25% more than B's, by what percent is B's salary less than A's?",
+        "options": [
+          "20%",
+          "25%",
+          "16.67%",
+          "30%"
+        ],
+        "correctIndex": 0,
+        "solution": "Less % = [25 / (100 + 25)] × 100 = 20%.",
+        "hinglishSolution": "B = 100, A = 125. B kitna kam hai? 25 kam hai A (125) se → (25 ÷ 125) × 100 = 20%!",
+        "trick": "A>B by 1/4 → B<A by 1/5 (20%)."
+      },
+      {
+        "id": "a-pct1-10",
+        "type": "mcq",
+        "topic": "IndiaBIX Expenditure",
+        "question": "A man spends 20% of his salary on rent, 60% on household, and 10% on travel. If he saves Rs. 30, what is his total salary?",
+        "options": [
+          "Rs. 250",
+          "Rs. 300",
+          "Rs. 350",
+          "Rs. 400"
+        ],
+        "correctIndex": 1,
+        "solution": "Total spent = 20+60+10 = 90%. Savings = 10% = Rs. 30 → 100% = Rs. 300.",
+        "hinglishSolution": "Sab kharcha jodo (kyunki 'of remaining' nahi likha): 20+60+10 = 90%. Bacha 10% = 30 → 100% = Rs. 300!",
+        "trick": "IndiaBIX classic! Direct add when 'of remaining' is absent."
+      },
+      {
+        "id": "a-pct1-11",
+        "type": "mcq",
+        "topic": "Two-Year Population",
+        "question": "The population of a town is 1,000 and grows by 10% every year. What is the population after 2 years?",
+        "options": [
+          "1,200",
+          "1,210",
+          "1,220",
+          "1,250"
+        ],
+        "correctIndex": 1,
+        "solution": "1,000 × (1.1)² = 1,210.",
+        "hinglishSolution": "Year 1: 1100. Year 2: 1100 + 110 = 1210!",
+        "trick": "10% for 2 years = +21%!"
+      },
+      {
+        "id": "a-pct1-12",
+        "type": "mcq",
+        "topic": "Less to More %",
+        "question": "If A is 20% less than B, by what percent is B more than A?",
+        "options": [
+          "20%",
+          "22.5%",
+          "25%",
+          "30%"
+        ],
+        "correctIndex": 2,
+        "solution": "R/(100−R) × 100 = (20/80) × 100 = 25%.",
+        "hinglishSolution": "B=100, A=80. B kitna zyada hai? 20 zyada A (80) se → 20/80 = 25%!",
+        "trick": "1/5 ↓ → 1/4 ↑ (25%)!"
+      },
+      {
+        "id": "a-pct1-13",
+        "type": "mcq",
+        "topic": "Fraction to %",
+        "question": "What percentage is 3/8 equivalent to?",
+        "options": [
+          "32.5%",
+          "35%",
+          "37.5%",
+          "40%"
+        ],
+        "correctIndex": 2,
+        "solution": "(3/8) × 100 = 37.5%.",
+        "hinglishSolution": "1/8 = 12.5% → 3/8 = 3 × 12.5% = 37.5%!",
+        "trick": "1/8 table rat lo: 12.5, 25, 37.5, 50, 62.5, 75, 87.5!"
+      },
+      {
+        "id": "a-pct1-14",
+        "type": "mcq",
+        "topic": "Successive +10%, −10%",
+        "question": "A price is increased by 10% and then decreased by 10%. The net change is:",
+        "options": [
+          "0%",
+          "1% increase",
+          "1% decrease",
+          "2% decrease"
+        ],
+        "correctIndex": 2,
+        "solution": "−(10²/100)% = −1% (1% decrease).",
+        "hinglishSolution": "x²/100% hamesha decrease → 10²/100 = 1% decrease!",
+        "trick": "Same +x% and −x% = x²/100% loss!"
+      },
+      {
+        "id": "a-pct1-15",
+        "type": "mcq",
+        "topic": "Percent of a Percent",
+        "question": "What is 25% of 40% of 800?",
+        "options": [
+          "60",
+          "80",
+          "100",
+          "120"
+        ],
+        "correctIndex": 1,
+        "solution": "0.25 × 0.40 × 800 = 0.10 × 800 = 80.",
+        "hinglishSolution": "40% of 800 = 320. 25% (=1/4) of 320 = 80!",
+        "trick": "1/4 × 2/5 = 1/10 → 800/10 = 80!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-mn-02",
+  "title": "Mensuration & Progressions — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Mensuration & Progressions",
+  "chapterOrder": 11,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 13, Tcs_prime_2027.pdf (pp. 80–84).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-mn2-01",
+        "type": "mcq",
+        "topic": "Cylinder Volume",
+        "question": "Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+        "options": [
+          "770 cm³",
+          "1,320 cm³",
+          "1,540 cm³",
+          "1,760 cm³"
+        ],
+        "correctIndex": 2,
+        "solution": "V = πr²h = (22/7)×7×7×10 = 154 × 10 = 1,540 cm³.",
+        "hinglishSolution": "Base area (r=7 → 154) × height (10) = 1,540 cm³!",
+        "trick": "V = Base Area × Height."
+      },
+      {
+        "id": "a-mn2-02",
+        "type": "mcq",
+        "topic": "Cone Volume",
+        "question": "Find the volume of a right circular cone of radius 7 cm and height 12 cm (π = 22/7).",
+        "options": [
+          "462 cm³",
+          "528 cm³",
+          "616 cm³",
+          "1,848 cm³"
+        ],
+        "correctIndex": 2,
+        "solution": "V = (1/3)πr²h = (1/3) × 154 × 12 = 154 × 4 = 616 cm³.",
+        "hinglishSolution": "Cylinder ka 1/3rd! (1/3) × 154 × 12 = 154 × 4 = 616 cm³!",
+        "trick": "Cone = 1/3 × Cylinder!"
+      },
+      {
+        "id": "a-mn2-03",
+        "type": "mcq",
+        "topic": "Hemisphere TSA",
+        "question": "What is the total surface area of a solid hemisphere of radius 7 cm (π = 22/7)?",
+        "options": [
+          "308 cm²",
+          "462 cm²",
+          "616 cm²",
+          "924 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "TSA = 3πr² = 3 × 154 = 462 cm².",
+        "hinglishSolution": "Curved (2πr²) + flat circle (πr²) = 3πr² = 3 × 154 = 462 cm²!",
+        "trick": "CSA = 2πr² | TSA = 3πr² (flat circle mat bhoolna!)."
+      },
+      {
+        "id": "a-mn2-04",
+        "type": "mcq",
+        "topic": "Sphere Volume Ratio",
+        "question": "If the radii of two spheres are in the ratio 1 : 2, what is the ratio of their volumes?",
+        "options": [
+          "1 : 2",
+          "1 : 4",
+          "1 : 8",
+          "1 : 16"
+        ],
+        "correctIndex": 2,
+        "solution": "Volume ∝ r³ → 1³ : 2³ = 1 : 8.",
+        "hinglishSolution": "Volume radius ke CUBE ke proportional hota hai: 1³ : 2³ = 1 : 8!",
+        "trick": "Length = r | Area = r² | Volume = r³."
+      },
+      {
+        "id": "a-mn2-05",
+        "type": "mcq",
+        "topic": "Infinite GP Sum",
+        "question": "Find the sum to infinity of the GP: 12 + 6 + 3 + 1.5 + ...",
+        "options": [
+          "18",
+          "20",
+          "24",
+          "30"
+        ],
+        "correctIndex": 2,
+        "solution": "a = 12, r = 1/2. S∞ = a / (1 − r) = 12 / (1/2) = 24.",
+        "hinglishSolution": "Formula: a ÷ (1 − r) = 12 ÷ 0.5 = 24!",
+        "trick": "S∞ = a / (1 − r), valid when |r| < 1."
+      },
+      {
+        "id": "a-mn2-06",
+        "type": "mcq",
+        "topic": "Rhombus Area",
+        "question": "Find the area of a rhombus whose diagonals are 10 cm and 16 cm.",
+        "options": [
+          "60 cm²",
+          "80 cm²",
+          "120 cm²",
+          "160 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "Area = (d₁ × d₂) / 2 = (10 × 16) / 2 = 80 cm².",
+        "hinglishSolution": "Formula: (d₁ × d₂) ÷ 2 = 160 ÷ 2 = 80 cm²!",
+        "trick": "Diagonal product ka aadha!"
+      },
+      {
+        "id": "a-mn2-07",
+        "type": "mcq",
+        "topic": "Trapezium Area",
+        "question": "Find the area of a trapezium with parallel sides 10 cm and 14 cm and height 8 cm.",
+        "options": [
+          "80 cm²",
+          "88 cm²",
+          "96 cm²",
+          "112 cm²"
+        ],
+        "correctIndex": 2,
+        "solution": "Area = ½(a + b)h = ½(24)(8) = 96 cm².",
+        "hinglishSolution": "Average parallel side = (10+14)/2 = 12. Area = 12 × 8 = 96 cm²!",
+        "trick": "Area = (Avg of parallel sides) × height."
+      },
+      {
+        "id": "a-mn2-08",
+        "type": "mcq",
+        "topic": "Rectangle from Perimeter",
+        "question": "A rectangle has perimeter 40 cm and length 12 cm. Find its area.",
+        "options": [
+          "64 cm²",
+          "84 cm²",
+          "96 cm²",
+          "120 cm²"
+        ],
+        "correctIndex": 2,
+        "solution": "l + b = 20 → b = 8. Area = 12 × 8 = 96 cm².",
+        "hinglishSolution": "Semi-perimeter = 40÷2 = 20. b = 20−12 = 8. Area = 12×8 = 96 cm²!",
+        "trick": "l + b = P / 2!"
+      },
+      {
+        "id": "a-mn2-09",
+        "type": "mcq",
+        "topic": "Equilateral Triangle Area",
+        "question": "What is the area of an equilateral triangle of side 4 cm?",
+        "options": [
+          "2√3 cm²",
+          "4√3 cm²",
+          "8√3 cm²",
+          "16√3 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "Area = (√3 / 4) × a² = (√3 / 4) × 16 = 4√3 cm².",
+        "hinglishSolution": "Formula: (√3/4) a² = (√3/4) × 16 = 4√3 cm²!",
+        "trick": "Rat lo: Area = (√3/4)a², Height = (√3/2)a."
+      },
+      {
+        "id": "a-mn2-10",
+        "type": "mcq",
+        "topic": "Square Perimeter",
+        "question": "If the area of a square is 144 cm², find its perimeter.",
+        "options": [
+          "36 cm",
+          "44 cm",
+          "48 cm",
+          "56 cm"
+        ],
+        "correctIndex": 2,
+        "solution": "Side = 12. Perimeter = 4×12 = 48 cm.",
+        "hinglishSolution": "√144 = 12 → 4×12 = 48 cm!",
+        "trick": "4√Area."
+      },
+      {
+        "id": "a-mn2-11",
+        "type": "mcq",
+        "topic": "Sphere Surface Area",
+        "question": "Find the surface area of a sphere of radius 7 cm (π = 22/7).",
+        "options": [
+          "308 cm²",
+          "462 cm²",
+          "616 cm²",
+          "924 cm²"
+        ],
+        "correctIndex": 2,
+        "solution": "4πr² = 4 × 154 = 616 cm².",
+        "hinglishSolution": "4 × 154 = 616 cm²!",
+        "trick": "Sphere TSA = 4πr²."
+      },
+      {
+        "id": "a-mn2-12",
+        "type": "mcq",
+        "topic": "Cylinder CSA",
+        "question": "Curved surface area of a cylinder with radius 7 cm and height 10 cm (π = 22/7):",
+        "options": [
+          "220 cm²",
+          "440 cm²",
+          "660 cm²",
+          "880 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "2πrh = 44 × 10 = 440 cm².",
+        "hinglishSolution": "r=7 → C=44 → 44×10 = 440 cm²!",
+        "trick": "CSA = Circumference × h."
+      },
+      {
+        "id": "a-mn2-13",
+        "type": "mcq",
+        "topic": "Triangle Area",
+        "question": "Area of a triangle with base 12 cm and height 9 cm:",
+        "options": [
+          "48 cm²",
+          "54 cm²",
+          "72 cm²",
+          "108 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "½ × 12 × 9 = 54 cm².",
+        "hinglishSolution": "6 × 9 = 54 cm²!",
+        "trick": "½bh."
+      },
+      {
+        "id": "a-mn2-14",
+        "type": "mcq",
+        "topic": "Arithmetic Mean",
+        "question": "What is the arithmetic mean of 14 and 26?",
+        "options": [
+          "18",
+          "19",
+          "20",
+          "22"
+        ],
+        "correctIndex": 2,
+        "solution": "(14+26)/2 = 20.",
+        "hinglishSolution": "40÷2 = 20!",
+        "trick": "Midpoint."
+      },
+      {
+        "id": "a-mn2-15",
+        "type": "mcq",
+        "topic": "Geometric Mean",
+        "question": "What is the geometric mean of 4 and 9?",
+        "options": [
+          "5",
+          "6",
+          "6.5",
+          "7"
+        ],
+        "correctIndex": 1,
+        "solution": "√(4×9) = 6.",
+        "hinglishSolution": "√36 = 6!",
+        "trick": "√ab."
+      }
+    ]
+  }
+}

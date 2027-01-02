@@ -5,7 +5,7 @@
   "chapter": "Data Sufficiency",
   "chapterOrder": 9,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 115–116), PrepInsta.",
@@ -138,6 +138,118 @@
         "solution": "II alone gives CP/SP = 4/5 → Profit% = (1/4)×100 = 25% without needing the rupee value! I alone has no CP.",
         "hinglishSolution": "Profit % ek RATIO hai — exact ₹ value nahi chahiye! II mein diya hai CP = 80% of SP → ratio 4:5 → Profit = 1/4 = 25%! So II alone sufficient!",
         "trick": "Percentage/Ratio questions mein agar ek statement seedha ratio de de, toh woh akela sufficient hota hai!"
+      },
+      {
+        "id": "r-ds2-09",
+        "type": "mcq",
+        "topic": "Profit DS",
+        "question": "What is the profit %?\nI. CP is Rs. 500.\nII. SP is Rs. 600.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Both CP and SP are needed: (100/500)×100 = 20%.",
+        "hinglishSolution": "Profit % ke liye CP aur SP dono chahiye → Both required!",
+        "trick": "Basic formula check."
+      },
+      {
+        "id": "r-ds2-10",
+        "type": "mcq",
+        "topic": "Ranking DS",
+        "question": "How many students are in the row?\nI. Amit is 10th from the left.\nII. Amit is 15th from the right.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Total = L + R − 1 = 10 + 15 − 1 = 24. Both required.",
+        "hinglishSolution": "L + R − 1 = 24 → Both statements required!",
+        "trick": "Same person both ends = L+R−1."
+      },
+      {
+        "id": "r-ds2-11",
+        "type": "mcq",
+        "topic": "Speed DS",
+        "question": "What is the speed of the train?\nI. It crosses a pole in 10 seconds.\nII. Its length is 150 m.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Speed = Length / Time = 150 / 10 = 15 m/s. Both required.",
+        "hinglishSolution": "Speed = Distance ÷ Time → dono chahiye!",
+        "trick": "Pole cross = train length."
+      },
+      {
+        "id": "r-ds2-12",
+        "type": "mcq",
+        "topic": "Ratio DS",
+        "question": "What is A : B?\nI. A = 2B\nII. A + B = 30",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "I alone directly gives A : B = 2 : 1.",
+        "hinglishSolution": "I akela hi seedha A:B = 2:1 de raha hai → Only I sufficient!",
+        "trick": "Exact value ki zaroorat nahi jab ratio poocha ho!"
+      },
+      {
+        "id": "r-ds2-13",
+        "type": "mcq",
+        "topic": "Calendar DS",
+        "question": "On what day of the week is the 15th of the month?\nI. The 1st of the month is Monday.\nII. The month has 31 days.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "15 − 1 = 14 days = 0 odd days → Monday. Month length is irrelevant.",
+        "hinglishSolution": "15 − 1 = 14 (0 odd days) → 15th bhi Monday! Only I sufficient!",
+        "trick": "Month length sirf tab chahiye jab date reverse end se ho."
+      },
+      {
+        "id": "r-ds2-14",
+        "type": "mcq",
+        "topic": "Inequality DS",
+        "question": "Is x > y?\nI. x − y = 5\nII. x + y = 10",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "Since x − y = 5 > 0, x > y is definitely true from I alone.",
+        "hinglishSolution": "x − y positive (+5) hai matlab x definitely bada hai y se → Only I sufficient!",
+        "trick": "No need to find x and y individually!"
+      },
+      {
+        "id": "r-ds2-15",
+        "type": "mcq",
+        "topic": "Sibling DS",
+        "question": "How many brothers does Neha have?\nI. Neha is the only daughter of her parents.\nII. Her father has 3 children.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "3 children total, only 1 daughter (Neha) → 2 brothers.",
+        "hinglishSolution": "Total 3 bachche (II) aur Neha akeli beti (I) → bache 2 brothers! Both required!",
+        "trick": "Combine total count with gender info."
       }
     ]
   }

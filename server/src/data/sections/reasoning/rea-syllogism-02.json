@@ -5,7 +5,7 @@
   "chapter": "Syllogisms",
   "chapterOrder": 5,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 124–125), TUF.",
@@ -170,6 +170,86 @@
         "solution": "The part of metal that is silver cannot be gold (I true). The remaining metal might be gold (II false).",
         "hinglishSolution": "Silver wala metal kabhi gold nahi ho sakta → Some metal is not gold (I TRUE). Baaki metal gold ho sakta hai → II FALSE.",
         "trick": "No A is B + All B is C → 'Some C are NOT A' (always TRUE), 'No A is C' (FALSE)."
+      },
+      {
+        "id": "r-syl2-11",
+        "type": "mcq",
+        "topic": "Chain All",
+        "question": "Statements: All cars are vehicles. All vehicles are machines. Conclusions: I. All cars are machines. II. Some machines are cars.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Car ⊂ Vehicle ⊂ Machine → All cars are machines (I ✓) and Some machines are cars (II ✓).",
+        "hinglishSolution": "Concentric circles: Car → Vehicle → Machine. Dono conclusions definitely true → Both follow!",
+        "trick": "A ⊂ B ⊂ C → All A are C & Some C are A!"
+      },
+      {
+        "id": "r-syl2-12",
+        "type": "mcq",
+        "topic": "No + All",
+        "question": "Statements: No metal is wood. All chairs are wood. Conclusions: I. No chair is metal. II. No metal is chair.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Chair ⊂ Wood and Wood ∩ Metal = ∅ → Chair ∩ Metal = ∅ (both I and II true).",
+        "hinglishSolution": "Wood aur Metal alag hain; Chair poora Wood ke andar hai → I ✓ aur II ✓ → Both follow!",
+        "trick": "Disjoint parent = disjoint child!"
+      },
+      {
+        "id": "r-syl2-13",
+        "type": "mcq",
+        "topic": "Some Not Check",
+        "question": "Statements: All birds are flyers. Some flyers are bats. Conclusions: I. Some birds are bats. II. No bird is a bat.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "No definite relation between birds and bats; 'Some' + 'No' form a complementary pair → Either I or II follows.",
+        "hinglishSolution": "Birds aur Bats ke beech unsure + 'Some'/'No' complementary pair → Either I or II follows!",
+        "trick": "Classic TCS Either-Or trap!"
+      },
+      {
+        "id": "r-syl2-14",
+        "type": "mcq",
+        "topic": "All Reverse Trap",
+        "question": "Statements: All doctors are educated. Conclusions: I. All educated people are doctors. II. Some educated people are doctors.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 1,
+        "solution": "All A are B does NOT imply All B are A (I ✗), but guarantees Some B are A (II ✓).",
+        "hinglishSolution": "Saare doctors educated hain ≠ saare educated doctors hain (I ✗). Par kuch educated zaroor doctors hain (II ✓)!",
+        "trick": "Converse of 'All' is 'Some', never 'All'!"
+      },
+      {
+        "id": "r-syl2-15",
+        "type": "mcq",
+        "topic": "No Conversion",
+        "question": "Statement: No tiger is a dog. Conclusion: No dog is a tiger.",
+        "options": [
+          "Definitely follows",
+          "Does not follow",
+          "Only possibly true",
+          "Insufficient data"
+        ],
+        "correctIndex": 0,
+        "solution": "'No A is B' is completely symmetric → 'No B is A' always follows.",
+        "hinglishSolution": "No A is B ↔ No B is A (100% symmetric) → Definitely follows!",
+        "trick": "Direct conversion of 'No' is 'No'."
       }
     ]
   }

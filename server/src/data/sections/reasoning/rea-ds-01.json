@@ -5,7 +5,7 @@
   "chapter": "Data Sufficiency",
   "chapterOrder": 9,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 115–116), TUF.",
@@ -138,6 +138,118 @@
         "solution": "Dates strictly between 22 and 26 are 23, 24, 25 (II alone not unique). Combined with 'even' (I), the unique date is 24th March.",
         "hinglishSolution": "22 aur 26 ke beech dates hain: 23, 24, 25. Even date sirf ek hi hai → 24th March! Dono milkar unique answer dete hain.",
         "trick": "Strictly between (22, 26) = {23, 24, 25}. Dono endpoints exclude karo!"
+      },
+      {
+        "id": "r-ds1-09",
+        "type": "mcq",
+        "topic": "Age DS",
+        "question": "What is Ravi's present age?\nI. Ravi is 5 years older than Aman.\nII. Aman will be 20 years old in 4 years.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "From II, Aman = 16. With I, Ravi = 16 + 5 = 21. Both required.",
+        "hinglishSolution": "II se Aman = 16. I se Ravi = Aman + 5 = 21 → Both together!",
+        "trick": "Never stop at one statement when variable is still linked."
+      },
+      {
+        "id": "r-ds1-10",
+        "type": "mcq",
+        "topic": "Unique Value DS",
+        "question": "What is the value of integer x?\nI. x² = 16\nII. x > 0",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "I gives x = ±4 (not unique). II fixes x = +4.",
+        "hinglishSolution": "I se x = +4 ya −4. II se x positive → unique x = 4! Both required!",
+        "trick": "x² = k has TWO roots — watch out!"
+      },
+      {
+        "id": "r-ds1-11",
+        "type": "mcq",
+        "topic": "Direction DS",
+        "question": "In which direction is Q from P?\nI. R is East of P.\nII. Q is North of R.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "P → East → R → North → Q, so Q is North-East of P.",
+        "hinglishSolution": "I + II jodo: Q, P ke North-East mein hai → Both required!",
+        "trick": "Unique angle/direction chahiye to both connect karo."
+      },
+      {
+        "id": "r-ds1-12",
+        "type": "mcq",
+        "topic": "Average DS",
+        "question": "What is the average of A, B, and C?\nI. A + B = 20\nII. B + C = 30",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 3,
+        "solution": "Three unknowns, only two independent equations → A+B+C cannot be found.",
+        "hinglishSolution": "3 variables (A,B,C), sirf 2 equations → sum nahi nikal sakta → Neither sufficient!",
+        "trick": "Count variables vs equations!"
+      },
+      {
+        "id": "r-ds1-13",
+        "type": "mcq",
+        "topic": "Even/Odd DS",
+        "question": "Is integer n even?\nI. n is divisible by 4.\nII. n is divisible by 3.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "Every multiple of 4 is even → I alone suffices.",
+        "hinglishSolution": "4 ka multiple hamesha even hota hai → Only I sufficient!",
+        "trick": "II fails because 3 (odd) and 6 (even) both ÷3."
+      },
+      {
+        "id": "r-ds1-14",
+        "type": "mcq",
+        "topic": "Code DS",
+        "question": "What is the code for 'sky'?\nI. 'blue sky' = 'pa ti'\nII. 'blue sea' = 'pa ro'",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Both I and II together required",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "Common word 'blue' = 'pa', so 'sky' = 'ti'. Both needed.",
+        "hinglishSolution": "Dono mila ke 'blue' = 'pa' nikla → bacha 'sky' = 'ti'! Both required!",
+        "trick": "Common word elimination!"
+      },
+      {
+        "id": "r-ds1-15",
+        "type": "mcq",
+        "topic": "Circle Area DS",
+        "question": "What is the area of a circle?\nI. Its circumference is 44 cm.\nII. Its radius is 7 cm.",
+        "options": [
+          "Only I sufficient",
+          "Only II sufficient",
+          "Either I alone or II alone sufficient",
+          "Neither sufficient"
+        ],
+        "correctIndex": 2,
+        "solution": "I gives r = 7 → Area = 154. II directly gives r = 7 → Area = 154. Either alone suffices.",
+        "hinglishSolution": "I se bhi r=7 milega aur II mein seedha r=7 hai → Either alone sufficient!",
+        "trick": "Don't pick 'Both' when each alone gives the answer!"
       }
     ]
   }

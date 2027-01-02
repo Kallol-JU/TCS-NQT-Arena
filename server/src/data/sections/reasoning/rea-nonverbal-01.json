@@ -5,7 +5,7 @@
   "chapter": "Non-Verbal & Visual Reasoning",
   "chapterOrder": 11,
   "mockNumber": 1,
-  "durationSec": 720,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus Module 12 (3–5 Qs: Water/Mirror Image, Paper Folding), Tcs_prime_2027.pdf (pp. 117–121 Cube Nets & Counting).",
@@ -170,6 +170,86 @@
         "solution": "Each fold doubles the number of layers: 1 sheet → 2 layers (1st fold) → 4 layers (2nd fold). Punching 1 hole through the interior of all 4 layers produces 4 symmetric holes when unfolded.",
         "hinglishSolution": "Har fold layers ko double kar deta hai: start = 1 layer, 1st fold = 2 layers, 2nd fold = 4 layers. Beech mein 1 hole maaro to kholne pe 4 holes dikhenge!",
         "trick": "Shortcut: Interior holes = (punches) × 2^(number of complete folds). Edge/corner punches count kam hote hain!"
+      },
+      {
+        "id": "r-nv1-11",
+        "type": "mcq",
+        "topic": "Mirror Image (Text)",
+        "question": "What is the exact mirror image (vertical mirror on the right) of the word 'AMBULANCE'?",
+        "options": [
+          "ECNALUBMA",
+          "Reversed letters in order E-C-N-A-L-U-B-M-A",
+          "Same order with flipped letters",
+          "Upside down A-M-B-U-L-A-N-C-E"
+        ],
+        "correctIndex": 1,
+        "solution": "A right-side vertical mirror reverses both the letter order (right-to-left) AND flips each asymmetric letter horizontally.",
+        "hinglishSolution": "Vertical mirror order ulta kar deta hai (E-C-N-A-L-U-B-M-A) aur har letter horizontally flip hota hai!",
+        "trick": "Symmetric vertical letters: A, H, I, M, O, T, U, V, W, X, Y same dikhte hain!"
+      },
+      {
+        "id": "r-nv1-12",
+        "type": "mcq",
+        "topic": "Water Image (Letter)",
+        "question": "Which of the following letters looks IDENTICAL in a water image (horizontal reflection)?",
+        "options": [
+          "A",
+          "B",
+          "L",
+          "P"
+        ],
+        "correctIndex": 1,
+        "solution": "B is horizontally symmetric (top half = bottom half), so it looks identical in a water image.",
+        "hinglishSolution": "Horizontal symmetry check karo: top = bottom! B same rehta hai!",
+        "trick": "Water image invariant letters: B, C, D, E, H, I, K, O, X!"
+      },
+      {
+        "id": "r-nv1-13",
+        "type": "mcq",
+        "topic": "Figure Counting (Triangles)",
+        "question": "A triangle has 3 vertical lines drawn from its top vertex to the base (dividing the base into 4 equal parts). How many total triangles are formed?",
+        "options": [
+          "4",
+          "8",
+          "10",
+          "12"
+        ],
+        "correctIndex": 2,
+        "solution": "Formula: n(n+1)/2 = 4×5/2 = 10 triangles.",
+        "hinglishSolution": "Base ke parts gino (1, 2, 3, 4) aur sab add karo: 1+2+3+4 = 10!",
+        "trick": "Vertex-to-base lines shortcut: sum of numbered parts!"
+      },
+      {
+        "id": "r-nv1-14",
+        "type": "mcq",
+        "topic": "Figure Counting (Squares)",
+        "question": "How many total squares exist in a standard 3×3 grid?",
+        "options": [
+          "9",
+          "12",
+          "13",
+          "14"
+        ],
+        "correctIndex": 3,
+        "solution": "1² + 2² + 3² = 1 + 4 + 9 = 14.",
+        "hinglishSolution": "3×3 grid: 1² + 2² + 3² = 1+4+9 = 14 squares!",
+        "trick": "n×n grid total squares = sum of squares 1²..n²!"
+      },
+      {
+        "id": "r-nv1-15",
+        "type": "mcq",
+        "topic": "Rotation Rule",
+        "question": "An arrow points North. It rotates 90° clockwise, then 45° anticlockwise, then 180° clockwise. Which direction does it point finally?",
+        "options": [
+          "South-West",
+          "South-East",
+          "North-East",
+          "West"
+        ],
+        "correctIndex": 0,
+        "solution": "Net turn = 90 − 45 + 180 = 225° CW from North → South-West.",
+        "hinglishSolution": "Net = +225° CW from North (180° = South, +45° CW = South-West)!",
+        "trick": "180° = exact opposite direction!"
       }
     ]
   }

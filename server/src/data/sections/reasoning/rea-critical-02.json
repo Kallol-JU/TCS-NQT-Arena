@@ -5,7 +5,7 @@
   "chapter": "Critical Reasoning",
   "chapterOrder": 8,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 126–128), PrepInsta.",
@@ -170,6 +170,86 @@
         "solution": "Fines are introduced to deter late returns (I). Assuming everyone borrows solely for exams is unwarranted (II).",
         "hinglishSolution": "Fine lagane ka purpose hi late return rokna hai (I TRUE). Sab sirf exams ke liye book lete hain — galat assumption (II FALSE).",
         "trick": "Penalty notice = deterrence assumption is ALWAYS implicit."
+      },
+      {
+        "id": "r-cr2-11",
+        "type": "mcq",
+        "topic": "Statement & Conclusion",
+        "question": "Statement: All metro stations in City X have CCTV cameras. Station M is in City X. Conclusion: Station M has CCTV cameras.",
+        "options": [
+          "Definitely follows",
+          "Does not follow",
+          "Probably false",
+          "Insufficient data"
+        ],
+        "correctIndex": 0,
+        "solution": "Direct universal deduction: every station in City X has CCTV → M has CCTV.",
+        "hinglishSolution": "Direct universal rule hai: City X ke sab stations pe CCTV hai → Station M pe definitely hoga!",
+        "trick": "No exceptions mentioned → definite conclusion."
+      },
+      {
+        "id": "r-cr2-12",
+        "type": "mcq",
+        "topic": "Assumption Check",
+        "question": "Statement: 'Buy our herbal tea for better sleep.' Assumption: People are interested in improving their sleep.",
+        "options": [
+          "Implicit",
+          "Not implicit",
+          "Contradictory",
+          "Irrelevant"
+        ],
+        "correctIndex": 0,
+        "solution": "Advertising a benefit assumes customers value/desire that benefit.",
+        "hinglishSolution": "Ad tabhi kaam karega jab logon ko better sleep chahiye ho → Implicit!",
+        "trick": "Ads hamesha assume karte hain ki target audience ko wo benefit chahiye."
+      },
+      {
+        "id": "r-cr2-13",
+        "type": "mcq",
+        "topic": "Weak Argument",
+        "question": "Statement: Should exams be abolished in colleges? Argument: No, exams help measure a student's understanding objectively.",
+        "options": [
+          "Strong",
+          "Weak",
+          "Irrelevant",
+          "Extreme"
+        ],
+        "correctIndex": 0,
+        "solution": "Measuring understanding objectively is a sound, core educational rationale.",
+        "hinglishSolution": "Objective evaluation valid, balanced reason hai → Strong argument!",
+        "trick": "Check: Is it relevant, factual, and free of extreme exaggeration?"
+      },
+      {
+        "id": "r-cr2-14",
+        "type": "mcq",
+        "topic": "Course of Action",
+        "question": "Statement: Frequent power cuts have disrupted hospital equipment. Action: I. Install backup generators immediately. II. Fine residents for using fans.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "Backup generators directly protect patients; fining residents for fans is unreasonable.",
+        "hinglishSolution": "Hospital ke liye backup generator practical hai (I ✓). Residents ko fine karna galat hai (II ✗)!",
+        "trick": "Solve the urgent impact directly without harming innocents."
+      },
+      {
+        "id": "r-cr2-15",
+        "type": "mcq",
+        "topic": "Statement & Effect",
+        "question": "Statement: The company raised its starting salary by 20%. Which is the most likely immediate effect?",
+        "options": [
+          "All employees quit",
+          "More candidates apply for entry-level roles",
+          "Company closes its office",
+          "Salary drops by 50%"
+        ],
+        "correctIndex": 1,
+        "solution": "Higher starting pay naturally attracts more applicants.",
+        "hinglishSolution": "Salary 20% badhegi to zyada candidates apply karenge — logical effect!",
+        "trick": "Eliminate extreme/opposite outcomes first."
       }
     ]
   }

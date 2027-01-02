@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-logic-io-01",
+  "title": "Input-Output, Knights & Knaves & Advanced Logic — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Input-Output, Knights & Knaves & Advanced Logic",
+  "chapterOrder": 10,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT Advanced Reasoning PYQs (AutoCoder, PrepInsta), IndiaBIX.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-lg-01",
+        "type": "mcq",
+        "topic": "Machine Input-Output (PYQ)",
+        "question": "A machine sorts numbers by moving the SMALLEST remaining number to the next front slot at each step.\nInput: 48 24 36 12\nWhat is the arrangement after Step 2?",
+        "options": [
+          "12 24 48 36",
+          "12 48 24 36",
+          "12 24 36 48",
+          "24 12 48 36"
+        ],
+        "correctIndex": 0,
+        "solution": "Step 1: 12 48 24 36. Step 2: 12 24 48 36 (24 moves to slot 2).",
+        "hinglishSolution": "Step 1: 12 aage → 12 48 24 36. Step 2: 24 slot 2 pe → 12 24 48 36!",
+        "trick": "Exact TCS Advanced Reasoning PYQ (AutoCoder)!"
+      },
+      {
+        "id": "aq-lg-02",
+        "type": "mcq",
+        "topic": "Machine I/O Steps Count",
+        "question": "Using the same rule (smallest remaining moves to next front position), how many steps to fully sort: 40 30 20 10?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correctIndex": 1,
+        "solution": "S1: 10 40 30 20. S2: 10 20 40 30. S3: 10 20 30 40 (sorted in 3 steps!).",
+        "hinglishSolution": "Har step mein 1 number fix hota hai (last wala automatically fix) → 3 steps!",
+        "trick": "Max steps = n − 1!"
+      },
+      {
+        "id": "aq-lg-03",
+        "type": "mcq",
+        "topic": "Knights & Knaves",
+        "question": "Knights always tell the truth; Knaves always lie. A says, 'B is a Knave.' B says, 'A and I are of the same type.' What are A and B?",
+        "options": [
+          "Both Knights",
+          "Both Knaves",
+          "A is Knight, B is Knave",
+          "A is Knave, B is Knight"
+        ],
+        "correctIndex": 2,
+        "solution": "Suppose A is Knight → B is Knave → B's claim ('same type') is a lie ✓ (consistent!). Suppose A is Knave → B is Knight → B's claim ('same') would be false (contradiction!).",
+        "hinglishSolution": "Case 1: A=Knight → B=Knave → B jhooth bol raha hai ('same type' = lie ✓). Consistent!",
+        "trick": "Hamesha 'Suppose A is Truth-teller' se test karo!"
+      },
+      {
+        "id": "aq-lg-04",
+        "type": "mcq",
+        "topic": "Knights Self-Reference",
+        "question": "Can ANY Knight or Knave truthfully or falsely say: 'I am a Knave'?",
+        "options": [
+          "Only a Knight",
+          "Only a Knave",
+          "Both can",
+          "Neither can say it"
+        ],
+        "correctIndex": 3,
+        "solution": "Knight can't say it (would be lying); Knave can't say it (would be telling the truth) → Paradox!",
+        "hinglishSolution": "Knight jhooth nahi bolega; Knave sach nahi bolega → Koi nahi bol sakta!",
+        "trick": "Classic liar paradox!"
+      },
+      {
+        "id": "aq-lg-05",
+        "type": "mcq",
+        "topic": "Coded Inequality",
+        "question": "Statements: A > B ≥ C = D < E. Which conclusion DEFINITELY follows?",
+        "options": [
+          "A > C",
+          "B < E",
+          "A > E",
+          "C > E"
+        ],
+        "correctIndex": 0,
+        "solution": "A > B ≥ C guarantees A > C (strict > overrides ≥). C < E and A/E have opposite signs (no relation).",
+        "hinglishSolution": "A > B ≥ C mein strict '>' jeet jaata hai → A > C ✓! Opposite signs (< and >) milte hi NO relation!",
+        "trick": "Golden rule: '>' beats '≥' beats '='! Opposite signs = broken chain!"
+      },
+      {
+        "id": "aq-lg-06",
+        "type": "mcq",
+        "topic": "Coded Inequality (Trap)",
+        "question": "Statements: P ≥ Q = R ≤ S. Conclusion I: P ≥ R. Conclusion II: Q ≤ S.",
+        "options": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither"
+        ],
+        "correctIndex": 2,
+        "solution": "P ≥ Q = R → P ≥ R (I ✓). Q = R ≤ S → Q ≤ S (II ✓).",
+        "hinglishSolution": "P ≥ Q = R → P ≥ R ✓. Q = R ≤ S → Q ≤ S ✓. Both follow!",
+        "trick": "Replace '=' seamlessly!"
+      },
+      {
+        "id": "aq-lg-07",
+        "type": "mcq",
+        "topic": "Only a Few (Syllogism)",
+        "question": "Statement: 'Only a few phones are laptops.' Which is DEFINITELY true?",
+        "options": [
+          "Some phones are laptops AND some phones are NOT laptops",
+          "All phones are laptops",
+          "No phone is a laptop",
+          "All laptops are phones"
+        ],
+        "correctIndex": 0,
+        "solution": "'Only a few A are B' legally means BOTH 'Some A are B' AND 'Some A are not B'.",
+        "hinglishSolution": "'Only a few' = 'Some + Some Not' dono ek saath true!",
+        "trick": "Modern TCS/Banking syllogism rule!"
+      },
+      {
+        "id": "aq-lg-08",
+        "type": "mcq",
+        "topic": "All Possibility Syllogism",
+        "question": "Statement: Some cats are dogs. Conclusion: 'All cats being dogs is a possibility.'",
+        "options": [
+          "True",
+          "False",
+          "Undetermined",
+          "Contradictory"
+        ],
+        "correctIndex": 0,
+        "solution": "Nothing forbids the entire 'cats' circle from lying inside 'dogs'. So it IS a valid possibility.",
+        "hinglishSolution": "'Some' ke case mein 'All' hamesha ek VALID possibility hoti hai!",
+        "trick": "No negative statement = maximum freedom for possibilities!"
+      },
+      {
+        "id": "aq-lg-09",
+        "type": "mcq",
+        "topic": "Only A are B Trap",
+        "question": "Statement: 'Only engineers are managers.' This means:",
+        "options": [
+          "All engineers are managers",
+          "All managers are engineers",
+          "Some managers are not engineers",
+          "No engineer is a manager"
+        ],
+        "correctIndex": 1,
+        "solution": "'Only A are B' translates strictly to 'All B are A' (and no non-A can be B).",
+        "hinglishSolution": "'Only A are B' = ULTA 'All B are A' → All managers are engineers!",
+        "trick": "Rat lo: Only A are B ≡ All B are A!"
+      },
+      {
+        "id": "aq-lg-10",
+        "type": "mcq",
+        "topic": "Truth-Teller (3 People)",
+        "question": "Three suspects: A says 'B did it.' B says 'C did it.' C says 'B is lying.' If EXACTLY ONE is telling the truth, who did it?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "Cannot determine"
+        ],
+        "correctIndex": 0,
+        "solution": "B and C contradict each other → one of them is the truth-teller! Thus A MUST be lying ('B did it' is false). Wait—if C tells truth (C didn't do it) and B lies (C didn't do it) and A lies (B didn't do it) → ONLY A is left!",
+        "hinglishSolution": "B aur C opposite bol rahe hain → unmein se 1 sach bolega → A jhootha! B nahi, C nahi → A did it!",
+        "trick": "Contradicting pair catches the unique truth-teller!"
+      },
+      {
+        "id": "aq-lg-11",
+        "type": "mcq",
+        "topic": "Binary Logic Switch",
+        "question": "Two switches: S1 is ON, S2 is OFF. Output = NOT(S1 AND S2) OR (S1 XOR S2). Output is:",
+        "options": [
+          "TRUE (1)",
+          "FALSE (0)",
+          "Undefined",
+          "Depends on S3"
+        ],
+        "correctIndex": 0,
+        "solution": "S1 AND S2 = 0 → NOT(0) = 1 → 1 OR anything = 1.",
+        "hinglishSolution": "1 AND 0 = 0 → NOT(0) = 1 → 1 OR ... = 1!",
+        "trick": "Short-circuit OR with 1!"
+      },
+      {
+        "id": "aq-lg-12",
+        "type": "mcq",
+        "topic": "Critical Reasoning — Assumption",
+        "question": "A sign reads: 'Danger: High Voltage — Do Not Touch.' Assumption:",
+        "options": [
+          "Everyone ignores signs",
+          "Warning people reduces accidental touching",
+          "Electricity is harmless",
+          "The sign is made of metal"
+        ],
+        "correctIndex": 1,
+        "solution": "Posting a warning assumes readers will heed it to avoid harm.",
+        "hinglishSolution": "Warning board lagane ka matlab log warning follow karenge → reduces harm!",
+        "trick": "Purpose of warning = prevention."
+      },
+      {
+        "id": "aq-lg-13",
+        "type": "mcq",
+        "topic": "Alphabet Shift Logic",
+        "question": "Word-to-number machine: CAT→24, BAT→23, RAT→39. What is HAT?",
+        "options": [
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        "correctIndex": 2,
+        "solution": "Sum of positions: H(8)+A(1)+T(20) = 29.",
+        "hinglishSolution": "H(8)+A(1)+T(20) = 29!",
+        "trick": "Direct EJOTY sum."
+      },
+      {
+        "id": "aq-lg-14",
+        "type": "mcq",
+        "topic": "Circular Turn Sequence",
+        "question": "If North becomes South-East, what does East become?",
+        "options": [
+          "South-West",
+          "North-West",
+          "West",
+          "South"
+        ],
+        "correctIndex": 0,
+        "solution": "N → SE is +135° CW. East (90°) + 135° = 225° → South-West.",
+        "hinglishSolution": "N se SE = +135° CW. East + 135° CW = South-West!",
+        "trick": "Apply identical rotation angle!"
+      },
+      {
+        "id": "aq-lg-15",
+        "type": "mcq",
+        "topic": "Odd One Out (Logic)",
+        "question": "Find the odd one out: 121, 144, 169, 196, 224",
+        "options": [
+          "121",
+          "144",
+          "196",
+          "224"
+        ],
+        "correctIndex": 3,
+        "solution": "121=11², 144=12², 169=13², 196=14². 224 is NOT a perfect square (15²=225).",
+        "hinglishSolution": "Sab squares hain (11²..14²); 224 nahi hai (225 hota hai)!",
+        "trick": "Squares check first!"
+      }
+    ]
+  }
+}

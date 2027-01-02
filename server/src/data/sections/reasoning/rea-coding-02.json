@@ -5,7 +5,7 @@
   "chapter": "Coding–Decoding & Alphabets",
   "chapterOrder": 1,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (4–5 Qs), Tcs_prime_2027.pdf (pp. 106–108), TUF.",
@@ -170,6 +170,86 @@
         "solution": "In reverse order, moving left→right means subtracting: 15th from left = 27−15 = 12th letter (L). 6th to its right = 12−6 = 6th letter = F.",
         "hinglishSolution": "Ulte alphabet (Z→A) mein 'left se 15th ke right mein 6th' matlab Left se 15+6 = 21st position! Normal alphabet mein convert karne ke liye 27 − 21 = 6 → F.",
         "trick": "Reverse alphabet shortcut: Left+Right positions add/subtract karke end mein sirf '27 − result' kar do!"
+      },
+      {
+        "id": "r-cd2-11",
+        "type": "mcq",
+        "topic": "Forward Shift (+3)",
+        "question": "If 'CLOUD' is coded as 'FORXG', how is 'STORM' coded?",
+        "options": [
+          "VWRUP",
+          "VWURP",
+          "UVRUP",
+          "VWSUP"
+        ],
+        "correctIndex": 0,
+        "solution": "Each letter shifts +3: S+3=V, T+3=W, O+3=R, R+3=U, M+3=P → VWRUP.",
+        "hinglishSolution": "Check every letter +3: S→V, T→W, O→R, R→U, M→P → VWRUP!",
+        "trick": "Middle letter check karna zaroori hai!"
+      },
+      {
+        "id": "r-cd2-12",
+        "type": "mcq",
+        "topic": "Backward Shift (−2)",
+        "question": "If 'BRAIN' is coded as 'ZPYGL', how is 'SMART' coded?",
+        "options": [
+          "QKYPR",
+          "QKXPR",
+          "QLYPR",
+          "QKYQR"
+        ],
+        "correctIndex": 0,
+        "solution": "Each letter shifts −2: S−2=Q, M−2=K, A−2=Y, R−2=P, T−2=R → QKYPR.",
+        "hinglishSolution": "Har letter −2: S→Q, M→K, A→Y (wrap), R→P, T→R → QKYPR!",
+        "trick": "A − 2 = Y, B − 2 = Z."
+      },
+      {
+        "id": "r-cd2-13",
+        "type": "mcq",
+        "topic": "Reverse + Shift",
+        "question": "If 'TABLE' is coded as 'ELBAT', wait—if 'PENCIL' is coded as 'LICNEP', how is 'MOBILE' coded?",
+        "options": [
+          "ELIBOM",
+          "ELOBIM",
+          "ELIBMO",
+          "OLIBEM"
+        ],
+        "correctIndex": 0,
+        "solution": "Simple word reversal: M-O-B-I-L-E reversed = E-L-I-B-O-M.",
+        "hinglishSolution": "Poora word ulta likh diya! MOBILE ulta = ELIBOM!",
+        "trick": "Same letters different order = arrangement/reversal pattern!"
+      },
+      {
+        "id": "r-cd2-14",
+        "type": "mcq",
+        "topic": "Chinese Coding",
+        "question": "In a code: 'nik ma de' = 'he has come', 'ma re pa' = 'come here fast', 'pa ti de' = 'he is fast'. What is the code for 'come'?",
+        "options": [
+          "nik",
+          "ma",
+          "de",
+          "pa"
+        ],
+        "correctIndex": 1,
+        "solution": "'come' is common only to sentences 1 & 2; 'ma' is the only common code word.",
+        "hinglishSolution": "Sentence 1 & 2 mein common word = 'come', common code = 'ma'!",
+        "trick": "Common word matching — zero calculation!"
+      },
+      {
+        "id": "r-cd2-15",
+        "type": "mcq",
+        "topic": "Outer Pair Swap",
+        "question": "In a code where the first two letters swap and the last two letters swap while the middle two stay fixed, how is 'SILVER' coded?",
+        "options": [
+          "ISLVER",
+          "ISLERV",
+          "ISLVRE",
+          "SILVRE"
+        ],
+        "correctIndex": 2,
+        "solution": "SI→IS, LV→LV (fixed), ER→RE → ISLVRE.",
+        "hinglishSolution": "Pehle 2 swap (SI→IS), beech ke 2 same (LV), last 2 swap (ER→RE) → ISLVRE!",
+        "trick": "Verify every letter pair position carefully!"
       }
     ]
   }

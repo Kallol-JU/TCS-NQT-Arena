@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-ts-01",
+  "title": "TSD, Trains, Boats & Races — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "TSD, Trains, Boats & Races",
+  "chapterOrder": 10,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Problems on Trains (Primary), Syllabus Module 12 (2–3 Qs), Tcs_prime_2027.pdf (pp. 59–64).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-ts1-01",
+        "type": "mcq",
+        "topic": "Train & Pole (IndiaBIX)",
+        "question": "A train running at the speed of 60 km/hr crosses a pole in 9 seconds. What is the length of the train?",
+        "options": [
+          "120 m",
+          "150 m",
+          "180 m",
+          "324 m"
+        ],
+        "correctIndex": 1,
+        "solution": "Speed = 60 × 5/18 = 50/3 m/s. Length = (50/3) × 9 = 150 m.",
+        "hinglishSolution": "km/h → m/s ke liye 5/18 se multiply karo: 60×5/18 = 50/3 m/s. Length = (50/3)×9 = 150 m!",
+        "trick": "5/18 conversion rat lo! Pole cross = train ki apni length."
+      },
+      {
+        "id": "a-ts1-02",
+        "type": "mcq",
+        "topic": "Train & Running Man (IndiaBIX)",
+        "question": "A train 125 m long passes a man running at 5 km/hr in the same direction in 10 seconds. The speed of the train is:",
+        "options": [
+          "45 km/hr",
+          "50 km/hr",
+          "54 km/hr",
+          "55 km/hr"
+        ],
+        "correctIndex": 1,
+        "solution": "Relative speed = 125/10 = 12.5 m/s = 12.5 × 18/5 = 45 km/hr. Train speed = 45 + 5 = 50 km/hr.",
+        "hinglishSolution": "Same direction → speed minus hoti hai. Rel speed = 125÷10 = 12.5 m/s = 45 km/h. Train = 45 + 5 = 50 km/h!",
+        "trick": "Same = subtract | Opposite = add!"
+      },
+      {
+        "id": "a-ts1-03",
+        "type": "mcq",
+        "topic": "Train & Bridge (IndiaBIX)",
+        "question": "The length of a bridge which a train 130 m long travelling at 45 km/hr can cross in 30 seconds is:",
+        "options": [
+          "200 m",
+          "225 m",
+          "245 m",
+          "250 m"
+        ],
+        "correctIndex": 2,
+        "solution": "Speed = 45 × 5/18 = 12.5 m/s. Total dist = 12.5 × 30 = 375 m. Bridge = 375 − 130 = 245 m.",
+        "hinglishSolution": "45 km/h = 12.5 m/s. 30 sec mein chali = 375 m. Bridge = 375 − 130 = 245 m!",
+        "trick": "Bridge/Platform cross karne mein Total Distance = Train + Bridge!"
+      },
+      {
+        "id": "a-ts1-04",
+        "type": "mcq",
+        "topic": "Two Trains Ratio (IndiaBIX)",
+        "question": "Two trains running in opposite directions cross a man standing on the platform in 27 s and 17 s respectively and cross each other in 23 s. The ratio of their speeds is:",
+        "options": [
+          "1 : 3",
+          "3 : 2",
+          "3 : 4",
+          "2 : 3"
+        ],
+        "correctIndex": 1,
+        "solution": "By alligation on crossing times: (23−17) : (27−23) = 6 : 4 = 3 : 2.",
+        "hinglishSolution": "Direct alligation trick! (23−17) : (27−23) = 6 : 4 = 3 : 2!",
+        "trick": "IndiaBIX superstar! Time pe seedha alligation lagao → speeds ka ratio!"
+      },
+      {
+        "id": "a-ts1-05",
+        "type": "mcq",
+        "topic": "Platform Length (IndiaBIX)",
+        "question": "A train passes a station platform in 36 seconds and a man standing on the platform in 20 seconds. If the speed of the train is 54 km/hr, what is the length of the platform?",
+        "options": [
+          "120 m",
+          "240 m",
+          "300 m",
+          "360 m"
+        ],
+        "correctIndex": 1,
+        "solution": "Speed = 54 × 5/18 = 15 m/s. Extra time for platform = 36 − 20 = 16 s. Platform = 15 × 16 = 240 m.",
+        "hinglishSolution": "54 km/h = 15 m/s. Platform ke liye EXTRA time = 36 − 20 = 16 s. Length = 15 × 16 = 240 m!",
+        "trick": "Platform length = Speed × (Platform Time − Man Time)!"
+      },
+      {
+        "id": "a-ts1-06",
+        "type": "mcq",
+        "topic": "Pole then Platform (IndiaBIX)",
+        "question": "A train 240 m long passes a pole in 24 seconds. How long will it take to pass a platform 650 m long?",
+        "options": [
+          "65 s",
+          "89 s",
+          "100 s",
+          "120 s"
+        ],
+        "correctIndex": 1,
+        "solution": "Speed = 240/24 = 10 m/s. Time = (240 + 650) / 10 = 89 seconds.",
+        "hinglishSolution": "Speed = 240÷24 = 10 m/s. Platform time = 650÷10 = 65s extra → Total = 24 + 65 = 89 s!",
+        "trick": "Total distance = 890 m ÷ 10 = 89 s!"
+      },
+      {
+        "id": "a-ts1-07",
+        "type": "mcq",
+        "topic": "Parallel Equal Trains (IndiaBIX)",
+        "question": "Two trains of equal length run on parallel lines in the same direction at 46 km/hr and 36 km/hr. The faster passes the slower in 36 seconds. Length of each train is:",
+        "options": [
+          "50 m",
+          "72 m",
+          "80 m",
+          "82 m"
+        ],
+        "correctIndex": 0,
+        "solution": "Rel speed = 10 × 5/18 = 25/9 m/s. 2L = (25/9)×36 = 100 m → L = 50 m.",
+        "hinglishSolution": "Rel speed = 10 km/h = 25/9 m/s. Total dist (2L) = 25/9 × 36 = 100 m → Har train = 50 m!",
+        "trick": "Do equal trains cross karein to distance = 2L!"
+      },
+      {
+        "id": "a-ts1-08",
+        "type": "mcq",
+        "topic": "Crossing a Bridge (IndiaBIX)",
+        "question": "A train 360 m long runs at 45 km/hr. In what time will it pass a bridge 140 m long?",
+        "options": [
+          "40 s",
+          "42 s",
+          "45 s",
+          "48 s"
+        ],
+        "correctIndex": 0,
+        "solution": "Total dist = 500 m. Speed = 45×5/18 = 12.5 m/s. Time = 500 / 12.5 = 40 s.",
+        "hinglishSolution": "Total distance = 360+140 = 500 m. Speed = 12.5 m/s. Time = 500 ÷ 12.5 = 40 s!",
+        "trick": "500 × 2 / 25 = 40!"
+      },
+      {
+        "id": "a-ts1-09",
+        "type": "mcq",
+        "topic": "Opposite Trains (IndiaBIX)",
+        "question": "Two trains move in opposite directions at 60 km/hr and 90 km/hr. Their lengths are 1.10 km and 0.90 km. Time taken to cross each other in seconds is:",
+        "options": [
+          "36 s",
+          "45 s",
+          "48 s",
+          "49 s"
+        ],
+        "correctIndex": 2,
+        "solution": "Total dist = 2000 m. Rel speed = 150×5/18 = 125/3 m/s. Time = 2000×3/125 = 48 s.",
+        "hinglishSolution": "Total dist = 2 km = 2000 m. Rel speed = 150 km/h = 125/3 m/s. Time = 6000÷125 = 48 s!",
+        "trick": "Opposite direction → speeds ADD karo!"
+      },
+      {
+        "id": "a-ts1-10",
+        "type": "mcq",
+        "topic": "Jogger & Train (IndiaBIX)",
+        "question": "A jogger running at 9 km/hr is 240 m ahead of the engine of a 120 m long train running at 45 km/hr in the same direction. In how much time will the train pass the jogger?",
+        "options": [
+          "3.6 s",
+          "18 s",
+          "36 s",
+          "72 s"
+        ],
+        "correctIndex": 2,
+        "solution": "Rel speed = (45−9) = 36 km/hr = 10 m/s. Total dist = 240 + 120 = 360 m. Time = 360 / 10 = 36 s.",
+        "hinglishSolution": "Rel speed = 36 km/h = 10 m/s. Distance = 240 (gap) + 120 (train) = 360 m. Time = 360÷10 = 36 s!",
+        "trick": "36 km/h = 10 m/s aur 18 km/h = 5 m/s — direct yaad rakho!"
+      },
+      {
+        "id": "a-ts1-11",
+        "type": "mcq",
+        "topic": "km/h to m/s",
+        "question": "Convert 90 km/hr into metres per second (m/s).",
+        "options": [
+          "20 m/s",
+          "22 m/s",
+          "25 m/s",
+          "30 m/s"
+        ],
+        "correctIndex": 2,
+        "solution": "90 × 5/18 = 25 m/s.",
+        "hinglishSolution": "18 km/h = 5 m/s → 90 = 5×18 → 5×5 = 25 m/s!",
+        "trick": "18-table trick!"
+      },
+      {
+        "id": "a-ts1-12",
+        "type": "mcq",
+        "topic": "m/s to km/h",
+        "question": "Convert 15 m/s into km/hr.",
+        "options": [
+          "45 km/hr",
+          "50 km/hr",
+          "54 km/hr",
+          "60 km/hr"
+        ],
+        "correctIndex": 2,
+        "solution": "15 × 18/5 = 54 km/hr.",
+        "hinglishSolution": "5 m/s = 18 km/h → 15 = 3×5 → 3×18 = 54 km/h!",
+        "trick": "×18/5!"
+      },
+      {
+        "id": "a-ts1-13",
+        "type": "mcq",
+        "topic": "Meeting Time",
+        "question": "Two cars start from towns 300 km apart towards each other at 40 km/h and 60 km/h. They meet after:",
+        "options": [
+          "2 hrs",
+          "2.5 hrs",
+          "3 hrs",
+          "4 hrs"
+        ],
+        "correctIndex": 2,
+        "solution": "300 / (40 + 60) = 3 hours.",
+        "hinglishSolution": "Rel speed = 100 km/h. Time = 300÷100 = 3 hrs!",
+        "trick": "Opposite → add speeds!"
+      },
+      {
+        "id": "a-ts1-14",
+        "type": "mcq",
+        "topic": "Circular Track Meet",
+        "question": "On a 600 m circular track, A runs at 6 m/s and B at 4 m/s in opposite directions. They first meet after:",
+        "options": [
+          "40 s",
+          "50 s",
+          "60 s",
+          "100 s"
+        ],
+        "correctIndex": 2,
+        "solution": "600 / (6 + 4) = 60 seconds.",
+        "hinglishSolution": "Opposite → 6+4 = 10 m/s. Time = 600÷10 = 60 s!",
+        "trick": "Track length ÷ relative speed!"
+      },
+      {
+        "id": "a-ts1-15",
+        "type": "mcq",
+        "topic": "Same Time Distance",
+        "question": "A covers 120 km in 2 hrs. How far does it travel in 5 hrs at the same speed?",
+        "options": [
+          "240 km",
+          "280 km",
+          "300 km",
+          "360 km"
+        ],
+        "correctIndex": 2,
+        "solution": "Speed = 60 km/h → 60×5 = 300 km.",
+        "hinglishSolution": "60 km/h × 5 = 300 km!",
+        "trick": "D = S × T."
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-pc-01",
+  "title": "Advanced P&C & Counting — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Advanced P&C & Counting",
+  "chapterOrder": 1,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT/Prime PYQs (PrepInsta), Tcs_prime_2027.pdf (pp. 75–79), IndiaBIX.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-pc-01",
+        "type": "mcq",
+        "topic": "TCS NQT PYQ (Plates)",
+        "question": "How many vehicle registration numbers (1 to 5 digits long, no repetition) can be formed using the digits 1, 2, 3, 4, 5?",
+        "options": [
+          "205",
+          "300",
+          "325",
+          "360"
+        ],
+        "correctIndex": 2,
+        "solution": "⁵P₁ + ⁵P₂ + ⁵P₃ + ⁵P₄ + ⁵P₅ = 5 + 20 + 60 + 120 + 120 = 325.",
+        "hinglishSolution": "Har length alag gino: 1-digit=5, 2-digit=5×4=20, 3-digit=60, 4-digit=120, 5-digit=120. Total = 325!",
+        "trick": "Exact TCS NQT PrepInsta PYQ!"
+      },
+      {
+        "id": "aq-pc-02",
+        "type": "mcq",
+        "topic": "TCS NQT PYQ (Circle)",
+        "question": "There are 20 persons sitting in a circle: 18 men and 2 sisters. In how many ways can they sit so that the two sisters are NOT sitting next to each other?",
+        "options": [
+          "19! − 18!",
+          "18! × 17",
+          "18! × 18",
+          "19! − 2×18!"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = (20−1)! = 19!. Together = (19−1)! × 2! = 2×18!. Separated = 19! − 2×18! = 18!(19 − 2) = 17 × 18!.",
+        "hinglishSolution": "Total = 19!. Saath = 18! × 2! (bundle). Alag = 19! − 2×18! = 18!(19−2) = 17 × 18!",
+        "trick": "Factor out (n−2)! immediately to simplify!"
+      },
+      {
+        "id": "aq-pc-03",
+        "type": "mcq",
+        "topic": "TCS NQT PYQ (Queue Order)",
+        "question": "In how many ways can 4 particular persons A, B, C, D and 6 others stand in a queue so that A is before B, B before C, and C before D (not necessarily adjacent)?",
+        "options": [
+          "10! − 4!",
+          "10! / 4!",
+          "6! × 4!",
+          "10C4 × 6"
+        ],
+        "correctIndex": 1,
+        "solution": "Total permutations = 10!. Among the 4! relative orders of (A,B,C,D), exactly 1 satisfies A < B < C < D → 10! / 4!.",
+        "hinglishSolution": "Total = 10!. A,B,C,D ki sirf 1 order valid hai out of 4! → 10! ÷ 4!",
+        "trick": "Relative order restriction on k items → divide total by k!"
+      },
+      {
+        "id": "aq-pc-04",
+        "type": "mcq",
+        "topic": "TCS NQT PYQ (Triangles)",
+        "question": "There are 10 points on straight line AB and 8 points on straight line AC (none of them being point A). How many triangles can be formed using these points as vertices?",
+        "options": [
+          "560",
+          "640",
+          "680",
+          "720"
+        ],
+        "correctIndex": 1,
+        "solution": "(¹⁰C₂ × ⁸C₁) + (⁸C₂ × ¹⁰C₁) = (45 × 8) + (28 × 10) = 360 + 280 = 640.",
+        "hinglishSolution": "2 points ek line pe, 1 dusri pe! (¹⁰C₂×8) + (⁸C₂×10) = 360 + 280 = 640!",
+        "trick": "Verify: C(18,3) − C(10,3) − C(8,3) = 816 − 120 − 56 = 640!"
+      },
+      {
+        "id": "aq-pc-05",
+        "type": "mcq",
+        "topic": "TCS NQT PYQ (Diophantine)",
+        "question": "How many positive integer solutions (x ≥ 1, y ≥ 1) satisfy 4x + 6y = 200?",
+        "options": [
+          "15",
+          "16",
+          "17",
+          "18"
+        ],
+        "correctIndex": 1,
+        "solution": "Divide by 2: 2x + 3y = 100 → y must be even. y = 2, 4, ..., 32 (since y=34 gives x<0) → 16 solutions.",
+        "hinglishSolution": "2 se divide: 2x + 3y = 100 → y even hona chahiye! y = 2, 4, ..., 32 → total 16 solutions!",
+        "trick": "Count = (max − min)/step + 1 = (32−2)/2 + 1 = 16!"
+      },
+      {
+        "id": "aq-pc-06",
+        "type": "mcq",
+        "topic": "Derangements",
+        "question": "In how many ways can 4 letters be placed into 4 addressed envelopes such that NO letter goes into its correct envelope?",
+        "options": [
+          "6",
+          "9",
+          "11",
+          "12"
+        ],
+        "correctIndex": 1,
+        "solution": "Derangement D(4) = 4!(1 − 1/1! + 1/2! − 1/3! + 1/4!) = 24 − 24 + 12 − 4 + 1 = 9.",
+        "hinglishSolution": "Derangement rat lo: D(2)=1, D(3)=2, D(4)=9, D(5)=44!",
+        "trick": "Shortcut: D(n) = round(n! / e)!"
+      },
+      {
+        "id": "aq-pc-07",
+        "type": "mcq",
+        "topic": "Stars & Bars (≥0)",
+        "question": "In how many ways can 10 identical chocolates be distributed among 3 children if a child may get zero chocolates?",
+        "options": [
+          "36",
+          "55",
+          "66",
+          "120"
+        ],
+        "correctIndex": 2,
+        "solution": "C(n + r − 1, r − 1) = C(10 + 3 − 1, 2) = ¹²C₂ = 66.",
+        "hinglishSolution": "Identical items, distinct boxes (≥0): C(n+r−1, r−1) = ¹²C₂ = 66!",
+        "trick": "Non-negative = C(n+r−1, r−1) | Positive (≥1) = C(n−1, r−1)!"
+      },
+      {
+        "id": "aq-pc-08",
+        "type": "mcq",
+        "topic": "Stars & Bars (≥1)",
+        "question": "In how many ways can 10 identical chocolates be distributed among 3 children so that each gets AT LEAST one?",
+        "options": [
+          "28",
+          "36",
+          "45",
+          "66"
+        ],
+        "correctIndex": 1,
+        "solution": "Give 1 each first (7 left), then C(7+3−1, 2) = ⁹C₂ = 36.",
+        "hinglishSolution": "Formula for ≥1: C(n−1, r−1) = ⁹C₂ = 36!",
+        "trick": "Pehle 1-1 baant do, baaki pe ≥0 lagao!"
+      },
+      {
+        "id": "aq-pc-09",
+        "type": "mcq",
+        "topic": "Polygon Diagonals",
+        "question": "How many diagonals does a regular octagon (8 sides) have?",
+        "options": [
+          "16",
+          "20",
+          "24",
+          "28"
+        ],
+        "correctIndex": 1,
+        "solution": "n(n − 3)/2 = 8 × 5 / 2 = 20.",
+        "hinglishSolution": "Formula: n(n−3) ÷ 2 = 8×5 ÷ 2 = 20!",
+        "trick": "⁸C₂ − 8 sides = 28 − 8 = 20!"
+      },
+      {
+        "id": "aq-pc-10",
+        "type": "mcq",
+        "topic": "Repeated Word (Prime)",
+        "question": "How many distinct permutations can be made from the letters of 'MISSISSIPPI'?",
+        "options": [
+          "17,325",
+          "34,650",
+          "69,300",
+          "3,465"
+        ],
+        "correctIndex": 1,
+        "solution": "11! / (4! 4! 2!) = 39,916,800 / (24×24×2) = 34,650.",
+        "hinglishSolution": "M(1), I(4), S(4), P(2) → 11! ÷ (4!×4!×2!) = 34,650!",
+        "trick": "Rat lo: MISSISSIPPI = 34,650 (bahut popular exam value)!"
+      },
+      {
+        "id": "aq-pc-11",
+        "type": "mcq",
+        "topic": "Distinct Balls → Boxes",
+        "question": "In how many ways can 5 distinct balls be placed into 3 distinct boxes (boxes may be empty)?",
+        "options": [
+          "125",
+          "150",
+          "243",
+          "60"
+        ],
+        "correctIndex": 2,
+        "solution": "Each of the 5 balls has 3 choices → 3⁵ = 243.",
+        "hinglishSolution": "Har ball ke paas 3 box options hain → 3×3×3×3×3 = 3⁵ = 243!",
+        "trick": "Power rule: (Choices)^(Items) = 3⁵ (NOT 5³)!"
+      },
+      {
+        "id": "aq-pc-12",
+        "type": "mcq",
+        "topic": "Circular Alternating",
+        "question": "In how many ways can 4 boys and 4 girls sit around a circular table so that they alternate (no two same gender adjacent)?",
+        "options": [
+          "72",
+          "144",
+          "288",
+          "576"
+        ],
+        "correctIndex": 1,
+        "solution": "Seat 4 boys first in (4−1)! = 6 ways. Place 4 girls in the 4 gaps in 4! = 24 ways. Total = 6 × 24 = 144.",
+        "hinglishSolution": "Pehle 4 boys circle mein: (4−1)! = 6. Unke beech ke 4 gaps mein 4 girls: 4! = 24. Total = 144!",
+        "trick": "Circular alternate = (n−1)! × n!"
+      },
+      {
+        "id": "aq-pc-13",
+        "type": "mcq",
+        "topic": "Collinear Triangles",
+        "question": "Given 10 points in a plane of which 4 are collinear, how many distinct triangles can be formed?",
+        "options": [
+          "112",
+          "116",
+          "120",
+          "124"
+        ],
+        "correctIndex": 1,
+        "solution": "¹⁰C₃ − ⁴C₃ = 120 − 4 = 116.",
+        "hinglishSolution": "Total ¹⁰C₃ (120) − collinear ⁴C₃ (4) = 116 triangles!",
+        "trick": "Collinear points se triangle nahi banta, straight line banti hai!"
+      },
+      {
+        "id": "aq-pc-14",
+        "type": "mcq",
+        "topic": "Double Round Robin",
+        "question": "In a tournament with 6 teams, every team plays every other team twice. How many total matches are played?",
+        "options": [
+          "15",
+          "25",
+          "30",
+          "36"
+        ],
+        "correctIndex": 2,
+        "solution": "n(n − 1) = 6 × 5 = 30.",
+        "hinglishSolution": "Single round = ⁿC₂ = 15. Double round = 2 × 15 = 30!",
+        "trick": "Double round robin = n(n−1)!"
+      },
+      {
+        "id": "aq-pc-15",
+        "type": "mcq",
+        "topic": "Dictionary Rank",
+        "question": "If all permutations of 'CAT' are arranged alphabetically, what is the rank of 'CAT'?",
+        "options": [
+          "2nd",
+          "3rd",
+          "4th",
+          "5th"
+        ],
+        "correctIndex": 1,
+        "solution": "Alphabetical order: 1. ACT, 2. ATC, 3. CAT → 3rd.",
+        "hinglishSolution": "A se start hone wale = 2! = 2 (ACT, ATC). Agla C-A-T = 3rd!",
+        "trick": "Alphabetically letters sort karo aur smaller letters count karo!"
+      }
+    ]
+  }
+}

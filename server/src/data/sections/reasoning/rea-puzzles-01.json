@@ -5,7 +5,7 @@
   "chapter": "Puzzles (Floors, Attributes & Order)",
   "chapterOrder": 7,
   "mockNumber": 1,
-  "durationSec": 1080,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 135–137).",
@@ -154,6 +154,102 @@
         "solution": "Chetan is on floor 3. Above him are floors 4 (Farhan), 5 (Esha), and 6 (Divya) — 3 persons.",
         "hinglishSolution": "Chetan floor 3 pe hai → upar floors 4, 5, 6 = 3 persons.",
         "trick": "Floors above k = Total − k = 6 − 3 = 3."
+      },
+      {
+        "id": "r-pz1-10",
+        "type": "mcq",
+        "topic": "Floor Puzzle",
+        "question": "Five friends A, B, C, D, E live on floors 1–5 (1=bottom). E is on floor 5. A is directly below E. C is on floor 1. B is above D. Who lives on floor 3?",
+        "options": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "correctIndex": 1,
+        "solution": "5:E, 4:A, 1:C. Remaining floors 2 & 3 go to D (lower) and B (higher) → Floor 3 = B.",
+        "hinglishSolution": "Fix: 5=E, 4=A, 1=C. Bacha 2 aur 3 (B>D) → 3=B, 2=D!",
+        "trick": "Pehle absolute/definite positions fix karo!"
+      },
+      {
+        "id": "r-pz1-11",
+        "type": "mcq",
+        "topic": "Height Order",
+        "question": "P is taller than Q. R is shorter than Q. S is taller than P. Who is the second tallest?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 0,
+        "solution": "Order: S > P > Q > R. Second tallest = P.",
+        "hinglishSolution": "Chain: S > P > Q > R. Second tallest = P!",
+        "trick": "Inequality symbol (<, >) se ek line mein likho."
+      },
+      {
+        "id": "r-pz1-12",
+        "type": "mcq",
+        "topic": "Day Scheduling",
+        "question": "Four exams (Math, Physics, Chem, CS) are held Mon–Thu. CS is on Thursday. Physics is before Math, and Math is immediately before Chem. Which exam is on Monday?",
+        "options": [
+          "Math",
+          "Physics",
+          "Chem",
+          "CS"
+        ],
+        "correctIndex": 1,
+        "solution": "Only order satisfying all rules: Mon=Physics, Tue=Math, Wed=Chem, Thu=CS.",
+        "hinglishSolution": "Thu=CS fixed. Physics < Math, aur (Math, Chem) ek saath → Mon=Physics, Tue=Math, Wed=Chem!",
+        "trick": "Adjacent items ko block (MC) bana kar fit karo!"
+      },
+      {
+        "id": "r-pz1-13",
+        "type": "mcq",
+        "topic": "Box Stack",
+        "question": "Six boxes stacked vertically: Red is at the bottom. Blue is immediately above Red. Yellow is at the top. Green is directly below Yellow. Orange is above Purple. Which box is 3rd from bottom?",
+        "options": [
+          "Orange",
+          "Purple",
+          "Green",
+          "Blue"
+        ],
+        "correctIndex": 1,
+        "solution": "1:Red, 2:Blue, 6:Yellow, 5:Green. Remaining 3 & 4 → 3:Purple, 4:Orange. So 3rd from bottom = Purple.",
+        "hinglishSolution": "1=Red, 2=Blue, 6=Yellow, 5=Green. Remaining 3 & 4: Purple(3), Orange(4) → 3rd from bottom = Purple!",
+        "trick": "Number slots 1–6 vertically and strike out filled ones."
+      },
+      {
+        "id": "r-pz1-14",
+        "type": "mcq",
+        "topic": "Salary Order",
+        "question": "A earns more than B but less than C. D earns less than B. E earns more than C. Who earns the LEAST?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctIndex": 3,
+        "solution": "E > C > A > B > D. Least = D.",
+        "hinglishSolution": "E > C > A > B > D → sabse kam D!",
+        "trick": "Chain inequalities left-to-right!"
+      },
+      {
+        "id": "r-pz1-15",
+        "type": "mcq",
+        "topic": "Color Match",
+        "question": "A, B, C like Red, Blue, Green (one each). A doesn't like Red or Blue. B doesn't like Red. Who likes Blue?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "A must like Green. Since B doesn't like Red (and Green is taken), B likes Blue. C likes Red.",
+        "hinglishSolution": "Elimination: A = Green → B (not Red) = Blue → C = Red!",
+        "trick": "Process of elimination table banake 5 sec mein solve!"
       }
     ]
   }

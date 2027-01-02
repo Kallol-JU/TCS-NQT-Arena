@@ -5,7 +5,7 @@
   "chapter": "Seating Arrangements (Linear & Circular)",
   "chapterOrder": 6,
   "mockNumber": 3,
-  "durationSec": 1080,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (Mocks 1–3).",
@@ -154,6 +154,102 @@
         "solution": "Total 6 people minus A and D = 4 remaining, split equally on both sides → 2 on each side.",
         "hinglishSolution": "6 − 2 (A aur D) = 4 log bache. Dono sides equal batenge → 4 / 2 = 2 log har side!",
         "trick": "Even circle mein opposite logo ke beech har side (N/2 − 1) log hote hain."
+      },
+      {
+        "id": "r-st3-10",
+        "type": "mcq",
+        "topic": "Exact Middle",
+        "question": "A, B, C, D, E, F, G sit in a row facing North. Who is at the exact middle position?",
+        "options": [
+          "3rd",
+          "4th",
+          "5th",
+          "None"
+        ],
+        "correctIndex": 1,
+        "solution": "(7 + 1) / 2 = 4th.",
+        "hinglishSolution": "Odd n → middle = (n+1)/2 = 4th!",
+        "trick": "Formula: (n+1)/2."
+      },
+      {
+        "id": "r-st3-11",
+        "type": "mcq",
+        "topic": "Circular Facing Centre (Left)",
+        "question": "Four people sit clockwise as A, B, C, D facing the centre. Who sits to the immediate LEFT of B?",
+        "options": [
+          "A",
+          "C",
+          "D",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "Facing centre, Left = Clockwise. Clockwise after B is C.",
+        "hinglishSolution": "Centre face → Left = Clockwise! B ke baad CW = C!",
+        "trick": "Centre: Left = CW, Right = ACW!"
+      },
+      {
+        "id": "r-st3-12",
+        "type": "mcq",
+        "topic": "Linear Ends",
+        "question": "Five friends P, Q, R, S, T sit facing North. P is at the left end, S is at the right end, T is in the exact middle, and R is immediately right of P. Who sits immediately left of S?",
+        "options": [
+          "Q",
+          "R",
+          "T",
+          "P"
+        ],
+        "correctIndex": 0,
+        "solution": "Order: P – R – T – Q – S. Immediately left of S is Q.",
+        "hinglishSolution": "Slots: P(1), R(2), T(3), Q(4), S(5) → S ke exact left = Q!",
+        "trick": "Fill fixed slots first, last empty seat = remaining person!"
+      },
+      {
+        "id": "r-st3-13",
+        "type": "mcq",
+        "topic": "Bench Seating",
+        "question": "Four students sit on a bench: M is to the right of K. L is to the left of K. N is to the right of M. Who is sitting 2nd from the left?",
+        "options": [
+          "K",
+          "L",
+          "M",
+          "N"
+        ],
+        "correctIndex": 0,
+        "solution": "L – K – M – N. 2nd from left is K.",
+        "hinglishSolution": "Order: L, K, M, N → left se 2nd = K!",
+        "trick": "Chain pairs."
+      },
+      {
+        "id": "r-st3-14",
+        "type": "mcq",
+        "topic": "Circular 6 (Adjacent)",
+        "question": "Six friends sit around a circle facing centre. P is between Q and R. S is opposite P. If Q is clockwise from P, who is anticlockwise from P?",
+        "options": [
+          "R",
+          "S",
+          "Q",
+          "T"
+        ],
+        "correctIndex": 0,
+        "solution": "Since P is strictly between Q and R, the other neighbour is R.",
+        "hinglishSolution": "P, Q aur R ke beech hai → dusra neighbour R hi hoga!",
+        "trick": "Neighbour elimination."
+      },
+      {
+        "id": "r-st3-15",
+        "type": "mcq",
+        "topic": "Diagonal Square Table",
+        "question": "Four people sit at the 4 corners of a square facing the centre: A (NW), B (NE), C (SE), D (SW). Who sits diagonally opposite to B?",
+        "options": [
+          "A",
+          "C",
+          "D",
+          "None"
+        ],
+        "correctIndex": 2,
+        "solution": "NE is diagonally opposite to SW → D.",
+        "hinglishSolution": "NE ka exact diagonal = SW (D)!",
+        "trick": "Diagonal pairs: NW↔SE, NE↔SW!"
       }
     ]
   }

@@ -5,7 +5,7 @@
   "chapter": "Seating Arrangements (Linear & Circular)",
   "chapterOrder": 6,
   "mockNumber": 1,
-  "durationSec": 1080,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (5–10 Qs), Tcs_prime_2027.pdf (pp. 129–131).",
@@ -154,6 +154,102 @@
         "solution": "Ends: T(1) and S(5). Remaining: Q – P – R. Full row: T – Q – P – R – S. Middle is P.",
         "hinglishSolution": "Ends fix karo: [1:T] _ _ _ [5:S]. Beech mein order diya hai Q – P – R. Full row: T – Q – P – R – S. Middle = P!",
         "trick": "Fixed endpoints ko sabse pehle rakho, beech ki chain seedha slide in ho jati hai."
+      },
+      {
+        "id": "r-st1-10",
+        "type": "mcq",
+        "topic": "Linear Ends",
+        "question": "Five friends A, B, C, D, E sit in a row facing North. A is at the left end. E is at the right end. C is in the exact middle. B is between A and C. Who is immediately right of C?",
+        "options": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "correctIndex": 2,
+        "solution": "Row: A – B – C – D – E. Immediately right of C is D.",
+        "hinglishSolution": "Row banao: A, B, C, D, E → C ke exact right mein D!",
+        "trick": "Facing North: Left=west, Right=east."
+      },
+      {
+        "id": "r-st1-11",
+        "type": "mcq",
+        "topic": "Circular Facing Center (4)",
+        "question": "Four friends P, Q, R, S sit around a circular table facing the centre. P sits opposite R. Q is to the immediate right of P. Who is to the immediate left of P?",
+        "options": [
+          "Q",
+          "R",
+          "S",
+          "Cannot be determined"
+        ],
+        "correctIndex": 2,
+        "solution": "P opposite R; Q on P's right → remaining seat (P's left) is S.",
+        "hinglishSolution": "4 seats: P(bottom), R(top), Q(right) → bacha S (left)!",
+        "trick": "4-seat circle mein opposite pair fix karke baaki fill karo."
+      },
+      {
+        "id": "r-st1-12",
+        "type": "mcq",
+        "topic": "Linear Row (Facing South)",
+        "question": "A, B, C sit in a row facing SOUTH. B is to the left of A (from viewer's perspective? No, person's own left = East when facing South). If C is in the middle and A is at the West end, who is at the East end?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "Cannot be determined"
+        ],
+        "correctIndex": 1,
+        "solution": "Row slots (West to East): A – C – B → East end is B.",
+        "hinglishSolution": "3 slots: A (West), C (middle) → bacha B (East)!",
+        "trick": "Facing South ke liye apna page ulta ghumake dekho!"
+      },
+      {
+        "id": "r-st1-13",
+        "type": "mcq",
+        "topic": "Circular 6 Seats",
+        "question": "Six friends A–F sit around a circle facing the centre. A is opposite D. B is immediately right of A. F is immediately left of A. C is opposite F. Who sits between D and F?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "correctIndex": 3,
+        "solution": "Clockwise from A: A – F – E – D – C – B. Between D and F sits E.",
+        "hinglishSolution": "Opposite pairs: A↔D, F↔C → bachi seat D aur F ke beech E ki hai!",
+        "trick": "6-seat circle mein 3 opposite pairs hoti hain!"
+      },
+      {
+        "id": "r-st1-14",
+        "type": "mcq",
+        "topic": "Linear Adjacent",
+        "question": "P, Q, R, S sit in a row facing North. Q sits next to P and R. S sits at the extreme right end. If P is at the extreme left end, who sits 2nd from the right?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 2,
+        "solution": "P – Q – R – S. 2nd from right is R.",
+        "hinglishSolution": "Order: P, Q, R, S → right se 2nd = R!",
+        "trick": "P aur S ends fix karke Q-R fill karo."
+      },
+      {
+        "id": "r-st1-15",
+        "type": "mcq",
+        "topic": "Middle of 5",
+        "question": "Five books M, N, O, P, Q are arranged in a row. M is left of N. O is right of N. P is left of M. Q is right of O. Which book is in the middle?",
+        "options": [
+          "M",
+          "N",
+          "O",
+          "P"
+        ],
+        "correctIndex": 1,
+        "solution": "P – M – N – O – Q. Middle = N.",
+        "hinglishSolution": "Left→Right: P, M, N, O, Q → middle book = N!",
+        "trick": "Chain link: P-M-N-O-Q!"
       }
     ]
   }

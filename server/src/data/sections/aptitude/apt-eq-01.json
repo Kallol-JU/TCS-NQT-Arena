@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-eq-01",
+  "title": "Quadratic, Linear & Cubic Equations — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Quadratic, Linear & Cubic Equations",
+  "chapterOrder": 13,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 15 (2–3 Qs), Tcs_prime_2027.pdf (pp. 70–74).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-eq1-01",
+        "type": "mcq",
+        "topic": "Quadratic Roots",
+        "question": "Find the roots of x² − 7x + 12 = 0.",
+        "options": [
+          "2, 6",
+          "3, 4",
+          "−3, −4",
+          "1, 12"
+        ],
+        "correctIndex": 1,
+        "solution": "(x − 3)(x − 4) = 0 → x = 3, 4.",
+        "hinglishSolution": "Do numbers jinka sum 7 aur product 12 ho: 3 aur 4! Sign reverse → +3, +4.",
+        "trick": "b negative aur c positive → dono roots POSITIVE!"
+      },
+      {
+        "id": "a-eq1-02",
+        "type": "mcq",
+        "topic": "Compare x & y",
+        "question": "I: x² − 5x + 6 = 0   II: y² − 9y + 20 = 0. Choose the correct relation.",
+        "options": [
+          "x > y",
+          "x < y",
+          "x ≥ y",
+          "x ≤ y"
+        ],
+        "correctIndex": 1,
+        "solution": "x = 2, 3 and y = 4, 5. Both values of x are strictly less than both values of y → x < y.",
+        "hinglishSolution": "x = {2, 3} | y = {4, 5}. Saare x chhote hain saare y se → x < y!",
+        "trick": "Roots nikaal ke direct sign check karo!"
+      },
+      {
+        "id": "a-eq1-03",
+        "type": "mcq",
+        "topic": "Nature of Roots",
+        "question": "What is the nature of the roots of 2x² − 4x + 2 = 0?",
+        "options": [
+          "Two distinct real roots",
+          "Equal real roots",
+          "No real roots",
+          "Complex conjugates"
+        ],
+        "correctIndex": 1,
+        "solution": "D = b² − 4ac = (−4)² − 4(2)(2) = 16 − 16 = 0 → Real and equal roots.",
+        "hinglishSolution": "Discriminant D = b² − 4ac = 16 − 16 = 0 → Real aur EQUAL roots!",
+        "trick": "D > 0: distinct real | D = 0: equal real | D < 0: imaginary!"
+      },
+      {
+        "id": "a-eq1-04",
+        "type": "mcq",
+        "topic": "Sum & Product of Roots",
+        "question": "For 3x² − 9x + 6 = 0, what is the sum of its roots?",
+        "options": [
+          "−3",
+          "2",
+          "3",
+          "9"
+        ],
+        "correctIndex": 2,
+        "solution": "Sum = −b/a = −(−9)/3 = 3.",
+        "hinglishSolution": "Sum of roots = −b/a = 9/3 = 3!",
+        "trick": "α+β = −b/a | αβ = c/a."
+      },
+      {
+        "id": "a-eq1-05",
+        "type": "mcq",
+        "topic": "Sum of Squares of Roots",
+        "question": "If α and β are the roots of x² − 5x + 6 = 0, find α² + β².",
+        "options": [
+          "11",
+          "13",
+          "19",
+          "25"
+        ],
+        "correctIndex": 1,
+        "solution": "α+β = 5, αβ = 6. α² + β² = (α+β)² − 2αβ = 25 − 12 = 13.",
+        "hinglishSolution": "Roots seedha 2 aur 3 hain! 2² + 3² = 4 + 9 = 13!",
+        "trick": "(α+β)² − 2αβ yaad rakho!"
+      },
+      {
+        "id": "a-eq1-06",
+        "type": "mcq",
+        "topic": "Linear System",
+        "question": "Solve: 2x + 3y = 17 and x − y = 1. What is x?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 2,
+        "solution": "From x − y = 1, x = y + 1. Substitute: 2(y+1) + 3y = 17 → 5y = 15 → y = 3 → x = 4.",
+        "hinglishSolution": "Option plugging ya x = y+1 daalo: 5y + 2 = 17 → y = 3 → x = 4!",
+        "trick": "Options daal ke check karna 3 second ka kaam hai!"
+      },
+      {
+        "id": "a-eq1-07",
+        "type": "mcq",
+        "topic": "Cubic Factor Theorem",
+        "question": "Which of the following is a root of the cubic equation x³ − 6x² + 11x − 6 = 0?",
+        "options": [
+          "0",
+          "−1",
+          "2",
+          "4"
+        ],
+        "correctIndex": 2,
+        "solution": "Substituting x = 2: 8 − 24 + 22 − 6 = 0.",
+        "hinglishSolution": "x = 1, 2, 3 put karo: x=2 pe 8 − 24 + 22 − 6 = 0 ✓!",
+        "trick": "Constant term (−6) ke factors (±1, ±2, ±3, ±6) hi rational roots ho sakte hain!"
+      },
+      {
+        "id": "a-eq1-08",
+        "type": "mcq",
+        "topic": "Constant-Term Sign Trick",
+        "question": "If I: x² − x − 12 = 0 and II: y² + y − 12 = 0, which holds?",
+        "options": [
+          "x > y",
+          "x < y",
+          "x = y",
+          "No relation can be established"
+        ],
+        "correctIndex": 3,
+        "solution": "x = 4, −3; y = −4, 3. Since 4 > 3 but −3 < 3, no definite relation exists.",
+        "hinglishSolution": "TRICK: Jab dono equations ka constant term (c) NEGATIVE ho, answer HAMESHA 'No relation can be established' hota hai!",
+        "trick": "GOLDEN SIGN TRICK: Both 'c' negative → 1 sec mein 'No relation' tick karo!"
+      },
+      {
+        "id": "a-eq1-09",
+        "type": "mcq",
+        "topic": "Factor Roots",
+        "question": "Find the roots of x² + 5x + 6 = 0.",
+        "options": [
+          "2, 3",
+          "−2, −3",
+          "1, 6",
+          "−1, −6"
+        ],
+        "correctIndex": 1,
+        "solution": "(x+2)(x+3) = 0 → −2, −3.",
+        "hinglishSolution": "Dono + signs → dono roots NEGATIVE (−2, −3)!",
+        "trick": "Sign rule!"
+      },
+      {
+        "id": "a-eq1-10",
+        "type": "mcq",
+        "topic": "Product of Roots",
+        "question": "What is the product of roots of 2x² + 7x − 10 = 0?",
+        "options": [
+          "−5",
+          "5",
+          "−7/2",
+          "7/2"
+        ],
+        "correctIndex": 0,
+        "solution": "c/a = −10/2 = −5.",
+        "hinglishSolution": "Product = c/a = −10/2 = −5!",
+        "trick": "Direct!"
+      },
+      {
+        "id": "a-eq1-11",
+        "type": "mcq",
+        "topic": "Linear x+y",
+        "question": "If x + y = 14 and x − y = 4, find x.",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2,
+        "solution": "x = (14+4)/2 = 9.",
+        "hinglishSolution": "(14+4) ÷ 2 = 9!",
+        "trick": "Bada = (S+D)/2!"
+      },
+      {
+        "id": "a-eq1-12",
+        "type": "mcq",
+        "topic": "Simple Linear",
+        "question": "Solve: 5x − 7 = 3x + 9.",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 2,
+        "solution": "2x = 16 → x = 8.",
+        "hinglishSolution": "2x = 16 → x = 8!",
+        "trick": "One step!"
+      },
+      {
+        "id": "a-eq1-13",
+        "type": "mcq",
+        "topic": "Compare x & y",
+        "question": "I: x² = 25   II: y = √25. Choose the relation.",
+        "options": [
+          "x > y",
+          "x < y",
+          "x ≤ y",
+          "x ≥ y"
+        ],
+        "correctIndex": 2,
+        "solution": "x = +5, −5; y = +5 (principal square root). So x ≤ y.",
+        "hinglishSolution": "x = ±5, par y = SIRF +5! Isliye x ≤ y!",
+        "trick": "Classic TCS/Bank trap: √25 = +5 ONLY!"
+      },
+      {
+        "id": "a-eq1-14",
+        "type": "mcq",
+        "topic": "Infinite Solutions",
+        "question": "For what k do 2x + 4y = 6 and x + 2y = k have infinitely many solutions?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "a₁/a₂ = b₁/b₂ = c₁/c₂ → 2 = 6/k → k = 3.",
+        "hinglishSolution": "Puri equation 2× hai → k = 6÷2 = 3!",
+        "trick": "Coincident lines!"
+      },
+      {
+        "id": "a-eq1-15",
+        "type": "mcq",
+        "topic": "Diff of Roots",
+        "question": "If α, β are roots of x² − 7x + 10 = 0, find |α − β|.",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "solution": "Roots = 5, 2 → |5 − 2| = 3.",
+        "hinglishSolution": "√(b²−4ac)/a = √(49−40) = √9 = 3!",
+        "trick": "Roots: 5 and 2!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-pl-03",
+  "title": "Profit, Loss & Discount — Mock 3",
+  "sectionKey": "aptitude",
+  "chapter": "Profit, Loss & Discount",
+  "chapterOrder": 4,
+  "mockNumber": 3,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Profit & Loss, Tcs_prime_2027.pdf (pp. 29–34), TCS NQT PYQs.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-pl3-01",
+        "type": "mcq",
+        "topic": "SP Doubled, Profit Tripled",
+        "question": "If doubling the selling price of an article triples the profit, what is the original profit percentage?",
+        "options": [
+          "50%",
+          "66.67%",
+          "100%",
+          "150%"
+        ],
+        "correctIndex": 2,
+        "solution": "2SP − CP = 3(SP − CP) → 2SP − CP = 3SP − 3CP → SP = 2CP → Profit = 100%.",
+        "hinglishSolution": "SP double karne par profit triple: 2S − C = 3(S − C) → S = 2C! CP se double bik raha hai = 100% profit!",
+        "trick": "Classic TCS NQT question — SP=2C matlab profit 100%!"
+      },
+      {
+        "id": "a-pl3-02",
+        "type": "mcq",
+        "topic": "CP from MP & Discount",
+        "question": "A shirt marked at Rs. 500 is sold at a 10% discount, yielding a 20% profit. What is the cost price?",
+        "options": [
+          "Rs. 350",
+          "Rs. 375",
+          "Rs. 400",
+          "Rs. 425"
+        ],
+        "correctIndex": 1,
+        "solution": "SP = 500 × 0.9 = 450. CP = 450 / 1.2 = Rs. 375.",
+        "hinglishSolution": "Direct ratio: CP/MP = 90/120 = 3/4. MP = 500 → CP = 500 × 3/4 = Rs. 375!",
+        "trick": "CP/MP = (100−d)/(100+p) lagao, seedha 1 step!"
+      },
+      {
+        "id": "a-pl3-03",
+        "type": "mcq",
+        "topic": "Single vs Successive Discount",
+        "question": "What is the difference between a single discount of 30% and two successive discounts of 20% and 10% on a bill of Rs. 2,000?",
+        "options": [
+          "Rs. 0",
+          "Rs. 20",
+          "Rs. 40",
+          "Rs. 60"
+        ],
+        "correctIndex": 2,
+        "solution": "Successive equivalent = 20 + 10 − 2 = 28%. Difference = (30% − 28%) = 2% of 2,000 = Rs. 40.",
+        "hinglishSolution": "20% + 10% = 28% (not 30%!). Gap = 2%. 2% of 2,000 = Rs. 40!",
+        "trick": "Difference formula: (d₁×d₂)/100 % of Bill = 2% of 2000 = 40!"
+      },
+      {
+        "id": "a-pl3-04",
+        "type": "mcq",
+        "topic": "Milk & Water Profit",
+        "question": "A milkman buys pure milk at Rs. 10 per litre, mixes water (free), and sells the mixture at Rs. 10 per litre making a 25% profit. What is the ratio of water to milk?",
+        "options": [
+          "1 : 3",
+          "1 : 4",
+          "1 : 5",
+          "2 : 5"
+        ],
+        "correctIndex": 1,
+        "solution": "Profit comes purely from water added. 25% profit = 25 parts water per 100 parts milk = 1 : 4.",
+        "hinglishSolution": "Same rate pe bech kar 25% profit = 25% paani milaya! Ratio water : milk = 25 : 100 = 1 : 4!",
+        "trick": "CP rate pe sell kare to Water : Milk = Profit% : 100!"
+      },
+      {
+        "id": "a-pl3-05",
+        "type": "mcq",
+        "topic": "Loss = CP of Articles",
+        "question": "On selling 17 balls at Rs. 720, there is a loss equal to the cost price of 5 balls. The cost price of a ball is:",
+        "options": [
+          "Rs. 45",
+          "Rs. 50",
+          "Rs. 55",
+          "Rs. 60"
+        ],
+        "correctIndex": 3,
+        "solution": "CP(17) − SP(17) = CP(5) → SP(17) = CP(12) = Rs. 720 → CP of 1 ball = 720 / 12 = Rs. 60.",
+        "hinglishSolution": "17 bechne pe 5 CP ka loss = sirf 12 balls ka CP recover hua! 12 balls = 720 → 1 ball = 720 ÷ 12 = Rs. 60!",
+        "trick": "IndiaBIX classic! Total − Loss = Recovered CP count."
+      },
+      {
+        "id": "a-pl3-06",
+        "type": "mcq",
+        "topic": "Required Markup %",
+        "question": "How much percent above the cost price should a shopkeeper mark his goods so that after allowing a 10% discount he still gains 26%?",
+        "options": [
+          "36%",
+          "40%",
+          "42%",
+          "44%"
+        ],
+        "correctIndex": 1,
+        "solution": "MP / CP = (100 + p) / (100 − d) = 126 / 90 = 1.4 → 40% above CP.",
+        "hinglishSolution": "CP = 90, MP = 126. Markup = (126 − 90)/90 = 36/90 = 40%!",
+        "trick": "MP/CP = (100+26)/(100−10) = 126/90 = 1.40 → +40%!"
+      },
+      {
+        "id": "a-pl3-07",
+        "type": "mcq",
+        "topic": "Successive Discounts (30%, 20%)",
+        "question": "Find the single equivalent discount for successive discounts of 30% and 20%.",
+        "options": [
+          "44%",
+          "46%",
+          "48%",
+          "50%"
+        ],
+        "correctIndex": 0,
+        "solution": "30 + 20 − (30×20)/100 = 50 − 6 = 44%.",
+        "hinglishSolution": "30 + 20 − 6 = 44%!",
+        "trick": "d₁ + d₂ − d₁d₂/100."
+      },
+      {
+        "id": "a-pl3-08",
+        "type": "mcq",
+        "topic": "Markup & Loss",
+        "question": "A dealer marks his goods 20% above cost price and allows a 25% discount. What is his overall profit or loss percent?",
+        "options": [
+          "10% loss",
+          "5% loss",
+          "5% profit",
+          "No profit no loss"
+        ],
+        "correctIndex": 0,
+        "solution": "100 → 120 → 120 × 0.75 = 90 → 10% loss.",
+        "hinglishSolution": "100 → +20% → 120. 120 ka 25% (30) discount → SP = 90 → 10% loss!",
+        "trick": "Successive: +20 − 25 − 5 = −10%."
+      },
+      {
+        "id": "a-pl3-09",
+        "type": "mcq",
+        "topic": "Simple Profit",
+        "question": "A book costs Rs. 1,000. At what price should it be sold to make a 15% profit?",
+        "options": [
+          "Rs. 1,100",
+          "Rs. 1,125",
+          "Rs. 1,150",
+          "Rs. 1,200"
+        ],
+        "correctIndex": 2,
+        "solution": "SP = 1,000 × 1.15 = Rs. 1,150.",
+        "hinglishSolution": "1,000 ka 15% = 150. SP = 1,000 + 150 = Rs. 1,150!",
+        "trick": "10% (100) + 5% (50) = 150."
+      },
+      {
+        "id": "a-pl3-10",
+        "type": "mcq",
+        "topic": "Profit Ratio CP:SP",
+        "question": "If a trader sells goods at 12.5% profit, what is the ratio of CP to SP?",
+        "options": [
+          "7 : 8",
+          "8 : 9",
+          "9 : 10",
+          "4 : 5"
+        ],
+        "correctIndex": 1,
+        "solution": "12.5% = 1/8 → CP = 8, SP = 9 → 8 : 9.",
+        "hinglishSolution": "12.5% = 1/8 → 8 se 9 → 8 : 9!",
+        "trick": "Fraction method!"
+      },
+      {
+        "id": "a-pl3-11",
+        "type": "mcq",
+        "topic": "Loss on SP",
+        "question": "By selling an article for Rs. 450, a man loses 10%. At what price must he sell it to gain 20%?",
+        "options": [
+          "Rs. 550",
+          "Rs. 580",
+          "Rs. 600",
+          "Rs. 620"
+        ],
+        "correctIndex": 2,
+        "solution": "450 × (120/90) = Rs. 600.",
+        "hinglishSolution": "90% = 450 → 1% = 5 → 120% = Rs. 600!",
+        "trick": "Direct scaling!"
+      },
+      {
+        "id": "a-pl3-12",
+        "type": "mcq",
+        "topic": "Two Discounts",
+        "question": "An item listed at Rs. 2,000 is sold after two successive discounts of 10% and 5%. Find the SP.",
+        "options": [
+          "Rs. 1,700",
+          "Rs. 1,710",
+          "Rs. 1,720",
+          "Rs. 1,750"
+        ],
+        "correctIndex": 1,
+        "solution": "2000 × 0.9 × 0.95 = Rs. 1,710.",
+        "hinglishSolution": "2000−200=1800. 1800−90 = Rs. 1,710!",
+        "trick": "Step-by-step mental math!"
+      },
+      {
+        "id": "a-pl3-13",
+        "type": "mcq",
+        "topic": "Net CP Same",
+        "question": "Two items are bought at Rs. 500 each. One is sold at 20% gain and the other at 20% loss. Overall result:",
+        "options": [
+          "No profit no loss",
+          "4% loss",
+          "4% gain",
+          "2% loss"
+        ],
+        "correctIndex": 0,
+        "solution": "+100 and −100 cancel out → 0% net.",
+        "hinglishSolution": "CP SAME ho to +x% aur −x% cancel ho jaate hain → No profit no loss!",
+        "trick": "CP same → 0% | SP same → x²/100% loss!"
+      },
+      {
+        "id": "a-pl3-14",
+        "type": "mcq",
+        "topic": "Discount % to SP",
+        "question": "A bag marked at Rs. 1,250 is sold at 12% discount. What is the selling price?",
+        "options": [
+          "Rs. 1,080",
+          "Rs. 1,100",
+          "Rs. 1,120",
+          "Rs. 1,150"
+        ],
+        "correctIndex": 1,
+        "solution": "12% of 1,250 = 150 → SP = 1,250 − 150 = Rs. 1,100.",
+        "hinglishSolution": "10% (125) + 2% (25) = 150 → 1250−150 = Rs. 1,100!",
+        "trick": "Easy split!"
+      },
+      {
+        "id": "a-pl3-15",
+        "type": "mcq",
+        "topic": "Toffees 25% Gain",
+        "question": "A vendor bought bananas at 10 for Rs. 20. How many must he sell for Rs. 20 to gain 25%?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 2,
+        "solution": "10 / 1.25 = 8 bananas.",
+        "hinglishSolution": "10 ÷ 1.25 = 8!",
+        "trick": "Price same ho to Qty = Bought × 100/(100+p)!"
+      }
+    ]
+  }
+}

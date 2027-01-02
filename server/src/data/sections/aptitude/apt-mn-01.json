@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-mn-01",
+  "title": "Mensuration & Progressions — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Mensuration & Progressions",
+  "chapterOrder": 11,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 13 (2–3 Qs), Tcs_prime_2027.pdf (pp. 80–84), IndiaBIX.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-mn1-01",
+        "type": "mcq",
+        "topic": "Circle Area",
+        "question": "Find the area of a circle whose radius is 14 cm (use π = 22/7).",
+        "options": [
+          "308 cm²",
+          "462 cm²",
+          "616 cm²",
+          "686 cm²"
+        ],
+        "correctIndex": 2,
+        "solution": "Area = πr² = (22/7) × 14 × 14 = 22 × 28 = 616 cm².",
+        "hinglishSolution": "r = 7 pe Area = 154. Radius double (14) hui to Area 4× = 154 × 4 = 616 cm²!",
+        "trick": "Golden table: r=7 → C=44, A=154. Radius k× → C is k×, A is k²×!"
+      },
+      {
+        "id": "a-mn1-02",
+        "type": "mcq",
+        "topic": "Circle Circumference",
+        "question": "What is the circumference of a circle with radius 14 cm (π = 22/7)?",
+        "options": [
+          "44 cm",
+          "66 cm",
+          "88 cm",
+          "110 cm"
+        ],
+        "correctIndex": 2,
+        "solution": "C = 2πr = 2 × (22/7) × 14 = 88 cm.",
+        "hinglishSolution": "r=7 pe C=44 → r=14 pe double = 88 cm!",
+        "trick": "C = 2πr."
+      },
+      {
+        "id": "a-mn1-03",
+        "type": "mcq",
+        "topic": "Cube Surface Area",
+        "question": "What is the total surface area of a cube of side 5 cm?",
+        "options": [
+          "100 cm²",
+          "125 cm²",
+          "150 cm²",
+          "175 cm²"
+        ],
+        "correctIndex": 2,
+        "solution": "TSA = 6a² = 6 × 25 = 150 cm².",
+        "hinglishSolution": "Cube ke 6 faces hote hain: 6 × 5² = 6 × 25 = 150 cm²!",
+        "trick": "TSA = 6a² | LSA = 4a² | Volume = a³."
+      },
+      {
+        "id": "a-mn1-04",
+        "type": "mcq",
+        "topic": "Cuboid Volume",
+        "question": "A cuboid has dimensions 4 cm × 5 cm × 6 cm. Find its volume.",
+        "options": [
+          "100 cm³",
+          "110 cm³",
+          "120 cm³",
+          "148 cm³"
+        ],
+        "correctIndex": 2,
+        "solution": "Volume = l × b × h = 4 × 5 × 6 = 120 cm³.",
+        "hinglishSolution": "Seedha multiply karo: 4 × 5 × 6 = 120 cm³!",
+        "trick": "Cuboid V = lbh."
+      },
+      {
+        "id": "a-mn1-05",
+        "type": "mcq",
+        "topic": "Cube Melting",
+        "question": "How many small cubes of side 1 cm can be formed by melting a solid cube of side 10 cm?",
+        "options": [
+          "100",
+          "500",
+          "1,000",
+          "10,000"
+        ],
+        "correctIndex": 2,
+        "solution": "n = (10³) / (1³) = 1,000.",
+        "hinglishSolution": "Volume same rehta hai! (10÷1)³ = 1,000 cubes!",
+        "trick": "Count = (Big Vol) / (Small Vol)."
+      },
+      {
+        "id": "a-mn1-06",
+        "type": "mcq",
+        "topic": "Arithmetic Progression",
+        "question": "Find the 10th term of the AP: 2, 5, 8, 11, ...",
+        "options": [
+          "26",
+          "28",
+          "29",
+          "32"
+        ],
+        "correctIndex": 2,
+        "solution": "a = 2, d = 3. T₁₀ = a + 9d = 2 + 27 = 29.",
+        "hinglishSolution": "T₁₀ = a + 9d = 2 + 9×3 = 29!",
+        "trick": "nth term = a + (n−1)d."
+      },
+      {
+        "id": "a-mn1-07",
+        "type": "mcq",
+        "topic": "AP Sum",
+        "question": "What is the sum of the first 10 terms of the AP: 2, 5, 8, 11, ...?",
+        "options": [
+          "145",
+          "150",
+          "155",
+          "160"
+        ],
+        "correctIndex": 2,
+        "solution": "S₁₀ = (10/2)×(First + Last) = 5 × (2 + 29) = 155.",
+        "hinglishSolution": "Sum = n/2 × (a + l) = 5 × (2 + 29) = 155!",
+        "trick": "First + Last trick use karo!"
+      },
+      {
+        "id": "a-mn1-08",
+        "type": "mcq",
+        "topic": "Geometric Progression",
+        "question": "Find the 6th term of the GP: 3, 6, 12, 24, ...",
+        "options": [
+          "48",
+          "72",
+          "96",
+          "192"
+        ],
+        "correctIndex": 2,
+        "solution": "a = 3, r = 2. T₆ = a·r⁵ = 3 × 32 = 96.",
+        "hinglishSolution": "Har term double ho raha hai: 3, 6, 12, 24, 48, 96!",
+        "trick": "GP nth term = a × r^(n−1)."
+      },
+      {
+        "id": "a-mn1-09",
+        "type": "mcq",
+        "topic": "Rectangle Diagonal",
+        "question": "Find the diagonal of a rectangle of length 12 cm and breadth 5 cm.",
+        "options": [
+          "11 cm",
+          "13 cm",
+          "15 cm",
+          "17 cm"
+        ],
+        "correctIndex": 1,
+        "solution": "Diagonal = √(12² + 5²) = √(144 + 25) = √169 = 13 cm.",
+        "hinglishSolution": "Pythagorean triplet: (5, 12, 13)! Seedha 13 cm!",
+        "trick": "Triplets rat lo: (3,4,5), (5,12,13), (8,15,17), (7,24,25)!"
+      },
+      {
+        "id": "a-mn1-10",
+        "type": "mcq",
+        "topic": "Square Area from Diag",
+        "question": "Find the area of a square whose diagonal is 10 cm.",
+        "options": [
+          "25 cm²",
+          "50 cm²",
+          "75 cm²",
+          "100 cm²"
+        ],
+        "correctIndex": 1,
+        "solution": "Area = d² / 2 = 100 / 2 = 50 cm².",
+        "hinglishSolution": "Diagonal diya ho to Area = d²÷2 = 100÷2 = 50!",
+        "trick": "Side mat nikalo!"
+      },
+      {
+        "id": "a-mn1-11",
+        "type": "mcq",
+        "topic": "Semicircle Perimeter",
+        "question": "Find the perimeter of a semicircle of radius 7 cm (π = 22/7).",
+        "options": [
+          "22 cm",
+          "36 cm",
+          "44 cm",
+          "50 cm"
+        ],
+        "correctIndex": 1,
+        "solution": "πr + 2r = 22 + 14 = 36 cm.",
+        "hinglishSolution": "Curved (22) + diameter (14) = 36 cm!",
+        "trick": "Trap: πr + 2r (diameter mat bhoolo!)."
+      },
+      {
+        "id": "a-mn1-12",
+        "type": "mcq",
+        "topic": "Cube Space Diagonal",
+        "question": "What is the length of the longest rod that fits inside a cube of side 5 cm?",
+        "options": [
+          "5 cm",
+          "5√2 cm",
+          "5√3 cm",
+          "10 cm"
+        ],
+        "correctIndex": 2,
+        "solution": "Space diagonal = a√3 = 5√3 cm.",
+        "hinglishSolution": "Cube diagonal = a√3!",
+        "trick": "Face = a√2 | Space = a√3."
+      },
+      {
+        "id": "a-mn1-13",
+        "type": "mcq",
+        "topic": "AP Common Diff",
+        "question": "In an AP, 1st term is 4 and 6th term is 24. Find common difference d.",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "5d = 24 − 4 = 20 → d = 4.",
+        "hinglishSolution": "5d = 20 → d = 4!",
+        "trick": "d = (T_m − T_n) / (m − n)."
+      },
+      {
+        "id": "a-mn1-14",
+        "type": "mcq",
+        "topic": "GP Ratio",
+        "question": "What is the common ratio of the GP: 5, 15, 45, 135, ...?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "solution": "15/5 = 3.",
+        "hinglishSolution": "r = 15÷5 = 3!",
+        "trick": "Second ÷ first."
+      },
+      {
+        "id": "a-mn1-15",
+        "type": "mcq",
+        "topic": "Circle Area Scaling",
+        "question": "If the radius of a circle is doubled, its area becomes how many times?",
+        "options": [
+          "2 times",
+          "3 times",
+          "4 times",
+          "8 times"
+        ],
+        "correctIndex": 2,
+        "solution": "2² = 4 times.",
+        "hinglishSolution": "Area ∝ r² → 2² = 4×!",
+        "trick": "Square the scale factor!"
+      }
+    ]
+  }
+}

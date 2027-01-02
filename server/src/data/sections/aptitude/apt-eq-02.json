@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-eq-02",
+  "title": "Quadratic, Linear & Cubic Equations — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Quadratic, Linear & Cubic Equations",
+  "chapterOrder": 13,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 15, Tcs_prime_2027.pdf (pp. 70–74).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-eq2-01",
+        "type": "mcq",
+        "topic": "No Solution Condition",
+        "question": "For what value of k does the system 2x + 3y = 7 and 4x + ky = 10 have NO solution?",
+        "options": [
+          "3",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctIndex": 2,
+        "solution": "Parallel lines: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ → 2/4 = 3/k → k = 6 (and 7/10 ≠ 1/2).",
+        "hinglishSolution": "No solution matlab lines parallel: 2/4 = 3/k → k = 6!",
+        "trick": "No sol: a₁/a₂ = b₁/b₂ ≠ c₁/c₂ | Infinite: all equal!"
+      },
+      {
+        "id": "a-eq2-02",
+        "type": "mcq",
+        "topic": "Reciprocal Roots",
+        "question": "If α and β are the roots of x² − 5x + 6 = 0, find 1/α + 1/β.",
+        "options": [
+          "5/6",
+          "6/5",
+          "−5/6",
+          "1/6"
+        ],
+        "correctIndex": 0,
+        "solution": "1/α + 1/β = (α+β)/(αβ) = (−b/a)/(c/a) = −b/c = 5/6.",
+        "hinglishSolution": "Formula: 1/α + 1/β = −b/c = 5/6! (Check: 1/2 + 1/3 = 5/6 ✓)",
+        "trick": "Direct: −b / c!"
+      },
+      {
+        "id": "a-eq2-03",
+        "type": "mcq",
+        "topic": "Forming Quadratic",
+        "question": "Which quadratic equation has roots 3 and −5?",
+        "options": [
+          "x² − 2x − 15 = 0",
+          "x² + 2x − 15 = 0",
+          "x² + 2x + 15 = 0",
+          "x² − 8x − 15 = 0"
+        ],
+        "correctIndex": 1,
+        "solution": "Sum = 3 + (−5) = −2; Product = 3 × (−5) = −15. Equation: x² − (sum)x + product = x² + 2x − 15 = 0.",
+        "hinglishSolution": "Sum = −2, Product = −15. Formula: x² − Sx + P = 0 → x² + 2x − 15 = 0!",
+        "trick": "Sum ka sign ULTA karke beech mein rakho!"
+      },
+      {
+        "id": "a-eq2-04",
+        "type": "mcq",
+        "topic": "Minimum Value",
+        "question": "What is the minimum value of the quadratic expression x² − 6x + 11?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "correctIndex": 1,
+        "solution": "Minimum occurs at x = −b/(2a) = 6/2 = 3. Value = 9 − 18 + 11 = 2.",
+        "hinglishSolution": "Vertex x = −b/2a = 3. Put x=3: 9 − 18 + 11 = 2!",
+        "trick": "Complete square: (x − 3)² + 2 ≥ 2!"
+      },
+      {
+        "id": "a-eq2-05",
+        "type": "mcq",
+        "topic": "Cubic Sum of Roots",
+        "question": "What is the sum of all three roots of 2x³ − 12x² + 5x − 7 = 0?",
+        "options": [
+          "−6",
+          "5/2",
+          "6",
+          "12"
+        ],
+        "correctIndex": 2,
+        "solution": "Vieta's formula: Sum = −b/a = −(−12)/2 = 6.",
+        "hinglishSolution": "Degree kuch bhi ho, sum of roots hamesha −b/a hota hai → 12/2 = 6!",
+        "trick": "Vieta's shortcut works for ALL polynomials!"
+      },
+      {
+        "id": "a-eq2-06",
+        "type": "mcq",
+        "topic": "Number Problem",
+        "question": "The sum of two numbers is 20 and their product is 96. Find the difference between them.",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctIndex": 1,
+        "solution": "(x − y)² = (x + y)² − 4xy = 400 − 384 = 16 → x − y = 4.",
+        "hinglishSolution": "Two numbers = 12 and 8 (12+8=20, 12×8=96). Difference = 4!",
+        "trick": "Formula: |x − y| = √((x+y)² − 4xy)."
+      },
+      {
+        "id": "a-eq2-07",
+        "type": "mcq",
+        "topic": "Linear Solve",
+        "question": "If 3x + 2y = 12 and 2x + 3y = 13, find x + y.",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "solution": "Add both equations: 5x + 5y = 25 → x + y = 5.",
+        "hinglishSolution": "Dono equations add karo: 5(x+y) = 25 → x + y = 5!",
+        "trick": "x aur y alag nikalne ki zaroorat nahi!"
+      },
+      {
+        "id": "a-eq2-08",
+        "type": "mcq",
+        "topic": "Equal Roots k",
+        "question": "For what positive value of k does x² + kx + 9 = 0 have equal roots?",
+        "options": [
+          "3",
+          "6",
+          "9",
+          "12"
+        ],
+        "correctIndex": 1,
+        "solution": "D = k² − 4(1)(9) = 0 → k² = 36 → k = 6.",
+        "hinglishSolution": "Equal roots: b² = 4ac → k² = 36 → k = 6!",
+        "trick": "Perfect square: (x + 3)² = x² + 6x + 9!"
+      },
+      {
+        "id": "a-eq2-09",
+        "type": "mcq",
+        "topic": "Discriminant Calc",
+        "question": "Find the discriminant D of x² − 6x + 5 = 0.",
+        "options": [
+          "12",
+          "14",
+          "16",
+          "20"
+        ],
+        "correctIndex": 2,
+        "solution": "D = 36 − 20 = 16.",
+        "hinglishSolution": "b² − 4ac = 36 − 20 = 16!",
+        "trick": "Direct!"
+      },
+      {
+        "id": "a-eq2-10",
+        "type": "mcq",
+        "topic": "Quadratic Check",
+        "question": "If x = 2 is a root of 3x² + kx − 4 = 0, find k.",
+        "options": [
+          "−4",
+          "−2",
+          "2",
+          "4"
+        ],
+        "correctIndex": 0,
+        "solution": "3(4) + 2k − 4 = 0 → 8 + 2k = 0 → k = −4.",
+        "hinglishSolution": "x=2 daalo: 12 + 2k − 4 = 0 → k = −4!",
+        "trick": "Root satisfies equation!"
+      },
+      {
+        "id": "a-eq2-11",
+        "type": "mcq",
+        "topic": "Sum of Roots Cubic",
+        "question": "Sum of roots of x³ − 9x² + 26x − 24 = 0 is:",
+        "options": [
+          "6",
+          "8",
+          "9",
+          "24"
+        ],
+        "correctIndex": 2,
+        "solution": "−b/a = 9.",
+        "hinglishSolution": "−(−9)/1 = 9!",
+        "trick": "Vieta's!"
+      },
+      {
+        "id": "a-eq2-12",
+        "type": "mcq",
+        "topic": "Product of Roots Cubic",
+        "question": "Product of roots of x³ − 9x² + 26x − 24 = 0 is:",
+        "options": [
+          "−24",
+          "9",
+          "24",
+          "26"
+        ],
+        "correctIndex": 2,
+        "solution": "−d/a = −(−24)/1 = 24.",
+        "hinglishSolution": "Cubic mein product = −d/a = +24!",
+        "trick": "Odd degree → −d/a!"
+      },
+      {
+        "id": "a-eq2-13",
+        "type": "mcq",
+        "topic": "Two Variables",
+        "question": "If 2a = 3b and a + b = 25, find a.",
+        "options": [
+          "10",
+          "12",
+          "15",
+          "18"
+        ],
+        "correctIndex": 2,
+        "solution": "a:b = 3:2 → 5 units = 25 → a = 15.",
+        "hinglishSolution": "3:2 mein 25 baanto → a = 15!",
+        "trick": "Ratio shortcut!"
+      },
+      {
+        "id": "a-eq2-14",
+        "type": "mcq",
+        "topic": "Zero Root",
+        "question": "For what value of c does ax² + bx + c = 0 have one root equal to 0?",
+        "options": [
+          "a",
+          "b",
+          "0",
+          "−b"
+        ],
+        "correctIndex": 2,
+        "solution": "Product of roots = c/a = 0 → c = 0.",
+        "hinglishSolution": "Constant term c = 0 hona chahiye!",
+        "trick": "x(ax+b)=0!"
+      },
+      {
+        "id": "a-eq2-15",
+        "type": "mcq",
+        "topic": "Square Equation",
+        "question": "Find the positive root of x² − 169 = 0.",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "correctIndex": 2,
+        "solution": "x² = 169 → x = 13.",
+        "hinglishSolution": "13² = 169!",
+        "trick": "Squares up to 30 rat lo!"
+      }
+    ]
+  }
+}

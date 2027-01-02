@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-tw-01",
+  "title": "Time & Work + Pipes & Cisterns — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Time & Work + Pipes & Cisterns",
+  "chapterOrder": 5,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Time & Work + Pipes (Primary), Syllabus Module 5 (2–3 Qs), Tcs_prime_2027.pdf (pp. 53–58).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-tw1-01",
+        "type": "mcq",
+        "topic": "Work Left (IndiaBIX)",
+        "question": "A can do a work in 15 days and B in 20 days. If they work on it together for 4 days, then the fraction of the work that is left is:",
+        "options": [
+          "1/4",
+          "1/10",
+          "7/15",
+          "8/15"
+        ],
+        "correctIndex": 3,
+        "solution": "LCM = 60 units. A = 4 units/day, B = 3 units/day. Together in 4 days = 7×4 = 28 units. Remaining = 32/60 = 8/15.",
+        "hinglishSolution": "Total work = LCM(15,20) = 60 units. A=4/day, B=3/day. 4 din mein = 7×4 = 28 done. Bacha = 32/60 = 8/15!",
+        "trick": "LCM method lagao — fractions se bachoge aur speed 3× badhegi!"
+      },
+      {
+        "id": "a-tw1-02",
+        "type": "mcq",
+        "topic": "Working Together (IndiaBIX)",
+        "question": "A can lay a railway track in 16 days and B in 12 days. With the help of C, they finished the job in 4 days only. Then C alone can do the job in:",
+        "options": [
+          "9 1/5 days",
+          "9 2/5 days",
+          "9 3/5 days",
+          "10 days"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM = 48. A=3, B=4, A+B+C=12 → C = 12−7 = 5 units/day. Time = 48/5 = 9 3/5 days.",
+        "hinglishSolution": "LCM(16,12,4) = 48. A=3, B=4, A+B+C=12 → C = 5/day. Time = 48 ÷ 5 = 9 3/5 days!",
+        "trick": "C = (A+B+C) − (A+B) = 12 − 7 = 5!"
+      },
+      {
+        "id": "a-tw1-03",
+        "type": "mcq",
+        "topic": "Alternate Assistance (IndiaBIX)",
+        "question": "A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
+        "options": [
+          "12 days",
+          "15 days",
+          "16 days",
+          "18 days"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM = 60. A=3, B=2, C=1. In 3 days: 3 + 3 + (3+2+1) = 12 units. Cycles = 60/12 = 5 → 5 × 3 = 15 days.",
+        "hinglishSolution": "LCM = 60. A=3, B=2, C=1. 3 din ke cycle mein: 3 + 3 + 6 = 12 units. 60 ÷ 12 = 5 cycles → 5 × 3 = 15 days!",
+        "trick": "Hamesha '1 cycle' ka kaam aur '1 cycle' ke din nikalo!"
+      },
+      {
+        "id": "a-tw1-04",
+        "type": "mcq",
+        "topic": "Efficiency Ratio (IndiaBIX)",
+        "question": "A is thrice as good a workman as B and therefore is able to finish a job in 60 days less than B. Working together, they can do it in:",
+        "options": [
+          "20 days",
+          "22 1/2 days",
+          "25 days",
+          "30 days"
+        ],
+        "correctIndex": 1,
+        "solution": "Time ratio A:B = 1:3 → gap = 2 units = 60 days → A=30, B=90. Together = (30×90)/(30+90) = 22.5 days.",
+        "hinglishSolution": "Efficiency 3:1 → Time ulta 1:3. Diff = 2 units = 60 → A=30, B=90. Together = (30×90)÷120 = 22.5 days!",
+        "trick": "2-person shortcut: ab / (a + b)!"
+      },
+      {
+        "id": "a-tw1-05",
+        "type": "mcq",
+        "topic": "Work & Wages (IndiaBIX)",
+        "question": "A alone can do a piece of work in 6 days and B alone in 8 days. A and B undertook to do it for Rs. 3,200. With the help of C, they completed the work in 3 days. How much is to be paid to C?",
+        "options": [
+          "Rs. 375",
+          "Rs. 400",
+          "Rs. 600",
+          "Rs. 800"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM = 24. A=4, B=3, A+B+C=8 → C=1. C's share = (1/8) × 3,200 = Rs. 400.",
+        "hinglishSolution": "LCM = 24. A=4, B=3, A+B+C=8 → C=1. Wage efficiency ratio mein batega: C = 1/8 × 3200 = Rs. 400!",
+        "trick": "Same days kaam karein to wages seedha efficiency ratio mein divide karo!"
+      },
+      {
+        "id": "a-tw1-06",
+        "type": "mcq",
+        "topic": "Men & Boys (IndiaBIX)",
+        "question": "If 6 men and 8 boys can do a piece of work in 10 days while 26 men and 48 boys can do the same in 2 days, the time taken by 15 men and 20 boys is:",
+        "options": [
+          "4 days",
+          "5 days",
+          "6 days",
+          "7 days"
+        ],
+        "correctIndex": 0,
+        "solution": "Notice 15 men + 20 boys = 2.5 × (6 men + 8 boys)! So time = 10 / 2.5 = 4 days.",
+        "hinglishSolution": "TRICK DEKHO: 15 men + 20 boys bilkul 2.5 guna hai (6 men + 8 boys) ka! So time = 10 ÷ 2.5 = 4 days! (Equations solve karne ki zaroorat hi nahi!)",
+        "trick": "Hamesha pehle check karo ki poocha hua group kisi given group ka multiple hai kya!"
+      },
+      {
+        "id": "a-tw1-07",
+        "type": "mcq",
+        "topic": "Grouped Pairs (IndiaBIX)",
+        "question": "A can do a piece of work in 4 hours; B and C together in 3 hours, while A and C together in 2 hours. How long will B alone take to do it?",
+        "options": [
+          "8 hours",
+          "10 hours",
+          "12 hours",
+          "24 hours"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM = 12. A=3, B+C=4, A+C=6 → C=3 → B=4−3=1. Time for B = 12/1 = 12 hours.",
+        "hinglishSolution": "LCM = 12. A=3, A+C=6 → C=3. B+C=4 → B=1! B ko lagenge 12 ÷ 1 = 12 hours!",
+        "trick": "LCM method se 5 second mein C aur B alag ho jaate hain."
+      },
+      {
+        "id": "a-tw1-08",
+        "type": "mcq",
+        "topic": "Equal Work Rate (IndiaBIX)",
+        "question": "A can do a certain work in the same time in which B and C together can do it. If A and B together could do it in 10 days and C alone in 50 days, then B alone could do it in:",
+        "options": [
+          "15 days",
+          "20 days",
+          "25 days",
+          "30 days"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM = 50. A+B=5, C=1 → A+B+C=6. Since A = B+C, A=3 and B+C=3 → B = 3−1 = 2. B alone = 50/2 = 25 days.",
+        "hinglishSolution": "LCM = 50. A+B=5, C=1 → Total=6. Kyunki A = B+C, to A=3 aur B+C=3 → B = 3−1 = 2/day! B alone = 50÷2 = 25 days!",
+        "trick": "A = B+C aur total even (6) → aadha-aadha baant do (3, 3)!"
+      },
+      {
+        "id": "a-tw1-09",
+        "type": "mcq",
+        "topic": "Remaining Work (IndiaBIX)",
+        "question": "A does 80% of a work in 20 days. He then calls in B and they together finish the remaining work in 3 days. How long would B alone take to do the whole work?",
+        "options": [
+          "23 days",
+          "37 days",
+          "37 1/2 days",
+          "40 days"
+        ],
+        "correctIndex": 2,
+        "solution": "A whole work = 20 × 5/4 = 25 days. A+B do 20% in 3 days → whole in 15 days. B = (25×15)/(25−15) = 375/10 = 37.5 days.",
+        "hinglishSolution": "A poora kaam = 25 days. A+B bacha 20% 3 din mein → poora 15 days mein. LCM = 75: A=3, A+B=5 → B=2. Time = 75÷2 = 37.5 days!",
+        "trick": "Together se A ghatao: ab / (b − a) = (25×15)/10 = 37.5!"
+      },
+      {
+        "id": "a-tw1-10",
+        "type": "mcq",
+        "topic": "Proportion in Tank (IndiaBIX)",
+        "question": "Three pipes A, B and C can fill a tank in 30, 20, and 10 minutes respectively. All three are opened together, discharging solutions P, Q and R. What is the proportion of solution R after 3 minutes?",
+        "options": [
+          "5/11",
+          "6/11",
+          "7/11",
+          "8/11"
+        ],
+        "correctIndex": 1,
+        "solution": "Rates in ratio 1/30 : 1/20 : 1/10 = 2 : 3 : 6. Share of R = 6 / (2+3+6) = 6/11.",
+        "hinglishSolution": "LCM = 60. Rates: A=2, B=3, C=6. Proportion constant rehta hai! R ka share = 6 ÷ (2+3+6) = 6/11!",
+        "trick": "Time (3 min) irrelevant hai — seedha efficiency ratio mein answer hai!"
+      },
+      {
+        "id": "a-tw1-11",
+        "type": "mcq",
+        "topic": "Together 2 People",
+        "question": "A completes a job in 12 days and B in 24 days. Working together, how many days will they take?",
+        "options": [
+          "6 days",
+          "8 days",
+          "9 days",
+          "10 days"
+        ],
+        "correctIndex": 1,
+        "solution": "(12×24)/(12+24) = 288/36 = 8 days.",
+        "hinglishSolution": "LCM=24: A=2, B=1 → total 3/day → 24÷3 = 8 days!",
+        "trick": "ab/(a+b)!"
+      },
+      {
+        "id": "a-tw1-12",
+        "type": "mcq",
+        "topic": "3 People Together",
+        "question": "A, B, and C can finish a work in 10, 15, and 30 days respectively. Working together they take:",
+        "options": [
+          "4 days",
+          "5 days",
+          "6 days",
+          "8 days"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM=30: A=3, B=2, C=1 → sum=6 → 30/6 = 5 days.",
+        "hinglishSolution": "3+2+1=6 units/day → 30÷6 = 5 days!",
+        "trick": "LCM method!"
+      },
+      {
+        "id": "a-tw1-13",
+        "type": "mcq",
+        "topic": "Men-Days",
+        "question": "If 15 workers can build a wall in 12 days, how many workers are needed to build it in 9 days?",
+        "options": [
+          "18",
+          "20",
+          "22",
+          "24"
+        ],
+        "correctIndex": 1,
+        "solution": "15×12 = W×9 → W = 180/9 = 20.",
+        "hinglishSolution": "M₁D₁ = M₂D₂ → 180 ÷ 9 = 20 workers!",
+        "trick": "Inverse proportion!"
+      },
+      {
+        "id": "a-tw1-14",
+        "type": "mcq",
+        "topic": "Work Left",
+        "question": "A can do a job in 10 days. After working 4 days, what fraction of the job remains?",
+        "options": [
+          "2/5",
+          "1/2",
+          "3/5",
+          "4/5"
+        ],
+        "correctIndex": 2,
+        "solution": "Done = 4/10 = 2/5. Remaining = 3/5.",
+        "hinglishSolution": "6 din ka bacha = 6/10 = 3/5!",
+        "trick": "Remaining = (T−t)/T."
+      },
+      {
+        "id": "a-tw1-15",
+        "type": "mcq",
+        "topic": "Leave Before End",
+        "question": "A can finish a job in 10 days and B in 15 days. A works alone for 2 days and then leaves. In how many days will B finish the remaining work?",
+        "options": [
+          "10 days",
+          "12 days",
+          "13 days",
+          "14 days"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM=30: A=3, B=2. A does 6 in 2 days. Remaining 24 by B in 24/2 = 12 days.",
+        "hinglishSolution": "LCM=30. A ne 2 din mein 6 kiya. Bacha 24 ÷ 2 = 12 days (B ko lagenge)!",
+        "trick": "Total work − A's done = B's remaining!"
+      }
+    ]
+  }
+}

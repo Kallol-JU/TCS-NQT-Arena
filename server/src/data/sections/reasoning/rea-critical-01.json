@@ -5,7 +5,7 @@
   "chapter": "Critical Reasoning",
   "chapterOrder": 8,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 126–128), TUF.",
@@ -170,6 +170,86 @@
         "solution": "Umbrellas don't cause raincoat sales; both rise together due to a common cause (heavy monsoon/rain).",
         "hinglishSolution": "Chhate bikne se raincoat nahi bikte, aur raincoat bikne se chhate nahi! Dono ka ek common cause hai = Baarish (Monsoon)!",
         "trick": "Jab 2 events ek hi time pe same trend dikhayein aur ek doosre ko cause na karein → Common Cause!"
+      },
+      {
+        "id": "r-cr1-11",
+        "type": "mcq",
+        "topic": "Statement & Assumption",
+        "question": "Statement: 'Please lock the door before leaving the office.' Assumptions: I. Some employees forget to lock the door. II. An unlocked door may pose a security risk.",
+        "options": [
+          "Only I implicit",
+          "Only II implicit",
+          "Both I and II implicit",
+          "Neither implicit"
+        ],
+        "correctIndex": 2,
+        "solution": "A reminder implies people might forget (I) and leaving it unlocked creates a risk (II).",
+        "hinglishSolution": "Reminder diya ja raha hai matlab log bhool sakte hain (I ✓) aur unlocked door risky hai (II ✓) → Both implicit!",
+        "trick": "Assumption hamesha positive/logical background belief hoti hai jo statement ke peeche chhupi ho."
+      },
+      {
+        "id": "r-cr1-12",
+        "type": "mcq",
+        "topic": "Strong Argument",
+        "question": "Statement: Should plastic bags be completely banned? Argument I: Yes, they pollute soil and water for centuries. Argument II: No, shops will lose all customers immediately.",
+        "options": [
+          "Only I strong",
+          "Only II strong",
+          "Both strong",
+          "Neither strong"
+        ],
+        "correctIndex": 0,
+        "solution": "I is backed by factual environmental impact; II is an exaggerated extreme claim (paper/cloth bags exist).",
+        "hinglishSolution": "I factual aur solid hai (pollution ✓). II extreme claim hai ('lose all customers' ✗) → Only I strong!",
+        "trick": "Weak arguments mein 'all/never/immediately' jaise extreme words hote hain!"
+      },
+      {
+        "id": "r-cr1-13",
+        "type": "mcq",
+        "topic": "Course of Action",
+        "question": "Statement: Road accidents near a school zone have doubled this year. Course of Action: I. Install speed breakers and zebra crossings. II. Close the school permanently.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 0,
+        "solution": "I directly addresses the problem practically; II is disproportionate and extreme.",
+        "hinglishSolution": "Speed breaker practical solution hai (I ✓). School band karna absurd hai (II ✗) → Only I follows!",
+        "trick": "Course of action must be PRACTICAL, PROPORTIONAL, and directly solve the root cause."
+      },
+      {
+        "id": "r-cr1-14",
+        "type": "mcq",
+        "topic": "Cause & Effect",
+        "question": "I. Heavy monsoon rains flooded the city streets. II. Many offices declared a work-from-home day.",
+        "options": [
+          "I is cause, II is effect",
+          "II is cause, I is effect",
+          "Both independent causes",
+          "Both effects of common cause"
+        ],
+        "correctIndex": 0,
+        "solution": "Flooding directly caused offices to switch to remote work.",
+        "hinglishSolution": "Baarish se flood aaya (I = cause), isliye offices ne WFH diya (II = effect)!",
+        "trick": "'Isliye' (therefore) check karo: I → isliye → II!"
+      },
+      {
+        "id": "r-cr1-15",
+        "type": "mcq",
+        "topic": "Inference",
+        "question": "Statement: Every engineer in Team Alpha knows Python. Ravi is a member of Team Alpha. Which must be true?",
+        "options": [
+          "Ravi only knows Python",
+          "Ravi knows Python",
+          "Ravi prefers Python over Java",
+          "Ravi is the team lead"
+        ],
+        "correctIndex": 1,
+        "solution": "Directly deduced from universal quantifier 'Every' + membership. All other options add unsupported claims.",
+        "hinglishSolution": "'Every engineer knows Python' + 'Ravi in Team Alpha' → Ravi knows Python ✓! Baaki sab assumptions hain.",
+        "trick": "Inference = 100% guaranteed from statement, ZERO extra imagination!"
       }
     ]
   }

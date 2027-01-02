@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-num-alg-01",
+  "title": "Number Theory, Logarithms & Functions — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Number Theory, Logarithms & Functions",
+  "chapterOrder": 4,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS Digital/Prime PYQs, Tcs_prime_2027.pdf (pp. 12–22, 70–74).",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-nt-01",
+        "type": "mcq",
+        "topic": "Fermat's Theorem",
+        "question": "Find the remainder when 3⁴⁰ is divided by 11.",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "9"
+        ],
+        "correctIndex": 0,
+        "solution": "By Fermat's Little Theorem, since 11 is prime, 3¹⁰ ≡ 1 (mod 11). Thus 3⁴⁰ = (3¹⁰)⁴ ≡ 1⁴ = 1.",
+        "hinglishSolution": "11 prime hai → Fermat rule: a^(p−1) mod p = 1! 3¹⁰ ≡ 1 (mod 11) → (3¹⁰)⁴ ≡ 1!",
+        "trick": "Prime modulus p → power ko (p−1) se divide karke remainder lo!"
+      },
+      {
+        "id": "aq-nt-02",
+        "type": "mcq",
+        "topic": "Remainder Cycle",
+        "question": "What is the remainder when 2¹⁰⁰ is divided by 7?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "2³ = 8 ≡ 1 (mod 7). 100 = 3×33 + 1 → 2¹⁰⁰ ≡ (2³)³³ × 2¹ ≡ 2.",
+        "hinglishSolution": "2³ = 8 ≡ 1 (mod 7)! 100 = 3(33) + 1 → remainder = 2¹ = 2!",
+        "trick": "Chhoti power dhoondho jo ±1 (mod d) de!"
+      },
+      {
+        "id": "aq-nt-03",
+        "type": "mcq",
+        "topic": "Last Two Digits",
+        "question": "What are the last two digits of 7⁴⁰?",
+        "options": [
+          "01",
+          "07",
+          "49",
+          "43"
+        ],
+        "correctIndex": 0,
+        "solution": "7⁴ = 2401 ≡ 01 (mod 100). Thus 7⁴⁰ = (7⁴)¹⁰ ≡ 01.",
+        "hinglishSolution": "7⁴ = 2401 (ends in 01)! (01)¹⁰ hamesha 01 hi deta hai!",
+        "trick": "Rat lo: 3⁴=81, 7⁴=..01, 9²=81!"
+      },
+      {
+        "id": "aq-nt-04",
+        "type": "mcq",
+        "topic": "Logarithm Base Change",
+        "question": "Evaluate: log₂(32) + log₁₀(1000).",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 2,
+        "solution": "log₂(2⁵) + log₁₀(10³) = 5 + 3 = 8.",
+        "hinglishSolution": "2⁵=32 → 5; 10³=1000 → 3. Total = 5 + 3 = 8!",
+        "trick": "log_b(b^k) = k."
+      },
+      {
+        "id": "aq-nt-05",
+        "type": "mcq",
+        "topic": "Log Equation",
+        "question": "If log_x(64) = 3, what is x?",
+        "options": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "correctIndex": 1,
+        "solution": "x³ = 64 → x = 4.",
+        "hinglishSolution": "log hatao: x³ = 64 → x = 4!",
+        "trick": "Exponential form: x^RHS = LHS inside log."
+      },
+      {
+        "id": "aq-nt-06",
+        "type": "mcq",
+        "topic": "Log Sum Rule",
+        "question": "Evaluate: log₁₀(25) + log₁₀(4).",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "10"
+        ],
+        "correctIndex": 1,
+        "solution": "log₁₀(25 × 4) = log₁₀(100) = 2.",
+        "hinglishSolution": "Add = multiply inside! log₁₀(25×4) = log₁₀(100) = 2!",
+        "trick": "log a + log b = log(ab)!"
+      },
+      {
+        "id": "aq-nt-07",
+        "type": "mcq",
+        "topic": "Total Divisors",
+        "question": "How many positive divisors does 36 have?",
+        "options": [
+          "6",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2,
+        "solution": "36 = 2² × 3². Count = (2+1)(2+1) = 9.",
+        "hinglishSolution": "(2+1)(2+1) = 9!",
+        "trick": "Perfect square always has ODD number of divisors!"
+      },
+      {
+        "id": "aq-nt-08",
+        "type": "mcq",
+        "topic": "Sum of Divisors",
+        "question": "What is the sum of all positive divisors of 12?",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "30"
+        ],
+        "correctIndex": 2,
+        "solution": "1 + 2 + 3 + 4 + 6 + 12 = 28.",
+        "hinglishSolution": "1+2+3+4+6+12 = 28!",
+        "trick": "Formula: (2³−1)(3²−1)/((2−1)(3−1)) = 7×4 = 28."
+      },
+      {
+        "id": "aq-nt-09",
+        "type": "mcq",
+        "topic": "Euler's Totient",
+        "question": "How many positive integers less than 12 are coprime to 12?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctIndex": 1,
+        "solution": "φ(12) = 12 × (1−1/2) × (1−1/3) = 4 (namely 1, 5, 7, 11).",
+        "hinglishSolution": "φ(12) = 12 × 1/2 × 2/3 = 4!",
+        "trick": "Prime factorization se φ(n) 2 sec mein!"
+      },
+      {
+        "id": "aq-nt-10",
+        "type": "mcq",
+        "topic": "Highest Power in Factorial",
+        "question": "What is the highest power of 3 that divides 30!?",
+        "options": [
+          "10",
+          "13",
+          "14",
+          "15"
+        ],
+        "correctIndex": 2,
+        "solution": "floor(30/3) + floor(30/9) + floor(30/27) = 10 + 3 + 1 = 14.",
+        "hinglishSolution": "30÷3=10, 10÷3=3, 3÷3=1 → 10+3+1 = 14!",
+        "trick": "Legendre's formula: lagataar divide karo!"
+      },
+      {
+        "id": "aq-nt-11",
+        "type": "mcq",
+        "topic": "Base-5 to Decimal",
+        "question": "Convert (234)₅ into base 10 (decimal).",
+        "options": [
+          "64",
+          "69",
+          "74",
+          "79"
+        ],
+        "correctIndex": 1,
+        "solution": "2×25 + 3×5 + 4×1 = 50 + 15 + 4 = 69.",
+        "hinglishSolution": "Weights 25, 5, 1: 50 + 15 + 4 = 69!",
+        "trick": "Place values = b⁰, b¹, b²..."
+      },
+      {
+        "id": "aq-nt-12",
+        "type": "mcq",
+        "topic": "Floor Function Trap",
+        "question": "What is the value of ⌊−2.3⌋ (greatest integer ≤ −2.3)?",
+        "options": [
+          "−2",
+          "−3",
+          "−2.5",
+          "0"
+        ],
+        "correctIndex": 1,
+        "solution": "Largest integer less than or equal to −2.3 is −3 (not −2!).",
+        "hinglishSolution": "Number line pe LEFT side wala integer = −3!",
+        "trick": "Negative floor rounds AWAY from zero!"
+      },
+      {
+        "id": "aq-nt-13",
+        "type": "mcq",
+        "topic": "Modulus Equation",
+        "question": "Find the sum of all solutions to |2x − 6| = 4.",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctIndex": 2,
+        "solution": "2x − 6 = 4 → x = 5. 2x − 6 = −4 → x = 1. Sum = 5 + 1 = 6.",
+        "hinglishSolution": "Do cases: +4 → x=5, −4 → x=1. Sum = 6!",
+        "trick": "Shortcut: |ax−b|=c → sum of roots = 2b/a = 6!"
+      },
+      {
+        "id": "aq-nt-14",
+        "type": "mcq",
+        "topic": "Composite Function",
+        "question": "If f(x) = 2x + 3 and g(x) = x², find f(g(2)).",
+        "options": [
+          "7",
+          "11",
+          "25",
+          "49"
+        ],
+        "correctIndex": 1,
+        "solution": "g(2) = 4. f(4) = 2(4) + 3 = 11.",
+        "hinglishSolution": "Andar se bahar: g(2) = 4 → f(4) = 2(4)+3 = 11!",
+        "trick": "Careful: f(g(x)) ≠ g(f(x))!"
+      },
+      {
+        "id": "aq-nt-15",
+        "type": "mcq",
+        "topic": "AM ≥ GM Minimum",
+        "question": "For any positive real number x > 0, what is the minimum value of x + 1/x?",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "4"
+        ],
+        "correctIndex": 2,
+        "solution": "By AM ≥ GM, (x + 1/x)/2 ≥ √(x·1/x) = 1 → x + 1/x ≥ 2.",
+        "hinglishSolution": "AM ≥ GM lagao: x + 1/x ≥ 2 (achieved at x = 1)!",
+        "trick": "x + a/x min value = 2√a!"
+      }
+    ]
+  }
+}

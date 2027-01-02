@@ -5,7 +5,7 @@
   "chapter": "Seating Arrangements (Linear & Circular)",
   "chapterOrder": 6,
   "mockNumber": 2,
-  "durationSec": 1080,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (5–10 Qs), Tcs_prime_2027.pdf (pp. 132–134).",
@@ -154,6 +154,102 @@
         "solution": "Standing at 12 o'clock facing outward (North), your right hand points East — towards 2 o'clock (clockwise around the circle).",
         "hinglishSolution": "Khud ko 12 o'clock pe khada socho, face baahar (North) ki taraf. Tumhara RIGHT hand kis taraf hai? East (2 o'clock / clockwise)! Facing centre hota toh 10 o'clock hota.",
         "trick": "Facing Centre → Right = Anticlockwise. Facing Outward → Right = Clockwise!"
+      },
+      {
+        "id": "r-st2-10",
+        "type": "mcq",
+        "topic": "Circular Opposite",
+        "question": "In an 8-person circle facing the centre, position 1 is opposite position 5. Which position is opposite position 3?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "2"
+        ],
+        "correctIndex": 1,
+        "solution": "Opposite = pos + n/2 = 3 + 4 = 7.",
+        "hinglishSolution": "8 logo mein opposite = +4! 3 + 4 = 7!",
+        "trick": "General formula: opp = pos ± (n/2)!"
+      },
+      {
+        "id": "r-st2-11",
+        "type": "mcq",
+        "topic": "Left-Right Swap",
+        "question": "A, B, C, D sit in a line facing North: A – B – C – D. If A and D swap seats, who is now immediately left of B?",
+        "options": [
+          "A",
+          "C",
+          "D",
+          "None"
+        ],
+        "correctIndex": 2,
+        "solution": "New row: D – B – C – A. Immediately left of B is D.",
+        "hinglishSolution": "Swap ke baad: D, B, C, A → B ke left = D!",
+        "trick": "Simple position rewrite."
+      },
+      {
+        "id": "r-st2-12",
+        "type": "mcq",
+        "topic": "Linear Position Count",
+        "question": "Seven friends sit in a row facing North. Ravi is 3rd from the left. How many friends sit to Ravi's right?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "7 − 3 = 4.",
+        "hinglishSolution": "Left mein 2, Ravi (3rd), right mein 7−3 = 4!",
+        "trick": "Right count = Total − Left Rank."
+      },
+      {
+        "id": "r-st2-13",
+        "type": "mcq",
+        "topic": "Circular Outward",
+        "question": "Around a circular table, Maya faces OUTWARD (away from centre). In which direction is her RIGHT hand?",
+        "options": [
+          "Clockwise",
+          "Anticlockwise",
+          "Towards centre",
+          "Straight ahead"
+        ],
+        "correctIndex": 0,
+        "solution": "Facing centre → Right is anticlockwise. Facing outward → Right is clockwise.",
+        "hinglishSolution": "Outward face → Right = Clockwise! (Centre face ke bilkul ulta!)",
+        "trick": "Centre: R=ACW, L=CW | Outward: R=CW, L=ACW!"
+      },
+      {
+        "id": "r-st2-14",
+        "type": "mcq",
+        "topic": "Circular Count Between",
+        "question": "In a 6-person circle facing centre, if A is adjacent to B and C, how many people sit strictly between B and C going the LONG way around?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correctIndex": 1,
+        "solution": "Arc B–A–C uses 3 seats → remaining 3 seats are strictly between B and C.",
+        "hinglishSolution": "6 total − 3 (B,A,C) = 3 seats!",
+        "trick": "Visual circle draw karo."
+      },
+      {
+        "id": "r-st2-15",
+        "type": "mcq",
+        "topic": "Parallel Row Opposite",
+        "question": "Two parallel rows of 3 face each other: Row 1 (South) has A, B, C; Row 2 (North) has X, Y, Z. B sits opposite Y. A sits diagonally opposite Z. Who sits opposite C?",
+        "options": [
+          "X",
+          "Y",
+          "Z",
+          "Cannot be determined"
+        ],
+        "correctIndex": 2,
+        "solution": "Ends pair diagonally: if A↔Z diagonally, then A is opposite X and C is opposite Z.",
+        "hinglishSolution": "Middle B↔Y. A aur Z diagonal corners pe hain → C ke saamne Z!",
+        "trick": "Opposite corners match diagonally!"
       }
     ]
   }

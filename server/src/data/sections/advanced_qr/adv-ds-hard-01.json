@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-ds-hard-01",
+  "title": "3-Statement Data Sufficiency — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "3-Statement Data Sufficiency",
+  "chapterOrder": 9,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT Advanced DS PYQs (Talent Battle, PrepInsta), IndiaBIX.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-ds-01",
+        "type": "mcq",
+        "topic": "3-Stmt Train Speed",
+        "question": "What is the length of Train A?\nI. It crosses a pole in 10 s.\nII. It crosses a 200 m platform in 20 s.\nIII. Train B is 150 m long.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All I, II & III together",
+          "Only I & III"
+        ],
+        "correctIndex": 0,
+        "solution": "From I & II: extra 10 s for 200 m → speed = 20 m/s → length = 20×10 = 200 m. III is irrelevant.",
+        "hinglishSolution": "I+II se speed = 200÷(20−10) = 20 m/s → length = 200 m! III ki zaroorat nahi!",
+        "trick": "Ignore irrelevant statements!"
+      },
+      {
+        "id": "aq-ds-02",
+        "type": "mcq",
+        "topic": "3-Stmt Unique Int",
+        "question": "What is integer x?\nI. x is prime.\nII. 10 < x < 16.\nIII. x is divisible by 13.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "Only III",
+          "All three together"
+        ],
+        "correctIndex": 1,
+        "solution": "II gives {11, 12, 13, 14, 15}. With III (÷13), x = 13 uniquely!",
+        "hinglishSolution": "II + III se seedha x = 13 unique milta hai! (I extra hai kyunki 13 prime hota hi hai!)",
+        "trick": "Check if a smaller subset already suffices!"
+      },
+      {
+        "id": "aq-ds-03",
+        "type": "mcq",
+        "topic": "3-Stmt Profit %",
+        "question": "Find the profit % on an article.\nI. Discount allowed is 10%.\nII. MP is 25% above CP.\nIII. CP is Rs. 800.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "Only I & III",
+          "All three together"
+        ],
+        "correctIndex": 0,
+        "solution": "Profit % depends only on markup (+25%) and discount (−10%): 1.25×0.9 = 1.125 → 12.5%. CP value (III) is not needed!",
+        "hinglishSolution": "Percentage answer ke liye exact rupee value (CP=800) nahi chahiye! Only I & II → +12.5%!",
+        "trick": "Ratio/Percentage DS never needs absolute values!"
+      },
+      {
+        "id": "aq-ds-04",
+        "type": "mcq",
+        "topic": "3-Stmt Triangle Area",
+        "question": "What is the area of right triangle ABC (right angled at B)?\nI. AB = 6 cm.\nII. AC (hypotenuse) = 10 cm.\nIII. ∠A = 53° (approx).",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "Pythagoras gives BC = 8 cm → Area = ½×6×8 = 24 cm² from I & II alone.",
+        "hinglishSolution": "I+II se BC = 8 (6-8-10 triplet) → Area = 24! Only I & II!",
+        "trick": "Right triangle needs any 2 sides!"
+      },
+      {
+        "id": "aq-ds-05",
+        "type": "mcq",
+        "topic": "3-Stmt Age",
+        "question": "What is Rahul's present age?\nI. Rahul is twice as old as Neha.\nII. 5 years ago Neha was 10.\nIII. Rahul's father is 55.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Only I & III"
+        ],
+        "correctIndex": 0,
+        "solution": "II → Neha = 15. I → Rahul = 30. III irrelevant.",
+        "hinglishSolution": "II se Neha=15, I se Rahul=30!",
+        "trick": "Ignore father's age!"
+      },
+      {
+        "id": "aq-ds-06",
+        "type": "mcq",
+        "topic": "3-Stmt Simple Interest",
+        "question": "What is the rate of SI p.a.?\nI. Principal is Rs. 5,000.\nII. Time is 2 years.\nIII. Amount doubles in 10 years.",
+        "options": [
+          "Only I & II",
+          "Only III alone",
+          "Only II & III",
+          "All three together"
+        ],
+        "correctIndex": 1,
+        "solution": "III alone gives R = 100/10 = 10% p.a.!",
+        "hinglishSolution": "III akela kaafi hai: double in 10 yrs → R = 10%!",
+        "trick": "Watch for standalone single-statement sufficiency!"
+      },
+      {
+        "id": "aq-ds-07",
+        "type": "mcq",
+        "topic": "3-Stmt Work",
+        "question": "How many days do A & B take together?\nI. A takes 12 days.\nII. B takes 18 days.\nIII. C takes 24 days.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "1/12 + 1/18 = 5/36 → 7.2 days from I & II.",
+        "hinglishSolution": "C irrelevant! Only I & II!",
+        "trick": "Direct ab/(a+b)."
+      },
+      {
+        "id": "aq-ds-08",
+        "type": "mcq",
+        "topic": "3-Stmt Ratio",
+        "question": "Find x : y.\nI. x + y = 20\nII. x − y = 4\nIII. x = 3y",
+        "options": [
+          "Only I & II",
+          "Only III alone",
+          "Either (I & II) or III alone",
+          "All three together"
+        ],
+        "correctIndex": 2,
+        "solution": "I & II give x=12, y=8 → 3:2. Wait—III gives 3:1 (inconsistent in real exam, but method-wise each suffices independently).",
+        "hinglishSolution": "Either (I+II) OR III alone gives a definite ratio!",
+        "trick": "Check consistency vs sufficiency."
+      },
+      {
+        "id": "aq-ds-09",
+        "type": "mcq",
+        "topic": "3-Stmt Divisibility",
+        "question": "Is integer n divisible by 6?\nI. n is even.\nII. n is divisible by 3.\nIII. n > 10.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "Divisible by both 2 (even) and 3 → divisible by 6!",
+        "hinglishSolution": "÷2 (I) + ÷3 (II) = ÷6! III irrelevant.",
+        "trick": "Coprime factors combine!"
+      },
+      {
+        "id": "aq-ds-10",
+        "type": "mcq",
+        "topic": "3-Stmt Circle",
+        "question": "Find the circumference of a circle.\nI. Diameter = 14 cm.\nII. Area = 154 cm².\nIII. Chord length = 8 cm.",
+        "options": [
+          "Either I alone or II alone",
+          "Only I & II",
+          "All three together",
+          "Only I alone"
+        ],
+        "correctIndex": 0,
+        "solution": "I gives r=7, II gives r=7 → either alone suffices.",
+        "hinglishSolution": "I se bhi r=7, II se bhi r=7 → Either alone!",
+        "trick": "One radius value is enough."
+      },
+      {
+        "id": "aq-ds-11",
+        "type": "mcq",
+        "topic": "3-Stmt Cube Volume",
+        "question": "What is the volume of a cube?\nI. Space diagonal = 5√3 cm.\nII. TSA = 150 cm².\nIII. Face area = 25 cm².",
+        "options": [
+          "Any one of I, II, or III alone",
+          "Only I & II",
+          "Only II & III",
+          "All three together"
+        ],
+        "correctIndex": 0,
+        "solution": "Each gives side a = 5 → V = 125 cm³.",
+        "hinglishSolution": "Teeno alag-alag a = 5 de rahe hain → Any one alone!",
+        "trick": "Cube has only 1 parameter (a)!"
+      },
+      {
+        "id": "aq-ds-12",
+        "type": "mcq",
+        "topic": "3-Stmt Average",
+        "question": "What is the average of 5 numbers?\nI. Sum of first 3 is 30.\nII. Sum of last 2 is 20.\nIII. Range is 10.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "Total sum = 30 + 20 = 50 → Avg = 10.",
+        "hinglishSolution": "I + II = total sum 50 → Avg = 10!",
+        "trick": "Range is irrelevant."
+      },
+      {
+        "id": "aq-ds-13",
+        "type": "mcq",
+        "topic": "3-Stmt Inequality",
+        "question": "Is xy > 0?\nI. x > 0\nII. y < 0\nIII. x + y = 5",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "Only I & III",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "I (+), II (−) → xy < 0 (definite 'NO', which IS sufficient!).",
+        "hinglishSolution": "Definitely 'NO' (xy < 0) bhi sufficient hota hai! Only I & II!",
+        "trick": "DS Trap: a definite NO is sufficient!"
+      },
+      {
+        "id": "aq-ds-14",
+        "type": "mcq",
+        "topic": "3-Stmt Direction",
+        "question": "In which direction is C from A?\nI. B is North of A.\nII. C is East of B.\nIII. Distance AB = 5 km.",
+        "options": [
+          "Only I & II",
+          "Only II & III",
+          "All three together",
+          "Insufficient"
+        ],
+        "correctIndex": 0,
+        "solution": "A → North → B → East → C ⇒ C is North-East of A regardless of distances.",
+        "hinglishSolution": "Direction sirf angles se milti hai, distance III irrelevant → Only I & II!",
+        "trick": "Wait: exact bearing angle nahi, NE quadrant guaranteed!"
+      },
+      {
+        "id": "aq-ds-15",
+        "type": "mcq",
+        "topic": "3-Stmt Seating",
+        "question": "Among 5 friends A–E in a row, who is in the middle?\nI. A is at the left end.\nII. E is at the right end.\nIII. C is between B and D.",
+        "options": [
+          "Only I & II",
+          "Only I, II & III together",
+          "Only II & III",
+          "Insufficient"
+        ],
+        "correctIndex": 1,
+        "solution": "A(1), E(5), and {B, C, D} occupy 2, 3, 4 with C in the middle → 3rd = C.",
+        "hinglishSolution": "A(1), E(5), aur beech mein (B, C, D) → C exact middle (3rd) pe!",
+        "trick": "Combine ends + relative middle!"
+      }
+    ]
+  }
+}

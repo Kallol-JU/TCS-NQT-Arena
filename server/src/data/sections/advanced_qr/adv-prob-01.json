@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-prob-01",
+  "title": "Advanced Probability & Bayes — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Advanced Probability & Bayes",
+  "chapterOrder": 2,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Probability, TCS Digital/Prime PYQs, Tcs_prime_2027.pdf (pp. 75–79).",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-pr-01",
+        "type": "mcq",
+        "topic": "Bayes' Theorem",
+        "question": "Bag 1 has 3 Red & 2 Blue balls; Bag 2 has 2 Red & 4 Blue balls. A bag is chosen at random and a ball drawn is Red. What is the probability it came from Bag 1?",
+        "options": [
+          "3/5",
+          "9/14",
+          "5/14",
+          "1/2"
+        ],
+        "correctIndex": 1,
+        "solution": "P(R|B1)=3/5, P(R|B2)=1/3. Bayes: (3/5) / (3/5 + 1/3) = (9/15) / (14/15) = 9/14.",
+        "hinglishSolution": "Bayes shortcut: P(B1|R) = P(R|B1) ÷ [P(R|B1)+P(R|B2)] = (3/5) ÷ (14/15) = 9/14!",
+        "trick": "Equal prior (1/2) ho to 1/2 cancel ho jaata hai!"
+      },
+      {
+        "id": "aq-pr-02",
+        "type": "mcq",
+        "topic": "Binomial Probability",
+        "question": "A fair coin is tossed 4 times. What is the probability of getting EXACTLY 3 heads?",
+        "options": [
+          "1/8",
+          "1/4",
+          "3/8",
+          "5/16"
+        ],
+        "correctIndex": 1,
+        "solution": "⁴C₃ / 2⁴ = 4 / 16 = 1/4.",
+        "hinglishSolution": "⁴C₃ ÷ 16 = 4 ÷ 16 = 1/4!",
+        "trick": "Exact k heads in n tosses = ⁿCₖ / 2ⁿ!"
+      },
+      {
+        "id": "aq-pr-03",
+        "type": "mcq",
+        "topic": "At Least One Six",
+        "question": "Two fair dice are thrown. What is the probability of getting AT LEAST one 6?",
+        "options": [
+          "1/3",
+          "11/36",
+          "12/36",
+          "1/6"
+        ],
+        "correctIndex": 1,
+        "solution": "1 − P(no 6 on either) = 1 − (5/6)² = 1 − 25/36 = 11/36.",
+        "hinglishSolution": "1 − (koi 6 nahi) = 1 − 25/36 = 11/36!",
+        "trick": "At least one = 1 − P(none)!"
+      },
+      {
+        "id": "aq-pr-04",
+        "type": "mcq",
+        "topic": "Independent Union",
+        "question": "If A and B are independent events with P(A) = 0.4 and P(B) = 0.5, find P(A ∪ B).",
+        "options": [
+          "0.6",
+          "0.7",
+          "0.8",
+          "0.9"
+        ],
+        "correctIndex": 1,
+        "solution": "P(A∩B) = 0.4×0.5 = 0.2. P(A∪B) = 0.4 + 0.5 − 0.2 = 0.7.",
+        "hinglishSolution": "Formula: P(A)+P(B)−P(A)P(B) = 0.4+0.5−0.2 = 0.7!",
+        "trick": "Independent: P(A∩B) = P(A)×P(B)."
+      },
+      {
+        "id": "aq-pr-05",
+        "type": "mcq",
+        "topic": "Problem Solved (IndiaBIX)",
+        "question": "A can solve a problem with probability 1/2 and B with probability 1/3. If both try independently, what is the probability the problem is solved?",
+        "options": [
+          "1/2",
+          "2/3",
+          "5/6",
+          "1/6"
+        ],
+        "correctIndex": 1,
+        "solution": "1 − P(both fail) = 1 − (1/2)×(2/3) = 1 − 1/3 = 2/3.",
+        "hinglishSolution": "1 − dono fail: 1 − (1/2 × 2/3) = 2/3!",
+        "trick": "IndiaBIX classic!"
+      },
+      {
+        "id": "aq-pr-06",
+        "type": "mcq",
+        "topic": "Contradicting Truth (IndiaBIX)",
+        "question": "A speaks truth in 75% of cases and B in 80% of cases. In what percentage of cases are they likely to contradict each other?",
+        "options": [
+          "25%",
+          "30%",
+          "35%",
+          "40%"
+        ],
+        "correctIndex": 2,
+        "solution": "P(A true, B false) + P(A false, B true) = (3/4)(1/5) + (1/4)(4/5) = 7/20 = 35%.",
+        "hinglishSolution": "Contradict = ek sach, ek jhooth: (0.75×0.20) + (0.25×0.80) = 0.15 + 0.20 = 35%!",
+        "trick": "IndiaBIX #1 TCS probability question!"
+      },
+      {
+        "id": "aq-pr-07",
+        "type": "mcq",
+        "topic": "Cards Without Replacement",
+        "question": "Two cards are drawn successively without replacement from a standard 52-card deck. Probability both are Aces:",
+        "options": [
+          "1/169",
+          "1/221",
+          "1/26",
+          "4/663"
+        ],
+        "correctIndex": 1,
+        "solution": "(4/52) × (3/51) = (1/13) × (1/17) = 1/221.",
+        "hinglishSolution": "4/52 × 3/51 = 1 ÷ (13×17) = 1/221!",
+        "trick": "13×17 = 221 rat lo!"
+      },
+      {
+        "id": "aq-pr-08",
+        "type": "mcq",
+        "topic": "Sum > 9 on Two Dice",
+        "question": "When two fair dice are rolled, what is the probability that the sum exceeds 9?",
+        "options": [
+          "1/9",
+          "1/6",
+          "5/36",
+          "1/4"
+        ],
+        "correctIndex": 1,
+        "solution": "Sum 10 (3 ways) + 11 (2 ways) + 12 (1 way) = 6/36 = 1/6.",
+        "hinglishSolution": "10, 11, 12 = 3 + 2 + 1 = 6 cases → 6/36 = 1/6!",
+        "trick": "Sum > 9 matlab 10, 11, ya 12!"
+      },
+      {
+        "id": "aq-pr-09",
+        "type": "mcq",
+        "topic": "Leap Year 53 Sundays",
+        "question": "What is the probability that a randomly selected leap year has 53 Sundays?",
+        "options": [
+          "1/7",
+          "2/7",
+          "3/7",
+          "1/4"
+        ],
+        "correctIndex": 1,
+        "solution": "366 days = 52 weeks + 2 odd days → 2/7 chance one is Sunday.",
+        "hinglishSolution": "Leap year = 52 weeks + 2 extra days → 2/7!",
+        "trick": "Non-leap = 1/7 | Leap = 2/7!"
+      },
+      {
+        "id": "aq-pr-10",
+        "type": "mcq",
+        "topic": "Non-Leap 53 Sundays",
+        "question": "What is the probability that a non-leap year has 53 Sundays?",
+        "options": [
+          "1/7",
+          "2/7",
+          "1/52",
+          "5/7"
+        ],
+        "correctIndex": 0,
+        "solution": "365 days = 52 weeks + 1 odd day → 1/7.",
+        "hinglishSolution": "Non-leap = 1 extra day → 1/7!",
+        "trick": "Exact contrast with leap year!"
+      },
+      {
+        "id": "aq-pr-11",
+        "type": "mcq",
+        "topic": "One of Each Color",
+        "question": "A bag has 3 Red, 4 Green, and 5 Blue balls. If 3 balls are drawn at random, probability of getting 1 of each color:",
+        "options": [
+          "3/11",
+          "2/11",
+          "4/11",
+          "1/4"
+        ],
+        "correctIndex": 0,
+        "solution": "(3 × 4 × 5) / ¹²C₃ = 60 / 220 = 3/11.",
+        "hinglishSolution": "Favourable = 3×4×5 = 60. Total = ¹²C₃ = 220 → 60/220 = 3/11!",
+        "trick": "¹²C₃ = 12×11×10/6 = 220."
+      },
+      {
+        "id": "aq-pr-12",
+        "type": "mcq",
+        "topic": "Conditional Probability",
+        "question": "If P(A) = 0.6 and P(B|A) = 0.5, find P(A ∩ B).",
+        "options": [
+          "0.1",
+          "0.3",
+          "0.55",
+          "0.8"
+        ],
+        "correctIndex": 1,
+        "solution": "P(A ∩ B) = P(A) × P(B|A) = 0.6 × 0.5 = 0.3.",
+        "hinglishSolution": "Multiplication rule: 0.6 × 0.5 = 0.3!",
+        "trick": "P(B|A) = P(A∩B)/P(A)."
+      },
+      {
+        "id": "aq-pr-13",
+        "type": "mcq",
+        "topic": "Expected Value of Die",
+        "question": "What is the expected value E(X) of a single roll of a fair 6-sided die?",
+        "options": [
+          "3",
+          "3.2",
+          "3.5",
+          "4"
+        ],
+        "correctIndex": 2,
+        "solution": "(1+2+3+4+5+6)/6 = 21/6 = 3.5.",
+        "hinglishSolution": "Symmetric distribution → midpoint (1+6)/2 = 3.5!",
+        "trick": "E(X) for 1..n = (n+1)/2."
+      },
+      {
+        "id": "aq-pr-14",
+        "type": "mcq",
+        "topic": "With Replacement",
+        "question": "A box has 2 black and 3 white balls. If 2 balls are drawn WITH replacement, probability both are black:",
+        "options": [
+          "1/10",
+          "4/25",
+          "2/25",
+          "9/25"
+        ],
+        "correctIndex": 1,
+        "solution": "(2/5) × (2/5) = 4/25.",
+        "hinglishSolution": "Replacement hai to pool same rehta hai: (2/5)² = 4/25!",
+        "trick": "With replacement = independent!"
+      },
+      {
+        "id": "aq-pr-15",
+        "type": "mcq",
+        "topic": "King or Heart",
+        "question": "One card is drawn from a 52-card deck. Probability it is a King OR a Heart:",
+        "options": [
+          "17/52",
+          "4/13",
+          "1/4",
+          "3/13"
+        ],
+        "correctIndex": 1,
+        "solution": "(4 + 13 − 1) / 52 = 16 / 52 = 4/13.",
+        "hinglishSolution": "4 Kings + 13 Hearts − 1 (King of Hearts overlap) = 16/52 = 4/13!",
+        "trick": "Inclusion-exclusion: never double-count the overlap card!"
+      }
+    ]
+  }
+}

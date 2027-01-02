@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-pl-02",
+  "title": "Profit, Loss & Discount — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Profit, Loss & Discount",
+  "chapterOrder": 4,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT PYQs, IndiaBIX Profit & Loss, Syllabus Module 4 (Circled High Priority).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-pl2-01",
+        "type": "mcq",
+        "topic": "CP : MP Ratio",
+        "question": "A shopkeeper earns a profit of 20% even after allowing a discount of 10%. What is the ratio of Cost Price to Marked Price?",
+        "options": [
+          "2 : 3",
+          "3 : 4",
+          "4 : 5",
+          "5 : 6"
+        ],
+        "correctIndex": 1,
+        "solution": "CP / MP = (100 − d) / (100 + p) = (100 − 10) / (100 + 20) = 90 / 120 = 3 : 4.",
+        "hinglishSolution": "Golden TCS formula: CP : MP = (100 − Discount%) : (100 + Profit%) = 90 : 120 = 3 : 4!",
+        "trick": "Ye ek formula P&L ke 50% questions 5 sec mein uda deta hai!"
+      },
+      {
+        "id": "a-pl2-02",
+        "type": "mcq",
+        "topic": "Free Articles Discount",
+        "question": "What is the effective discount percentage on a 'Buy 5, Get 3 Free' offer?",
+        "options": [
+          "30%",
+          "33.33%",
+          "37.5%",
+          "60%"
+        ],
+        "correctIndex": 2,
+        "solution": "Free = 3, Total received = 5 + 3 = 8. Discount % = (3/8) × 100 = 37.5%.",
+        "hinglishSolution": "Free items upar (3), TOTAL items neeche (5+3=8): (3÷8)×100 = 37.5%!",
+        "trick": "Free / (Paid + Free) × 100 — kabhi 3/5 mat likho!"
+      },
+      {
+        "id": "a-pl2-03",
+        "type": "mcq",
+        "topic": "Re-pricing Target",
+        "question": "By selling an article for Rs. 850, a man loses 15%. At what price must he sell it to gain 15%?",
+        "options": [
+          "Rs. 1,050",
+          "Rs. 1,100",
+          "Rs. 1,150",
+          "Rs. 1,200"
+        ],
+        "correctIndex": 2,
+        "solution": "85% = 850 → 1% = 10 → 115% = Rs. 1,150.",
+        "hinglishSolution": "15% loss = 85% = Rs. 850 → 1% = 10! 15% profit = 115% = Rs. 1,150!",
+        "trick": "CP nikalne ki bhi zaroorat nahi: 850 × 115/85 = 1150!"
+      },
+      {
+        "id": "a-pl2-04",
+        "type": "mcq",
+        "topic": "Oranges / Cross-Multiply",
+        "question": "A vendor bought oranges at 6 for Rs. 20 and sold them at 4 for Rs. 18. Find his profit percentage.",
+        "options": [
+          "25%",
+          "30%",
+          "35%",
+          "40%"
+        ],
+        "correctIndex": 2,
+        "solution": "CP of 12 (LCM) = Rs. 40; SP of 12 = Rs. 54. Profit = (14/40)×100 = 35%.",
+        "hinglishSolution": "6 aur 4 ka LCM = 12 oranges lo! CP(12) = 40, SP(12) = 54. Profit = 14/40 × 100 = 35%!",
+        "trick": "Hamesha quantities ka LCM le kar compare karo!"
+      },
+      {
+        "id": "a-pl2-05",
+        "type": "mcq",
+        "topic": "Chain Selling",
+        "question": "A sells a bicycle to B at a 20% profit and B sells it to C at a 25% profit. If C pays Rs. 300, how much did A pay for it?",
+        "options": [
+          "Rs. 180",
+          "Rs. 200",
+          "Rs. 210",
+          "Rs. 220"
+        ],
+        "correctIndex": 1,
+        "solution": "A × 1.20 × 1.25 = 300 → A × 1.50 = 300 → A = Rs. 200.",
+        "hinglishSolution": "A × 6/5 × 5/4 = 300 → A × 3/2 = 300 → A = Rs. 200!",
+        "trick": "Fractions cancel karo: 6/5 × 5/4 = 3/2 → ulta multiply 300×2/3 = 200!"
+      },
+      {
+        "id": "a-pl2-06",
+        "type": "mcq",
+        "topic": "Markup + False Weight",
+        "question": "A trader marks up his goods by 20% above cost price and also uses an 800 g weight instead of 1 kg. What is his overall profit percentage?",
+        "options": [
+          "40%",
+          "45%",
+          "50%",
+          "55%"
+        ],
+        "correctIndex": 2,
+        "solution": "CP for 800 g = 80 (assuming Re 1/g... wait 100g = 10). Revenue = 120, Cost = 80 → Profit = (40/80)×100 = 50%.",
+        "hinglishSolution": "1 kg = Rs. 100 maano. Usne 800g diya (cost = 80) aur price liya 100 + 20% = 120. Profit = (40 ÷ 80) × 100 = 50%!",
+        "trick": "Dono cheats combine: (120/80 − 1) × 100 = 50%!"
+      },
+      {
+        "id": "a-pl2-07",
+        "type": "mcq",
+        "topic": "Marked Price",
+        "question": "After giving a discount of 20%, a jacket is sold for Rs. 800. What is its marked price?",
+        "options": [
+          "Rs. 960",
+          "Rs. 1,000",
+          "Rs. 1,040",
+          "Rs. 1,100"
+        ],
+        "correctIndex": 1,
+        "solution": "80% of MP = 800 → MP = 800 / 0.8 = Rs. 1,000.",
+        "hinglishSolution": "20% discount ke baad bacha 80% = 800 → 100% (MP) = Rs. 1,000!",
+        "trick": "Discount hamesha MP pe calculate hota hai."
+      },
+      {
+        "id": "a-pl2-08",
+        "type": "mcq",
+        "topic": "Successive Discount on Price",
+        "question": "An article marked at Rs. 1,500 is sold with two successive discounts of 20% and 10%. Find its selling price.",
+        "options": [
+          "Rs. 1,050",
+          "Rs. 1,080",
+          "Rs. 1,100",
+          "Rs. 1,120"
+        ],
+        "correctIndex": 1,
+        "solution": "1500 × 0.8 × 0.9 = Rs. 1,080.",
+        "hinglishSolution": "1500 − 20% (300) = 1200. 1200 − 10% (120) = Rs. 1,080!",
+        "trick": "Chain multiply: 1500 × 0.72 = 1080."
+      },
+      {
+        "id": "a-pl2-09",
+        "type": "mcq",
+        "topic": "SP Diff = Profit Diff",
+        "question": "An article was sold at 10% profit instead of 10% loss, fetching Rs. 120 more. Find the cost price.",
+        "options": [
+          "Rs. 500",
+          "Rs. 550",
+          "Rs. 600",
+          "Rs. 650"
+        ],
+        "correctIndex": 2,
+        "solution": "Gap between −10% and +10% = 20% = 120 → 1% = 6 → CP = Rs. 600.",
+        "hinglishSolution": "−10% se +10% ka jump = 20%! 20% = 120 → 100% (CP) = Rs. 600!",
+        "trick": "Loss se Profit mein jaao to % ADD hote hain (10+10=20%)."
+      },
+      {
+        "id": "a-pl2-10",
+        "type": "mcq",
+        "topic": "MP for 25% Profit",
+        "question": "An item costs Rs. 400. What should be its marked price so that after a 20% discount the dealer gains 25%?",
+        "options": [
+          "Rs. 560",
+          "Rs. 600",
+          "Rs. 625",
+          "Rs. 650"
+        ],
+        "correctIndex": 2,
+        "solution": "MP = CP × (100+p)/(100−d) = 400 × 125/80 = Rs. 625.",
+        "hinglishSolution": "400 × 125 ÷ 80 = 5 × 125 = Rs. 625!",
+        "trick": "CP×(100+p) = MP×(100−d)!"
+      },
+      {
+        "id": "a-pl2-11",
+        "type": "mcq",
+        "topic": "SP Same +10%, −10%",
+        "question": "Two shirts are sold for Rs. 990 each, one at 10% gain and one at 10% loss. Net loss % is:",
+        "options": [
+          "0%",
+          "1%",
+          "2%",
+          "5%"
+        ],
+        "correctIndex": 1,
+        "solution": "10²/100 = 1% loss.",
+        "hinglishSolution": "Same SP, +10% & −10% → 1% loss!",
+        "trick": "x²/100% loss!"
+      },
+      {
+        "id": "a-pl2-12",
+        "type": "mcq",
+        "topic": "Overhead Cost",
+        "question": "A laptop bought for Rs. 28,000 needs Rs. 2,000 for upgrades. If sold for Rs. 36,000, profit % is:",
+        "options": [
+          "18%",
+          "20%",
+          "22%",
+          "25%"
+        ],
+        "correctIndex": 1,
+        "solution": "Total CP = 30,000. Profit = 6,000. % = (6000/30000)×100 = 20%.",
+        "hinglishSolution": "CP = 28k+2k = 30k. Profit = 6k → 6/30 = 20%!",
+        "trick": "Overhead hamesha CP mein jodo."
+      },
+      {
+        "id": "a-pl2-13",
+        "type": "mcq",
+        "topic": "Loss %",
+        "question": "An article bought for Rs. 250 is sold for Rs. 210. Find the loss percent.",
+        "options": [
+          "12%",
+          "14%",
+          "16%",
+          "20%"
+        ],
+        "correctIndex": 2,
+        "solution": "(40 / 250) × 100 = 16%.",
+        "hinglishSolution": "Loss = 40. 40 ÷ 250 × 100 = 16%!",
+        "trick": "Base 250 → ×0.4 = %!"
+      },
+      {
+        "id": "a-pl2-14",
+        "type": "mcq",
+        "topic": "False Weight 800g",
+        "question": "A dishonest seller sells at CP but uses 800 g instead of 1 kg. His profit % is:",
+        "options": [
+          "20%",
+          "25%",
+          "30%",
+          "33.3%"
+        ],
+        "correctIndex": 1,
+        "solution": "(200 / 800) × 100 = 25%.",
+        "hinglishSolution": "200g bachaya, 800g diya → 200/800 = 25%!",
+        "trick": "Error / Given × 100!"
+      },
+      {
+        "id": "a-pl2-15",
+        "type": "mcq",
+        "topic": "CP of 12 = SP of 10",
+        "question": "If CP of 12 pens equals SP of 10 pens, find the gain percentage.",
+        "options": [
+          "16.67%",
+          "20%",
+          "25%",
+          "30%"
+        ],
+        "correctIndex": 1,
+        "solution": "(12−10)/10 × 100 = 20%.",
+        "hinglishSolution": "2 pens bache 10 bechne pe → 2/10 = 20%!",
+        "trick": "Shortcut: (CP_qty − SP_qty) / SP_qty × 100!"
+      }
+    ]
+  }
+}

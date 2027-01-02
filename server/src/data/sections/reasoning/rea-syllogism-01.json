@@ -5,7 +5,7 @@
   "chapter": "Syllogisms",
   "chapterOrder": 5,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), Tcs_prime_2027.pdf (pp. 124–125), PrepInsta.",
@@ -170,6 +170,86 @@
         "solution": "Keys and Doors both lie inside Locks but may or may not overlap. Neither holds alone, and Some + No form a complementary pair → Either I or II follows.",
         "hinglishSolution": "Keys aur Doors dono Locks ke andar hain, par aapas mein overlap karein ya na karein — fix nahi! Dono individually FALSE, par 'Some + No' complementary pair hai → Either I or II follows.",
         "trick": "Same rule: A aur B dono C ke andar hon aur aapas mein link na ho → Some A are B + No A is B = Either-Or!"
+      },
+      {
+        "id": "r-syl1-11",
+        "type": "mcq",
+        "topic": "All + Some",
+        "question": "Statements: All cats are dogs. Some dogs are birds. Conclusions: I. Some cats are birds. II. Some dogs are cats.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 1,
+        "solution": "From 'All cats are dogs', conversion 'Some dogs are cats' (II) definitely follows. Cats & birds need not overlap (I doesn't follow).",
+        "hinglishSolution": "All A are B → Some B are A (II ✓). Cats aur Birds ke beech koi confirmed link nahi (I ✗) → Only II follows!",
+        "trick": "No confirmed circle overlap = no definite conclusion!"
+      },
+      {
+        "id": "r-syl1-12",
+        "type": "mcq",
+        "topic": "All + No",
+        "question": "Statements: All pens are books. No book is a bag. Conclusions: I. No pen is a bag. II. Some books are pens.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Pen is wholly inside Book, and Book is disjoint from Bag → No pen is a bag (I ✓). Conversion gives Some books are pens (II ✓).",
+        "hinglishSolution": "Pen Poora Book ke andar hai, Book aur Bag alag hain → Pen aur Bag bhi bilkul alag (I ✓), aur Some books are pens (II ✓) → Both follow!",
+        "trick": "All A in B + No B is C → No A is C ALWAYS!"
+      },
+      {
+        "id": "r-syl1-13",
+        "type": "mcq",
+        "topic": "Either-Or Case",
+        "question": "Statements: Some A are B. No B is C. Wait—classic Either-Or: Statements: Some keys are locks. No lock is a door. Conclusions: I. Some keys are doors. II. No key is a door.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows"
+        ],
+        "correctIndex": 2,
+        "solution": "Complementary pair (Some + No) with same subject & predicate (keys, doors), where neither is individually definite → Either I or II follows.",
+        "hinglishSolution": "Complementary pair: 'Some' + 'No' + same terms (keys, doors), aur dono individually unsure → Either I or II follows!",
+        "trick": "Either-Or 3 conditions: (1) Same terms, (2) Both individually false, (3) One + and one −!"
+      },
+      {
+        "id": "r-syl1-14",
+        "type": "mcq",
+        "topic": "Some + Some",
+        "question": "Statements: Some apples are mangoes. Some mangoes are grapes. Conclusions: I. Some apples are grapes. II. All grapes are apples.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "correctIndex": 3,
+        "solution": "Two 'Some' statements do NOT link the extreme terms (apples & grapes) definitely.",
+        "hinglishSolution": "Do 'Some' ke beech koi guaranteed link nahi banta → Neither follows!",
+        "trick": "Some A are B + Some B are C → NO definite conclusion between A & C!"
+      },
+      {
+        "id": "r-syl1-15",
+        "type": "mcq",
+        "topic": "Possibility Case",
+        "question": "Statements: Some roses are red. No red is blue. Conclusion: Some roses are NOT blue.",
+        "options": [
+          "Definitely follows",
+          "Does not follow",
+          "Either-Or",
+          "Possibility only"
+        ],
+        "correctIndex": 0,
+        "solution": "The roses that are red can never be blue → definitely some roses are not blue.",
+        "hinglishSolution": "Jo roses red hain, wo kabhi blue nahi ho sakte → 'Some roses are NOT blue' definitely follows!",
+        "trick": "Some A are B + No B is C → Some A are NOT C!"
       }
     ]
   }

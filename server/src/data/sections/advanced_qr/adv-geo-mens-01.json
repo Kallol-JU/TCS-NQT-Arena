@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-geo-mens-01",
+  "title": "Geometry, Trigonometry & 3D Mensuration — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Geometry, Trigonometry & 3D Mensuration",
+  "chapterOrder": 5,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS Digital/Prime PYQs, Tcs_prime_2027.pdf (pp. 80–84), IndiaBIX.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-ge-01",
+        "type": "mcq",
+        "topic": "Distance Formula",
+        "question": "Find the distance between points (2, 4) and (6, 7).",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "solution": "√((6−2)² + (7−4)²) = √(16 + 9) = 5.",
+        "hinglishSolution": "dx=4, dy=3 → 3-4-5 triplet = 5!",
+        "trick": "Coordinate triplet shortcut!"
+      },
+      {
+        "id": "aq-ge-02",
+        "type": "mcq",
+        "topic": "Midpoint Formula",
+        "question": "What is the midpoint of the segment joining (2, 4) and (8, 6)?",
+        "options": [
+          "(4, 5)",
+          "(5, 5)",
+          "(5, 6)",
+          "(6, 5)"
+        ],
+        "correctIndex": 1,
+        "solution": "((2+8)/2, (4+6)/2) = (5, 5).",
+        "hinglishSolution": "Coordinates ka average: (5, 5)!",
+        "trick": "Midpoint = avg of x, avg of y."
+      },
+      {
+        "id": "aq-ge-03",
+        "type": "mcq",
+        "topic": "Slope of a Line",
+        "question": "Find the slope of the line passing through (1, 2) and (4, 8).",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "m = (8 − 2) / (4 − 1) = 6 / 3 = 2.",
+        "hinglishSolution": "Rise ÷ Run = (8−2) ÷ (4−1) = 2!",
+        "trick": "m = (y₂−y₁)/(x₂−x₁)."
+      },
+      {
+        "id": "aq-ge-04",
+        "type": "mcq",
+        "topic": "Tangent-Secant Theorem",
+        "question": "From external point P, tangent PT and secant PAB are drawn to a circle. If PA = 2 cm and PB = 8 cm, find PT.",
+        "options": [
+          "3 cm",
+          "4 cm",
+          "5 cm",
+          "6 cm"
+        ],
+        "correctIndex": 1,
+        "solution": "PT² = PA × PB = 2 × 8 = 16 → PT = 4 cm.",
+        "hinglishSolution": "Formula: PT² = PA × PB = 16 → PT = 4 cm!",
+        "trick": "Tangent² = outside × FULL secant!"
+      },
+      {
+        "id": "aq-ge-05",
+        "type": "mcq",
+        "topic": "Angle in Semicircle",
+        "question": "If AB is the diameter of a circle and C lies on its circumference, what is angle ∠ACB?",
+        "options": [
+          "45°",
+          "60°",
+          "90°",
+          "120°"
+        ],
+        "correctIndex": 2,
+        "solution": "Angle subtended by a diameter at any point on the circle is always 90°.",
+        "hinglishSolution": "Semicircle ka angle hamesha 90° hota hai!",
+        "trick": "Thales' Theorem!"
+      },
+      {
+        "id": "aq-ge-06",
+        "type": "mcq",
+        "topic": "Regular Hexagon Angle",
+        "question": "What is each interior angle of a regular hexagon (6 sides)?",
+        "options": [
+          "108°",
+          "120°",
+          "135°",
+          "144°"
+        ],
+        "correctIndex": 1,
+        "solution": "(n−2)×180/n = 4×180/6 = 120°.",
+        "hinglishSolution": "Exterior = 360÷6 = 60° → Interior = 180−60 = 120°!",
+        "trick": "Hamesha 180° − (360°/n) use karo!"
+      },
+      {
+        "id": "aq-ge-07",
+        "type": "mcq",
+        "topic": "Pentagon Angle Sum",
+        "question": "What is the sum of interior angles of a pentagon (5 sides)?",
+        "options": [
+          "360°",
+          "480°",
+          "540°",
+          "720°"
+        ],
+        "correctIndex": 2,
+        "solution": "(5 − 2) × 180° = 540°.",
+        "hinglishSolution": "3 triangles × 180° = 540°!",
+        "trick": "(n−2) × 180°."
+      },
+      {
+        "id": "aq-ge-08",
+        "type": "mcq",
+        "topic": "Hollow Cylinder Vol",
+        "question": "A hollow cylinder has outer radius 5 cm, inner radius 3 cm, and height 7 cm (π = 22/7). Find the volume of metal.",
+        "options": [
+          "264 cm³",
+          "308 cm³",
+          "352 cm³",
+          "440 cm³"
+        ],
+        "correctIndex": 2,
+        "solution": "πh(R² − r²) = (22/7)×7×(25−9) = 22 × 16 = 352 cm³.",
+        "hinglishSolution": "7 cut gaya! 22 × (25 − 9) = 22 × 16 = 352 cm³!",
+        "trick": "R² − r² = (R+r)(R−r) = 8×2 = 16!"
+      },
+      {
+        "id": "aq-ge-09",
+        "type": "mcq",
+        "topic": "Melted Spheres",
+        "question": "Three solid spheres of radii 3 cm, 4 cm, and 5 cm are melted to form one large sphere. Find its radius.",
+        "options": [
+          "6 cm",
+          "7 cm",
+          "8 cm",
+          "9 cm"
+        ],
+        "correctIndex": 0,
+        "solution": "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 → R = 6 cm.",
+        "hinglishSolution": "Classic cube identity: 3³ + 4³ + 5³ = 6³ → R = 6 cm!",
+        "trick": "Rat lo: 3³+4³+5³ = 6³!"
+      },
+      {
+        "id": "aq-ge-10",
+        "type": "mcq",
+        "topic": "Heights & Distances",
+        "question": "When the sun's angle of elevation is 45°, the shadow of a tower is 20 m long. What is the height of the tower?",
+        "options": [
+          "10 m",
+          "10√3 m",
+          "20 m",
+          "20√3 m"
+        ],
+        "correctIndex": 2,
+        "solution": "tan(45°) = h / 20 = 1 → h = 20 m.",
+        "hinglishSolution": "45° pe height aur shadow EQUAL hote hain → 20 m!",
+        "trick": "tan 45° = 1!"
+      },
+      {
+        "id": "aq-ge-11",
+        "type": "mcq",
+        "topic": "30-60-90 Triangle",
+        "question": "If a 10 m ladder leans against a wall making a 30° angle with the ground, how high up the wall does it reach?",
+        "options": [
+          "5 m",
+          "5√3 m",
+          "10√3 m",
+          "8 m"
+        ],
+        "correctIndex": 0,
+        "solution": "sin(30°) = h / 10 = 1/2 → h = 5 m.",
+        "hinglishSolution": "sin 30° = 1/2 → hypotenuse ka aadha = 5 m!",
+        "trick": "30° ke opposite side = Hypotenuse / 2!"
+      },
+      {
+        "id": "aq-ge-12",
+        "type": "mcq",
+        "topic": "Trig Identity",
+        "question": "What is the value of sin²(37°) + cos²(37°)?",
+        "options": [
+          "0",
+          "0.5",
+          "1",
+          "2"
+        ],
+        "correctIndex": 2,
+        "solution": "For any angle θ, sin²θ + cos²θ = 1.",
+        "hinglishSolution": "Angle kuch bhi ho, sin²θ + cos²θ = 1!",
+        "trick": "Fundamental identity!"
+      },
+      {
+        "id": "aq-ge-13",
+        "type": "mcq",
+        "topic": "Chord Length",
+        "question": "In a circle of radius 10 cm, a chord is at a distance of 6 cm from the centre. Find the length of the chord.",
+        "options": [
+          "8 cm",
+          "12 cm",
+          "16 cm",
+          "18 cm"
+        ],
+        "correctIndex": 2,
+        "solution": "Half-chord = √(10² − 6²) = 8 cm. Full chord = 2 × 8 = 16 cm.",
+        "hinglishSolution": "6-8-10 triplet → aadhi chord = 8 → poori = 16 cm!",
+        "trick": "Perpendicular from centre bisects the chord!"
+      },
+      {
+        "id": "aq-ge-14",
+        "type": "mcq",
+        "topic": "Centroid of Triangle",
+        "question": "Find the centroid of the triangle with vertices (0,0), (6,0), and (0,9).",
+        "options": [
+          "(2, 3)",
+          "(3, 2)",
+          "(3, 4.5)",
+          "(2, 2)"
+        ],
+        "correctIndex": 0,
+        "solution": "((0+6+0)/3, (0+0+9)/3) = (2, 3).",
+        "hinglishSolution": "Teeno x ka avg, teeno y ka avg → (2, 3)!",
+        "trick": "Centroid = (Σx/3, Σy/3)."
+      },
+      {
+        "id": "aq-ge-15",
+        "type": "mcq",
+        "topic": "Diagonal of Cuboid",
+        "question": "Find the longest diagonal of a cuboid measuring 2 × 3 × 6 cm.",
+        "options": [
+          "6 cm",
+          "7 cm",
+          "8 cm",
+          "9 cm"
+        ],
+        "correctIndex": 1,
+        "solution": "√(4 + 9 + 36) = √49 = 7 cm.",
+        "hinglishSolution": "√(l²+b²+h²) = √49 = 7 cm!",
+        "trick": "3D Pythagorean quadruplet: (2, 3, 6, 7)!"
+      }
+    ]
+  }
+}

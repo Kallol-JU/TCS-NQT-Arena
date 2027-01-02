@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-ns-01",
+  "title": "Simplification, BODMAS & Number System — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Simplification, BODMAS & Number System",
+  "chapterOrder": 1,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 1 (1–3 Qs), Tcs_prime_2027.pdf (pp. 12–22), IndiaBIX.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-ns1-01",
+        "type": "mcq",
+        "topic": "BODMAS",
+        "question": "Evaluate: 24 + 36 ÷ 6 × 3 − 5",
+        "options": [
+          "21",
+          "37",
+          "25",
+          "41"
+        ],
+        "correctIndex": 1,
+        "solution": "Following BODMAS: 36 ÷ 6 = 6; 6 × 3 = 18; 24 + 18 − 5 = 37.",
+        "hinglishSolution": "BODMAS lagao: pehle Divide (36 ÷ 6 = 6), phir Multiply (6 × 3 = 18), phir Add-Subtract (24 + 18 − 5 = 37).",
+        "trick": "÷ aur × left-to-right solve karo, kabhi pehle multiply mat karo jab ÷ aage ho!"
+      },
+      {
+        "id": "a-ns1-02",
+        "type": "mcq",
+        "topic": "Unit Digit",
+        "question": "What is the unit digit of 7^95 − 3^58?",
+        "options": [
+          "0",
+          "4",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "solution": "Cycle of 7 is 4: 95 mod 4 = 3 → 7^3 ends in 3. Cycle of 3 is 4: 58 mod 4 = 2 → 3^2 ends in 9. Unit digit = (13 − 9) = 4.",
+        "hinglishSolution": "7 ki power ka cycle 4 hota hai: 95 ÷ 4 remainder 3 → 7^3 = 343 (unit digit 3). 3 ki power: 58 ÷ 4 remainder 2 → 3^2 = 9. Chhote se bada ghatao: 13 − 9 = 4!",
+        "trick": "Jab first unit digit chhota ho (3 < 9), to 10 borrow karke 13 − 9 = 4 likho."
+      },
+      {
+        "id": "a-ns1-03",
+        "type": "mcq",
+        "topic": "Trailing Zeros",
+        "question": "How many trailing zeros are there in 125! (125 factorial)?",
+        "options": [
+          "28",
+          "30",
+          "31",
+          "32"
+        ],
+        "correctIndex": 2,
+        "solution": "Count factors of 5: floor(125/5) + floor(125/25) + floor(125/125) = 25 + 5 + 1 = 31.",
+        "hinglishSolution": "Trailing zeros ke liye bas 5 ke factors gino: 125÷5 = 25, 25÷5 = 5, 5÷5 = 1. Sab add karo: 25 + 5 + 1 = 31!",
+        "trick": "Factorial ke trailing zeros = lagataar 5 se divide karke quotients jodo jab tak 0 na aaye."
+      },
+      {
+        "id": "a-ns1-04",
+        "type": "mcq",
+        "topic": "HCF",
+        "question": "Find the HCF (GCD) of 252 and 360.",
+        "options": [
+          "18",
+          "24",
+          "36",
+          "42"
+        ],
+        "correctIndex": 2,
+        "solution": "252 = 2^2 × 3^2 × 7; 360 = 2^3 × 3^2 × 5. Common factors = 2^2 × 3^2 = 36.",
+        "hinglishSolution": "Dono ke factors nikalo: 252 = 36×7 aur 360 = 36×10. 7 aur 10 coprime hain, to HCF = 36.",
+        "trick": "Difference method: 360 − 252 = 108. 108 ke divisors check karo: 36 dono ko divide karta hai!"
+      },
+      {
+        "id": "a-ns1-05",
+        "type": "mcq",
+        "topic": "LCM",
+        "question": "What is the greatest 4-digit number exactly divisible by 12, 15, 20, and 24?",
+        "options": [
+          "9920",
+          "9940",
+          "9960",
+          "9980"
+        ],
+        "correctIndex": 2,
+        "solution": "LCM(12, 15, 20, 24) = 120. 9999 ÷ 120 gives remainder 39. Required number = 9999 − 39 = 9960.",
+        "hinglishSolution": "Pehle LCM nikalo: 12, 15, 20, 24 ka LCM = 120. 9999 ko 120 se divide karo, remainder 39 aata hai. 9999 − 39 = 9960!",
+        "trick": "120 se divisible matlab 3, 8, aur 10 teeno se divisible. Options mein check karo: 9960 → sum 24 (÷3 ✓), 960÷8=120 (✓), ends 0 (✓)."
+      },
+      {
+        "id": "a-ns1-06",
+        "type": "mcq",
+        "topic": "Divisibility",
+        "question": "If the 5-digit number 5A723 is divisible by 9, what is the value of the digit A?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "correctIndex": 0,
+        "solution": "Sum of digits = 5 + A + 7 + 2 + 3 = 17 + A. For this to be divisible by 9, 17 + A = 18 → A = 1.",
+        "hinglishSolution": "Sab digits jodo: 5 + A + 7 + 2 + 3 = 17 + A. 17 ke baad agla 9 ka multiple 18 hai → A = 18 − 17 = 1!",
+        "trick": "9 ki divisibility = digit sum 9 se katega. 9 banane wale pairs (7+2=9) kaat do, bache 5+3+A=8+A → A=1!"
+      },
+      {
+        "id": "a-ns1-07",
+        "type": "mcq",
+        "topic": "Inclusion-Exclusion",
+        "question": "How many integers from 1 to 100 are divisible by 3 or 5?",
+        "options": [
+          "45",
+          "46",
+          "47",
+          "48"
+        ],
+        "correctIndex": 2,
+        "solution": "Multiples of 3 = 33, multiples of 5 = 20, multiples of 15 = 6. Total = 33 + 20 − 6 = 47.",
+        "hinglishSolution": "3 ke multiples = 100÷3 = 33. 5 ke = 100÷5 = 20. Dono (15) ke = 100÷15 = 6. Formula: 33 + 20 − 6 = 47.",
+        "trick": "A or B = n(A) + n(B) − n(A ∩ B). Common (LCM) wale ek baar minus karna mat bhoolo!"
+      },
+      {
+        "id": "a-ns1-08",
+        "type": "mcq",
+        "topic": "Surds & Indices",
+        "question": "If 2^(x+3) = 64, what is the value of 3^(x−1)?",
+        "options": [
+          "3",
+          "9",
+          "27",
+          "81"
+        ],
+        "correctIndex": 1,
+        "solution": "64 = 2^6, so x + 3 = 6 → x = 3. Then 3^(3−1) = 3^2 = 9.",
+        "hinglishSolution": "64 ko 2 ki power mein likho: 2^6. Isliye x + 3 = 6 → x = 3. Ab 3^(3−1) = 3^2 = 9!",
+        "trick": "Base same banao, powers equate karo — TCS NQT mein 10 sec ka free number hai!"
+      },
+      {
+        "id": "a-ns1-09",
+        "type": "mcq",
+        "topic": "Remainders",
+        "question": "What is the remainder when 17^200 is divided by 18?",
+        "options": [
+          "1",
+          "16",
+          "17",
+          "0"
+        ],
+        "correctIndex": 0,
+        "solution": "17 ≡ −1 (mod 18). So 17^200 ≡ (−1)^200 = 1 (mod 18).",
+        "hinglishSolution": "17 ko 18 ke terms mein (−1) likho. (−1)^200 even power hai, to answer +1 aayega!",
+        "trick": "Rule: (a − 1)^even ÷ a → remainder hamesha 1; (a − 1)^odd ÷ a → remainder (a − 1)."
+      },
+      {
+        "id": "a-ns1-10",
+        "type": "mcq",
+        "topic": "Count Multiples",
+        "question": "How many natural numbers between 1 and 1000 are divisible by 7?",
+        "options": [
+          "140",
+          "141",
+          "142",
+          "143"
+        ],
+        "correctIndex": 2,
+        "solution": "floor(1000 / 7) = 142.",
+        "hinglishSolution": "1000 ko 7 se divide karo: quotient = 142! Remainder ignore karo.",
+        "trick": "Count of multiples of k in 1..N = floor(N/k)."
+      },
+      {
+        "id": "a-ns1-11",
+        "type": "mcq",
+        "topic": "Unit Digit Product",
+        "question": "What is the unit digit of 3^65 × 6^59 × 7^71?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correctIndex": 1,
+        "solution": "3^65 → 3^(65 mod 4)=3^1 → 3. 6^59 always ends in 6. 7^71 → 7^3=343 → 3. Product = 3×6×3 = 54 → unit digit 4.",
+        "hinglishSolution": "3^65 → 3^1 = 3. 6^anything = 6! 7^71 → 7^3 → 3. Multiply: 3×6×3 = 54 → last digit 4!",
+        "trick": "0, 1, 5, 6 ki koi bhi positive power same unit digit deti hai!"
+      },
+      {
+        "id": "a-ns1-12",
+        "type": "mcq",
+        "topic": "Sum of Cubes",
+        "question": "Find the value of 1³ + 2³ + 3³ + 4³ + 5³.",
+        "options": [
+          "125",
+          "175",
+          "200",
+          "225"
+        ],
+        "correctIndex": 3,
+        "solution": "Sum of first n cubes = [n(n+1)/2]² = [5×6/2]² = 15² = 225.",
+        "hinglishSolution": "Formula: [n(n+1)/2]² = 15² = 225!",
+        "trick": "Cubes ka sum = (Natural sum)²!"
+      },
+      {
+        "id": "a-ns1-13",
+        "type": "mcq",
+        "topic": "HCF of 3 Numbers",
+        "question": "What is the HCF of 36, 48, and 72?",
+        "options": [
+          "6",
+          "12",
+          "18",
+          "24"
+        ],
+        "correctIndex": 1,
+        "solution": "36 = 12×3, 48 = 12×4, 72 = 12×6. Common factor = 12.",
+        "hinglishSolution": "Sabse chhota difference 48−36 = 12. 12 teeno ko divide karta hai → HCF = 12!",
+        "trick": "HCF hamesha smallest difference ya uska factor hota hai!"
+      },
+      {
+        "id": "a-ns1-14",
+        "type": "mcq",
+        "topic": "LCM of 3 Numbers",
+        "question": "Find the LCM of 8, 12, and 16.",
+        "options": [
+          "24",
+          "32",
+          "48",
+          "96"
+        ],
+        "correctIndex": 2,
+        "solution": "8 = 2³, 12 = 2²×3, 16 = 2⁴. LCM = 2⁴×3 = 48.",
+        "hinglishSolution": "Bade number 16 ke multiples check karo: 16 (no), 32 (no), 48 (÷8, ÷12, ÷16 ✓)!",
+        "trick": "Bade number ki table padho — 2 sec mein LCM!"
+      },
+      {
+        "id": "a-ns1-15",
+        "type": "mcq",
+        "topic": "BODMAS with Brackets",
+        "question": "Evaluate: 100 − [20 + {15 − (8 − 3)}]",
+        "options": [
+          "60",
+          "65",
+          "70",
+          "75"
+        ],
+        "correctIndex": 2,
+        "solution": "Innermost first: 8−3 = 5 → 15−5 = 10 → 20+10 = 30 → 100−30 = 70.",
+        "hinglishSolution": "Andar se bahar kholo: (8−3)=5 → {15−5}=10 → [20+10]=30 → 100−30 = 70!",
+        "trick": "Always solve () → {} → []."
+      }
+    ]
+  }
+}

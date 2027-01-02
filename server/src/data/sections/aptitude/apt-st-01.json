@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-st-01",
+  "title": "Statistics — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Statistics",
+  "chapterOrder": 12,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2019–2021 Statistics PYQs, Syllabus Module 14 (1–2 Qs), Tcs_prime_2027.pdf (pp. 65–69).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-st1-01",
+        "type": "mcq",
+        "topic": "TCS NQT 2020 PYQ",
+        "question": "The mean of a dataset is 5. If 10 is subtracted from every observation, what will be the new mean?",
+        "options": [
+          "−5",
+          "0",
+          "5",
+          "15"
+        ],
+        "correctIndex": 0,
+        "solution": "Subtracting a constant k from every observation shifts the mean by −k: 5 − 10 = −5.",
+        "hinglishSolution": "Har number mein se 10 ghataoge to mean bhi 10 ghat jaayega: 5 − 10 = −5!",
+        "trick": "Mean/Median/Mode shift by +k, −k, ×k, ÷k!"
+      },
+      {
+        "id": "a-st1-02",
+        "type": "mcq",
+        "topic": "TCS NQT 2020 PYQ",
+        "question": "Find the difference between the mean and the median of: 5, 9, 8, 15, 12, 9, 2, 19, 21, 11.",
+        "options": [
+          "0.9",
+          "1.0",
+          "1.1",
+          "1.2"
+        ],
+        "correctIndex": 2,
+        "solution": "Sorted: 2, 5, 8, 9, 9, 11, 12, 15, 19, 21. Median = (9+11)/2 = 10.0. Mean = 111/10 = 11.1. Difference = 1.1.",
+        "hinglishSolution": "Pehle sort karo: 2,5,8,9,9,11,12,15,19,21. Median = (9+11)/2 = 10. Mean = 111/10 = 11.1. Diff = 1.1!",
+        "trick": "Median nikalne se pehle SORT karna kabhi mat bhoolo!"
+      },
+      {
+        "id": "a-st1-03",
+        "type": "mcq",
+        "topic": "TCS NQT 2021 PYQ",
+        "question": "Out of 50 numbers, 10 are 3s, 15 are 4s, 18 are 5s, and 7 are 6s. If a = mean, b = mode, and c = median, find a + 2b − c.",
+        "options": [
+          "8.94",
+          "9.44",
+          "9.94",
+          "10.44"
+        ],
+        "correctIndex": 2,
+        "solution": "Mean a = (30+60+90+42)/50 = 222/50 = 4.44. Mode b = 5 (freq 18). Median c = avg of 25th (4) & 26th (5) = 4.5. Result = 4.44 + 10 − 4.5 = 9.94.",
+        "hinglishSolution": "a = 222/50 = 4.44. Mode b = 5 (sabse zyada 18 baar). Cumulative freq: 10(3), 25(4), 43(5) → 25th=4, 26th=5 → c = 4.5. 4.44 + 10 − 4.5 = 9.94!",
+        "trick": "Even count (50) → median = (25th + 26th) / 2!"
+      },
+      {
+        "id": "a-st1-04",
+        "type": "mcq",
+        "topic": "Empirical Relation",
+        "question": "For a moderately skewed distribution, if the mean is 10 and the median is 12, what is the mode?",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "18"
+        ],
+        "correctIndex": 2,
+        "solution": "Mode = 3×Median − 2×Mean = 3(12) − 2(10) = 36 − 20 = 16.",
+        "hinglishSolution": "Golden formula: Mode = 3 Median − 2 Mean = 36 − 20 = 16!",
+        "trick": "Yaad rakhne ka tarika: alphabetical order M-o-d-e, M-e-d-i-a-n, M-e-a-n → 1 = 3 − 2!"
+      },
+      {
+        "id": "a-st1-05",
+        "type": "mcq",
+        "topic": "Range",
+        "question": "What is the range of the dataset: 4, 9, 2, 15, 7?",
+        "options": [
+          "11",
+          "12",
+          "13",
+          "15"
+        ],
+        "correctIndex": 2,
+        "solution": "Range = Maximum − Minimum = 15 − 2 = 13.",
+        "hinglishSolution": "Sabse bada (15) − sabse chhota (2) = 13!",
+        "trick": "Range = Max − Min."
+      },
+      {
+        "id": "a-st1-06",
+        "type": "mcq",
+        "topic": "Variance from SD",
+        "question": "If the standard deviation of a dataset is 4, what is its variance?",
+        "options": [
+          "2",
+          "8",
+          "16",
+          "64"
+        ],
+        "correctIndex": 2,
+        "solution": "Variance = SD² = 4² = 16.",
+        "hinglishSolution": "Variance = SD ka square! 4² = 16.",
+        "trick": "SD = √Variance | Variance = SD²!"
+      },
+      {
+        "id": "a-st1-07",
+        "type": "mcq",
+        "topic": "SD Transformation Rule",
+        "question": "The standard deviation of a dataset is 4. If every observation is multiplied by 3 and then 5 is added, what is the new standard deviation?",
+        "options": [
+          "12",
+          "17",
+          "19",
+          "27"
+        ],
+        "correctIndex": 0,
+        "solution": "Adding a constant does not affect SD. Multiplying by 3 multiplies SD by |3|: 4 × 3 = 12.",
+        "hinglishSolution": "Add/Subtract karne se SD (spread) change NAHI hota! Sirf multiply (×3) asar dalega: 4 × 3 = 12!",
+        "trick": "TCS favorite trap: +5 ignore karo, sirf ×3 lagao!"
+      },
+      {
+        "id": "a-st1-08",
+        "type": "mcq",
+        "topic": "Population Variance",
+        "question": "Find the population variance of {2, 4, 6}.",
+        "options": [
+          "2",
+          "8/3",
+          "4",
+          "16/3"
+        ],
+        "correctIndex": 1,
+        "solution": "Mean = 4. Squared devs = 4 + 0 + 4 = 8. Variance = 8/3.",
+        "hinglishSolution": "Mean = 4. Diffs: −2, 0, +2 → squares: 4, 0, 4 → avg = 8/3!",
+        "trick": "Variance = avg of (x − mean)²."
+      },
+      {
+        "id": "a-st1-09",
+        "type": "mcq",
+        "topic": "Mean of 5",
+        "question": "What is the mean of {10, 20, 30, 40, 50}?",
+        "options": [
+          "25",
+          "30",
+          "35",
+          "40"
+        ],
+        "correctIndex": 1,
+        "solution": "Middle of AP = 30.",
+        "hinglishSolution": "AP ka mean = middle = 30!",
+        "trick": "Symmetric data → Mean=Median."
+      },
+      {
+        "id": "a-st1-10",
+        "type": "mcq",
+        "topic": "Median Even Set",
+        "question": "Find the median of {4, 8, 12, 16}.",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "correctIndex": 1,
+        "solution": "(8+12)/2 = 10.",
+        "hinglishSolution": "Middle 2 ka avg: (8+12)÷2 = 10!",
+        "trick": "Even n → avg of middle pair!"
+      },
+      {
+        "id": "a-st1-11",
+        "type": "mcq",
+        "topic": "Mode vs Mean",
+        "question": "For a perfectly symmetrical distribution, which holds true?",
+        "options": [
+          "Mean > Median",
+          "Mean = Median = Mode",
+          "Mode > Mean",
+          "Median > Mode"
+        ],
+        "correctIndex": 1,
+        "solution": "All three coincide in a normal/symmetrical distribution.",
+        "hinglishSolution": "Bell curve symmetric ho to Mean = Median = Mode!",
+        "trick": "Classic theory MCQ!"
+      },
+      {
+        "id": "a-st1-12",
+        "type": "mcq",
+        "topic": "Add Constant to Variance",
+        "question": "If variance is 16 and 5 is added to every value, the new variance is:",
+        "options": [
+          "16",
+          "21",
+          "25",
+          "41"
+        ],
+        "correctIndex": 0,
+        "solution": "Adding a constant does not change variance → 16.",
+        "hinglishSolution": "Add/Sub se Variance change NAHI hota → 16!",
+        "trick": "Translation invariant!"
+      },
+      {
+        "id": "a-st1-13",
+        "type": "mcq",
+        "topic": "Range Scaling",
+        "question": "If the range of a dataset is 12 and every number is multiplied by 2, the new range is:",
+        "options": [
+          "12",
+          "14",
+          "24",
+          "48"
+        ],
+        "correctIndex": 2,
+        "solution": "Range scales by |k|: 12 × 2 = 24.",
+        "hinglishSolution": "Range × 2 = 24!",
+        "trick": "Max−Min scales by |k|."
+      },
+      {
+        "id": "a-st1-14",
+        "type": "mcq",
+        "topic": "Sum from Mean",
+        "question": "If the mean of 8 observations is 15, what is their total sum?",
+        "options": [
+          "100",
+          "110",
+          "120",
+          "130"
+        ],
+        "correctIndex": 2,
+        "solution": "8 × 15 = 120.",
+        "hinglishSolution": "Sum = n × Mean = 120!",
+        "trick": "Direct formula."
+      },
+      {
+        "id": "a-st1-15",
+        "type": "mcq",
+        "topic": "Variance of {1, 3}",
+        "question": "Find the population variance of {1, 3}.",
+        "options": [
+          "0.5",
+          "1",
+          "2",
+          "4"
+        ],
+        "correctIndex": 1,
+        "solution": "Mean = 2. Squared devs: 1+1=2. Variance = 2/2 = 1.",
+        "hinglishSolution": "Mean=2, diffs=±1 → squares avg = 1!",
+        "trick": "Quick check!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-ap-01",
+  "title": "Ages & Partnership — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Ages & Partnership",
+  "chapterOrder": 7,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Ages & Partnership (Primary), Syllabus Module 7 (2–3 Qs), Tcs_prime_2027.pdf (pp. 41–46).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-ap1-01",
+        "type": "mcq",
+        "topic": "Problems on Ages (IndiaBIX)",
+        "question": "Father is aged three times more than his son Ronit. After 8 years, he would be two and a half times of Ronit's age. After a further 8 years, how many times would he be of Ronit's age?",
+        "options": [
+          "2 times",
+          "2 1/2 times",
+          "2 3/4 times",
+          "3 times"
+        ],
+        "correctIndex": 0,
+        "solution": "'Three times MORE' means 4x! (4x+8) = 2.5(x+8) → 1.5x = 12 → x = 8. After 16 yrs: Father = 48, Son = 24 → 2 times.",
+        "hinglishSolution": "'3 times MORE' ka matlab x + 3x = 4x (not 3x!). 4x+8 = 2.5(x+8) → x = 8. 16 saal baad: 48 ÷ 24 = 2 times!",
+        "trick": "IndiaBIX #1 trap! '3 times OF' = 3x | '3 times MORE than' = 4x!"
+      },
+      {
+        "id": "a-ap1-02",
+        "type": "mcq",
+        "topic": "Ages Interval (IndiaBIX)",
+        "question": "The sum of the ages of 5 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+        "options": [
+          "4 years",
+          "8 years",
+          "10 years",
+          "12 years"
+        ],
+        "correctIndex": 0,
+        "solution": "Ages: x, x+3, x+6, x+9, x+12. Sum = 5x + 30 = 50 → 5x = 20 → x = 4 years.",
+        "hinglishSolution": "Middle child ki age = average = 50 ÷ 5 = 10. 2 step peeche jao (3-3 saal): 10 − 6 = 4 years!",
+        "trick": "Odd number of terms in AP → Middle term = Sum ÷ n!"
+      },
+      {
+        "id": "a-ap1-03",
+        "type": "mcq",
+        "topic": "Father-Son Classic (IndiaBIX)",
+        "question": "A father said to his son, 'I was as old as you are at present at the time of your birth.' If the father's age is 38 years now, what was the son's age five years back?",
+        "options": [
+          "14 years",
+          "19 years",
+          "33 years",
+          "38 years"
+        ],
+        "correctIndex": 0,
+        "solution": "Son's present age = x → 38 − x = x → x = 19. Five years back = 19 − 5 = 14 years.",
+        "hinglishSolution": "Father ki present age = son ki double! 38 ÷ 2 = 19 (son abhi). 5 saal pehle = 19 − 5 = 14 years!",
+        "trick": "Birth statement ka matlab seedha: Son = Father / 2!"
+      },
+      {
+        "id": "a-ap1-04",
+        "type": "mcq",
+        "topic": "Linear Ages (IndiaBIX)",
+        "question": "A is two years older than B who is twice as old as C. If the total of the ages of A, B, and C is 27, how old is B?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 3,
+        "solution": "C = x, B = 2x, A = 2x + 2. Sum = 5x + 2 = 27 → x = 5 → B = 10.",
+        "hinglishSolution": "C = x, B = 2x, A = 2x+2. Total = 5x+2 = 27 → x=5 → B = 2×5 = 10!",
+        "trick": "Sabse chhote (C) ko x maano."
+      },
+      {
+        "id": "a-ap1-05",
+        "type": "mcq",
+        "topic": "Ratio Ages (IndiaBIX)",
+        "question": "Present ages of Sameer and Anand are in the ratio of 5 : 4 respectively. Three years hence, the ratio of their ages will become 11 : 9. What is Anand's present age?",
+        "options": [
+          "24",
+          "27",
+          "30",
+          "36"
+        ],
+        "correctIndex": 0,
+        "solution": "(5x+3)/(4x+3) = 11/9 → 45x + 27 = 44x + 33 → x = 6. Anand = 4×6 = 24 years.",
+        "hinglishSolution": "Gap equalize: 5:4 (diff 1, ×2 → 10:8) vs 11:9 (diff 2). Jump = 1 unit = 3 yrs → Anand (8 units) = 8×3 = 24!",
+        "trick": "Ratio gap same karo → jump in units = years gap!"
+      },
+      {
+        "id": "a-ap1-06",
+        "type": "mcq",
+        "topic": "Past-Future Ratio",
+        "question": "Five years ago, the ratio of ages of A and B was 2 : 3. Five years hence, it will be 3 : 4. What is A's present age?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "correctIndex": 1,
+        "solution": "Jump = 1 unit = 10 years. 5 years ago A = 2×10 = 20 → Present = 25 years.",
+        "hinglishSolution": "5 saal pehle se 5 saal baad = 10 saal ka jump! Ratio 2→3 (1 unit = 10). 5 saal pehle A = 20 → ab = 25!",
+        "trick": "Dono ka diff already 1 hai — 2 sec ka oral question!"
+      },
+      {
+        "id": "a-ap1-07",
+        "type": "mcq",
+        "topic": "Partnership Time",
+        "question": "A invests Rs. 20,000 for a full year and B joins after 6 months with Rs. 30,000. If total annual profit is Rs. 7,000, what is A's share?",
+        "options": [
+          "Rs. 3,000",
+          "Rs. 3,500",
+          "Rs. 4,000",
+          "Rs. 4,500"
+        ],
+        "correctIndex": 2,
+        "solution": "A : B = (20000×12) : (30000×6) = 24 : 18 = 4 : 3. A's share = (4/7)×7000 = Rs. 4,000.",
+        "hinglishSolution": "Profit ratio = Capital × Time! A:B = (2×12):(3×6) = 24:18 = 4:3. A = 4/7 × 7000 = Rs. 4,000!",
+        "trick": "Extra zeros pehle hi kaat do (20k→2, 30k→3)!"
+      },
+      {
+        "id": "a-ap1-08",
+        "type": "mcq",
+        "topic": "Equal Partnership",
+        "question": "A starts a business with Rs. 10,000 for 12 months. B invests Rs. 15,000 for 8 months. What is their profit-sharing ratio?",
+        "options": [
+          "2 : 3",
+          "1 : 1",
+          "3 : 2",
+          "4 : 3"
+        ],
+        "correctIndex": 1,
+        "solution": "10×12 : 15×8 = 120 : 120 = 1 : 1.",
+        "hinglishSolution": "Capital × Time: 10×12 = 120, 15×8 = 120 → 1 : 1!",
+        "trick": "Profit share = I × T."
+      },
+      {
+        "id": "a-ap1-09",
+        "type": "mcq",
+        "topic": "Average Age Join",
+        "question": "Ten years ago, the average age of A and B was 20 years. If the average age of A, B, and C today is 25 years, how old is C?",
+        "options": [
+          "15 years",
+          "18 years",
+          "20 years",
+          "25 years"
+        ],
+        "correctIndex": 0,
+        "solution": "Present sum(A+B) = 40 + 20 = 60. Sum(A+B+C) = 75 → C = 75 − 60 = 15 years.",
+        "hinglishSolution": "10 saal pehle A+B = 40 → aaj A+B = 40+20 = 60! A+B+C = 75 → C = 75 − 60 = 15 years!",
+        "trick": "A aur B dono 10-10 saal badhenge (+20), +10 nahi!"
+      },
+      {
+        "id": "a-ap1-10",
+        "type": "mcq",
+        "topic": "Partnership 3-Way",
+        "question": "A, B, and C invest Rs. 2,000, Rs. 3,000, and Rs. 5,000 for 1 year. Out of Rs. 20,000 profit, what is C's share?",
+        "options": [
+          "Rs. 6,000",
+          "Rs. 8,000",
+          "Rs. 10,000",
+          "Rs. 12,000"
+        ],
+        "correctIndex": 2,
+        "solution": "Ratio 2:3:5 → C gets 5/10 = 1/2 of 20,000 = Rs. 10,000.",
+        "hinglishSolution": "C = 5/10 (aadha) × 20,000 = Rs. 10,000!",
+        "trick": "Same time → capital ratio!"
+      },
+      {
+        "id": "a-ap1-11",
+        "type": "mcq",
+        "topic": "Present Ratio",
+        "question": "The ratio of A's and B's ages is 4 : 3. After 6 years A will be 26 years old. What is B's present age?",
+        "options": [
+          "12 yrs",
+          "15 yrs",
+          "18 yrs",
+          "21 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "A present = 26 − 6 = 20 → 4 units = 20 → 1 unit = 5 → B = 15 yrs.",
+        "hinglishSolution": "A aaj = 20 (4 parts) → B (3 parts) = 15!",
+        "trick": "Shift to present first!"
+      },
+      {
+        "id": "a-ap1-12",
+        "type": "mcq",
+        "topic": "Twins Sum",
+        "question": "The average age of a father and twin sons is 20 years. If the father is 44, how old is each twin?",
+        "options": [
+          "6 yrs",
+          "8 yrs",
+          "10 yrs",
+          "12 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = 60. Twins sum = 60 − 44 = 16 → each = 8 yrs.",
+        "hinglishSolution": "Total = 60, Father = 44 → Twins = 16 → 8 each!",
+        "trick": "Sum = 3 × avg."
+      },
+      {
+        "id": "a-ap1-13",
+        "type": "mcq",
+        "topic": "Sleeping Partner",
+        "question": "A invests Rs. 15,000 and B Rs. 25,000 for equal time. If B gets Rs. 5,000 profit, what does A get?",
+        "options": [
+          "Rs. 2,500",
+          "Rs. 3,000",
+          "Rs. 3,500",
+          "Rs. 4,000"
+        ],
+        "correctIndex": 1,
+        "solution": "Ratio 3:5. 5 parts = 5,000 → 3 parts = Rs. 3,000.",
+        "hinglishSolution": "3:5 → B=5000 so A=3000!",
+        "trick": "Zeros cancel karo."
+      },
+      {
+        "id": "a-ap1-14",
+        "type": "mcq",
+        "topic": "10 Years Later",
+        "question": "If A is 5 years older than B and the sum of their ages is 35, find A's age 5 years hence.",
+        "options": [
+          "20 yrs",
+          "22 yrs",
+          "25 yrs",
+          "28 yrs"
+        ],
+        "correctIndex": 2,
+        "solution": "A = (35+5)/2 = 20 now → 25 after 5 yrs.",
+        "hinglishSolution": "Bada number = (Sum + Diff) ÷ 2 = 20. 5 saal baad = 25!",
+        "trick": "(S+D)/2 trick!"
+      },
+      {
+        "id": "a-ap1-15",
+        "type": "mcq",
+        "topic": "Time Ratio Find",
+        "question": "A and B invest in ratio 3:2 and share profit in ratio 9:4. What is the ratio of their investment times?",
+        "options": [
+          "3 : 2",
+          "2 : 3",
+          "4 : 3",
+          "9 : 8"
+        ],
+        "correctIndex": 0,
+        "solution": "T = P/I = (9/3) : (4/2) = 3 : 2.",
+        "hinglishSolution": "T = P ÷ I → 9/3 : 4/2 = 3 : 2!",
+        "trick": "Profit ÷ Investment = Time!"
+      }
+    ]
+  }
+}

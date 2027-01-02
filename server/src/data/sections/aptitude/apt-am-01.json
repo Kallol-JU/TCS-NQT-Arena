@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-am-01",
+  "title": "Alligation & Mixtures — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Alligation & Mixtures",
+  "chapterOrder": 8,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Alligation & Mixture (Primary), Syllabus Module 8 (1–2 Qs), Tcs_prime_2027.pdf.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-am1-01",
+        "type": "mcq",
+        "topic": "Alligation Ratio (IndiaBIX)",
+        "question": "In what ratio must a grocer mix two varieties of pulses costing Rs. 15 and Rs. 20 per kg respectively so as to get a mixture worth Rs. 16.50 per kg?",
+        "options": [
+          "3 : 7",
+          "5 : 7",
+          "7 : 3",
+          "7 : 5"
+        ],
+        "correctIndex": 2,
+        "solution": "By alligation: (20 − 16.50) : (16.50 − 15) = 3.50 : 1.50 = 7 : 3.",
+        "hinglishSolution": "Alligation cross lagao: (20 − 16.5) : (16.5 − 15) = 3.5 : 1.5 = 7 : 3!",
+        "trick": "Sasti side ke neeche (Dear − Mean), mehngi side ke neeche (Mean − Cheap)!"
+      },
+      {
+        "id": "a-am1-02",
+        "type": "mcq",
+        "topic": "Replace with Water (IndiaBIX)",
+        "question": "A vessel is filled with liquid, 3 parts of which are water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture may be half water and half syrup?",
+        "options": [
+          "1/3",
+          "1/4",
+          "1/5",
+          "1/7"
+        ],
+        "correctIndex": 2,
+        "solution": "Syrup goes from 5/8 to 4/8 (= 1/2). Fraction of syrup lost = (5−4)/5 = 1/5 → replace 1/5 of mixture.",
+        "hinglishSolution": "Sirf SYRUP dekho (kyunki sirf paani daala ja raha hai)! 5 parts → 4 parts ban gaya! Loss fraction = 1/5!",
+        "trick": "Super trick: Replaced fraction = (Initial − Final) / Initial (us component ka jo add NAHI hua)!"
+      },
+      {
+        "id": "a-am1-03",
+        "type": "mcq",
+        "topic": "3-Variety Alligation (IndiaBIX)",
+        "question": "Tea worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio 1 : 1 : 2. If the mixture is worth Rs. 153 per kg, the price of the third variety per kg will be:",
+        "options": [
+          "Rs. 169.50",
+          "Rs. 170.00",
+          "Rs. 175.50",
+          "Rs. 180.00"
+        ],
+        "correctIndex": 2,
+        "solution": "(126×1 + 135×1 + 2x) / 4 = 153 → 261 + 2x = 612 → 2x = 351 → x = Rs. 175.50.",
+        "hinglishSolution": "Weighted avg: 126 + 135 + 2x = 153 × 4 = 612 → 2x = 351 → x = Rs. 175.50!",
+        "trick": "Pehle do (1:1) ka avg 130.5; ab 130.5 aur x (ratio 1:1) ka avg 153 → x = 153 + 22.5 = 175.5!"
+      },
+      {
+        "id": "a-am1-04",
+        "type": "mcq",
+        "topic": "Draw & Refill (IndiaBIX)",
+        "question": "A can contains a mixture of two liquids A and B in the ratio 7 : 5. When 9 litres of mixture are drawn off and the can is filled with B, the ratio becomes 7 : 9. How many litres of liquid A were in the can initially?",
+        "options": [
+          "10",
+          "20",
+          "21",
+          "25"
+        ],
+        "correctIndex": 2,
+        "solution": "After removing 9L, ratio of A:B stays 7:5. Adding 9L of B changes B from 5 to 9 (+4 units = 9L). Initial total = 16 units = 36L. A initially = (7/12)×36 = 21 L.",
+        "hinglishSolution": "TRICK: 9L nikaalne ke baad bhi ratio 7:5 hi hai. 9L B daalne se B 5 → 9 (+4 units = 9L)! Ab total 7+9 = 16 units = 36L. Shuru mein bhi 36L tha → A = (7/12)×36 = 21 L!",
+        "trick": "Total volume constant hai! A ko same (7) rakho, B ka increase = added B!"
+      },
+      {
+        "id": "a-am1-05",
+        "type": "mcq",
+        "topic": "Milk-Water Mixing (IndiaBIX)",
+        "question": "A milk vendor has 2 cans of milk. The first contains 25% water and the rest milk; the second contains 50% water. How much from each should he mix to get 12 litres with water : milk = 3 : 5?",
+        "options": [
+          "4 L, 8 L",
+          "6 L, 6 L",
+          "5 L, 7 L",
+          "7 L, 5 L"
+        ],
+        "correctIndex": 1,
+        "solution": "Water % in 1st = 25%, 2nd = 50%, target = 3/8 = 37.5%. Since 37.5% is exact midpoint of 25% & 50%, mix 1 : 1 → 6 L and 6 L.",
+        "hinglishSolution": "Water % dekho: Can 1 = 25%, Can 2 = 50%, Target = 3/8 = 37.5%. Ye bilkul beech mein hai → 1 : 1 → 6L aur 6L!",
+        "trick": "Mean agar exact midpoint ho, ratio hamesha 1 : 1 hota hai!"
+      },
+      {
+        "id": "a-am1-06",
+        "type": "mcq",
+        "topic": "Alligation with Profit (IndiaBIX)",
+        "question": "In what ratio must a grocer mix two varieties of tea worth Rs. 60/kg and Rs. 65/kg so that by selling the mixture at Rs. 68.20/kg he may gain 10%?",
+        "options": [
+          "3 : 2",
+          "3 : 4",
+          "3 : 5",
+          "4 : 5"
+        ],
+        "correctIndex": 0,
+        "solution": "CP of mixture = 68.20 / 1.10 = Rs. 62/kg. By alligation: (65 − 62) : (62 − 60) = 3 : 2.",
+        "hinglishSolution": "Pehle SP ko CP banao: 68.20 ÷ 1.1 = Rs. 62! Ab alligation: (65−62) : (62−60) = 3 : 2!",
+        "trick": "NEVER mix CP with SP in alligation — pehle Mean CP nikalo!"
+      },
+      {
+        "id": "a-am1-07",
+        "type": "mcq",
+        "topic": "Repeated Replacement (IndiaBIX)",
+        "question": "8 litres are drawn from a cask full of wine and replaced with water. This operation is performed three more times (4 total). The ratio of wine left to water is now 16 : 65. How much wine did the cask hold originally?",
+        "options": [
+          "18 L",
+          "24 L",
+          "32 L",
+          "42 L"
+        ],
+        "correctIndex": 1,
+        "solution": "Wine/Total = 16/(16+65) = 16/81 = (2/3)⁴. So (1 − 8/V) = 2/3 → 8/V = 1/3 → V = 24 litres.",
+        "hinglishSolution": "Wine / Total = 16 ÷ (16+65) = 16/81. 4 baar hua to 4th root lo → 2/3! 1 part nikala = 8L → Total (3 parts) = 24 L!",
+        "trick": "IndiaBIX superstar! n replacements → nth root lo, (Final/Initial)^(1/n) = 1 − x/V!"
+      },
+      {
+        "id": "a-am1-08",
+        "type": "mcq",
+        "topic": "Alligation on Rice (IndiaBIX)",
+        "question": "Find the ratio in which rice at Rs. 7.20/kg should be mixed with rice at Rs. 5.70/kg to produce a mixture worth Rs. 6.30/kg.",
+        "options": [
+          "1 : 3",
+          "2 : 3",
+          "3 : 4",
+          "4 : 5"
+        ],
+        "correctIndex": 1,
+        "solution": "(6.30 − 5.70) : (7.20 − 6.30) = 0.60 : 0.90 = 2 : 3.",
+        "hinglishSolution": "(6.30 − 5.70) : (7.20 − 6.30) = 60 : 90 = 2 : 3!",
+        "trick": "Order check karo: 7.20 pehle hai, isliye (6.30−5.70) pehle aayega!"
+      },
+      {
+        "id": "a-am1-09",
+        "type": "mcq",
+        "topic": "Weighted Price (IndiaBIX)",
+        "question": "Type 1 rice costs Rs. 15/kg and Type 2 costs Rs. 20/kg. If mixed in the ratio 2 : 3, find the price per kg of the mixture.",
+        "options": [
+          "Rs. 18.00",
+          "Rs. 18.50",
+          "Rs. 19.00",
+          "Rs. 19.50"
+        ],
+        "correctIndex": 0,
+        "solution": "Mean price = (15×2 + 20×3) / (2+3) = 90 / 5 = Rs. 18/kg.",
+        "hinglishSolution": "(15×2 + 20×3) ÷ 5 = (30+60) ÷ 5 = Rs. 18/kg!",
+        "trick": "Gap (20−15=5) ko 2:3 mein baant do → 15 + 3 = 18!"
+      },
+      {
+        "id": "a-am1-10",
+        "type": "mcq",
+        "topic": "Equal Mixing Avg",
+        "question": "Two vessels contain milk and water in ratios 1:1 and 1:3. Mixed in equal quantities, final milk % is:",
+        "options": [
+          "30%",
+          "37.5%",
+          "40%",
+          "50%"
+        ],
+        "correctIndex": 1,
+        "solution": "(50% + 25%)/2 = 37.5%.",
+        "hinglishSolution": "Equal qty → seedha average: (50+25)÷2 = 37.5%!",
+        "trick": "Equal qty = avg concentration!"
+      },
+      {
+        "id": "a-am1-11",
+        "type": "mcq",
+        "topic": "Sugar Solution",
+        "question": "In 20 L of 10% sugar solution, 5 L water evaporates. New sugar % is:",
+        "options": [
+          "12%",
+          "12.5%",
+          "13.3%",
+          "15%"
+        ],
+        "correctIndex": 2,
+        "solution": "Sugar = 2 L. New vol = 15 L. % = (2/15)×100 = 13.33%.",
+        "hinglishSolution": "Sugar constant (2L). Naya vol = 15L → 2/15 = 13.33%!",
+        "trick": "Evaporation mein solute constant rehta hai!"
+      },
+      {
+        "id": "a-am1-12",
+        "type": "mcq",
+        "topic": "Add Pure Milk",
+        "question": "A 40 L mix has 20% water. How much pure milk must be added to reduce water to 10%?",
+        "options": [
+          "20 L",
+          "30 L",
+          "40 L",
+          "50 L"
+        ],
+        "correctIndex": 2,
+        "solution": "Water = 8 L. At 10%, total must be 80 L → add 40 L milk.",
+        "hinglishSolution": "Water 8L constant! 10% = 8L → 100% = 80L → +40L milk!",
+        "trick": "Constant component pakdo!"
+      },
+      {
+        "id": "a-am1-13",
+        "type": "mcq",
+        "topic": "Alligation Speed",
+        "question": "A car travels at 40 km/h for part of a trip and 60 km/h for the rest, averaging 48 km/h over 5 hours. How many hours at 60 km/h?",
+        "options": [
+          "2 hrs",
+          "2.5 hrs",
+          "3 hrs",
+          "3.5 hrs"
+        ],
+        "correctIndex": 0,
+        "solution": "(60−48):(48−40) = 12:8 = 3:2. At 60 km/h: (2/5)×5 = 2 hrs.",
+        "hinglishSolution": "Alligation ratio = 3:2 (time!). 60 km/h = 2/5 × 5 = 2 hrs!",
+        "trick": "Speed alligation gives TIME ratio!"
+      },
+      {
+        "id": "a-am1-14",
+        "type": "mcq",
+        "topic": "Gold Purity",
+        "question": "In what ratio should 22-carat gold be mixed with 18-carat gold to get 20-carat gold?",
+        "options": [
+          "1 : 1",
+          "1 : 2",
+          "2 : 1",
+          "3 : 1"
+        ],
+        "correctIndex": 0,
+        "solution": "20 is exact midpoint of 18 and 22 → 1 : 1.",
+        "hinglishSolution": "20 bilkul beech mein hai → 1 : 1!",
+        "trick": "Midpoint = 1:1!"
+      },
+      {
+        "id": "a-am1-15",
+        "type": "mcq",
+        "topic": "Simple Milk Water",
+        "question": "If 10 L of water is mixed with 40 L of pure milk, what percentage of the mixture is water?",
+        "options": [
+          "15%",
+          "20%",
+          "25%",
+          "30%"
+        ],
+        "correctIndex": 1,
+        "solution": "10 / (40+10) × 100 = 20%.",
+        "hinglishSolution": "10 ÷ 50 = 20%!",
+        "trick": "Total = Milk + Water!"
+      }
+    ]
+  }
+}

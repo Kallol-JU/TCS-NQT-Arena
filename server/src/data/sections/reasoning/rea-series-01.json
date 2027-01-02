@@ -5,7 +5,7 @@
   "chapter": "Number, Letter & Alphanumeric Series",
   "chapterOrder": 2,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 103–105), TUF.",
@@ -170,6 +170,86 @@
         "solution": "Pattern repeats blocks of 6: 'aabbcc | aabbcc | aabbcc'. Blanks fill with: a, c, b, a.",
         "hinglishSolution": "Total length count karo: 18 letters hain → 6-6 ke 3 blocks tod do: (a _ b b c _) | (a a _ b c c) | (_ a b b c c). Compare karne par har block 'aabbcc' hai! Blanks = a, c, b, a.",
         "trick": "Total characters count karke equal blocks (3×4, 4×4, 3×6) mein divide kar do — 10 seconds mein solve ho jata hai."
+      },
+      {
+        "id": "r-ser1-11",
+        "type": "mcq",
+        "topic": "n³ − n Series",
+        "question": "Find the next term: 0, 6, 24, 60, 120, ?",
+        "options": [
+          "180",
+          "210",
+          "216",
+          "240"
+        ],
+        "correctIndex": 1,
+        "solution": "Pattern n³ − n: 1³−1=0, 2³−2=6, 3³−3=24, 4³−4=60, 5³−5=120, 6³−6 = 210.",
+        "hinglishSolution": "Har term n³ − n hai! Next: 6³ − 6 = 216 − 6 = 210!",
+        "trick": "Super-famous TCS series: 0, 6, 24, 60, 120, 210!"
+      },
+      {
+        "id": "r-ser1-12",
+        "type": "mcq",
+        "topic": "n² + n Series",
+        "question": "Find the missing term: 2, 6, 12, 20, 30, ?",
+        "options": [
+          "40",
+          "42",
+          "44",
+          "48"
+        ],
+        "correctIndex": 1,
+        "solution": "n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42.",
+        "hinglishSolution": "Diffs: +4, +6, +8, +10, +12 → 30 + 12 = 42!",
+        "trick": "Diffs of consecutive even numbers!"
+      },
+      {
+        "id": "r-ser1-13",
+        "type": "mcq",
+        "topic": "2^n + 1 Series",
+        "question": "Complete the series: 3, 5, 9, 17, 33, ?",
+        "options": [
+          "49",
+          "57",
+          "65",
+          "66"
+        ],
+        "correctIndex": 2,
+        "solution": "Diffs double: +2, +4, +8, +16, +32 → 33 + 32 = 65.",
+        "hinglishSolution": "×2 − 1: 33×2 − 1 = 65!",
+        "trick": "Pattern: 2^n + 1."
+      },
+      {
+        "id": "r-ser1-14",
+        "type": "mcq",
+        "topic": "Multiply ×2 + 1",
+        "question": "What comes next: 2, 5, 11, 23, 47, ?",
+        "options": [
+          "93",
+          "94",
+          "95",
+          "96"
+        ],
+        "correctIndex": 2,
+        "solution": "Each term = 2×prev + 1 → 47×2 + 1 = 95.",
+        "hinglishSolution": "Har baar ×2 + 1 → 47×2 + 1 = 95!",
+        "trick": "Fast growing series → multiply check karo!"
+      },
+      {
+        "id": "r-ser1-15",
+        "type": "mcq",
+        "topic": "GP Doubling",
+        "question": "Find the next term: 3, 6, 12, 24, 48, ?",
+        "options": [
+          "72",
+          "84",
+          "96",
+          "108"
+        ],
+        "correctIndex": 2,
+        "solution": "Each term ×2 → 48×2 = 96.",
+        "hinglishSolution": "Seedha double ho raha hai: 48×2 = 96!",
+        "trick": "GP ratio r = 2."
       }
     ]
   }

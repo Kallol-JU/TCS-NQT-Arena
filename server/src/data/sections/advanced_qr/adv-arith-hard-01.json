@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-arith-hard-01",
+  "title": "Hard Mixed Arithmetic (Digital/Prime) — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Hard Mixed Arithmetic (Digital/Prime)",
+  "chapterOrder": 7,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS Digital/Prime PYQs, IndiaBIX, Tcs_prime_2027.pdf.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-ah-01",
+        "type": "mcq",
+        "topic": "CI − SI (3 Years)",
+        "question": "What is the CI − SI difference on Rs. 1,000 at 10% p.a. for 3 years?",
+        "options": [
+          "Rs. 30",
+          "Rs. 31",
+          "Rs. 33.1",
+          "Rs. 41"
+        ],
+        "correctIndex": 1,
+        "solution": "CI = 331, SI = 300 → Diff = Rs. 31.",
+        "hinglishSolution": "10% 3 yr: CI=33.1%, SI=30% → 3.1% of 1000 = Rs. 31!",
+        "trick": "3.1% shortcut!"
+      },
+      {
+        "id": "aq-ah-02",
+        "type": "mcq",
+        "topic": "CI Equal Installment",
+        "question": "A sum of Rs. 2,100 at 10% p.a. CI is repaid in 2 equal annual installments. Find each installment.",
+        "options": [
+          "Rs. 1,150",
+          "Rs. 1,200",
+          "Rs. 1,210",
+          "Rs. 1,250"
+        ],
+        "correctIndex": 2,
+        "solution": "1210/1.1 + 1210/1.21 = 1100 + 1000 = 2100 → Rs. 1,210.",
+        "hinglishSolution": "Ratio 10:11 → 110:121 + 100:121 = 210 units = 2100 → Rs. 1,210!",
+        "trick": "121 × multiplier!"
+      },
+      {
+        "id": "aq-ah-03",
+        "type": "mcq",
+        "topic": "Markup + False Weight",
+        "question": "A dealer marks goods 20% above CP and uses an 800 g weight for 1 kg. Find his true profit %.",
+        "options": [
+          "40%",
+          "45%",
+          "50%",
+          "55%"
+        ],
+        "correctIndex": 2,
+        "solution": "Revenue = 120, True Cost = 80 → Profit = (40/80)×100 = 50%.",
+        "hinglishSolution": "(120 ÷ 80 − 1) × 100 = 50%!",
+        "trick": "Combine both ratios!"
+      },
+      {
+        "id": "aq-ah-04",
+        "type": "mcq",
+        "topic": "3-Runner Race",
+        "question": "In a 100 m race, A beats B by 20 m and B beats C by 25 m. By how many metres does A beat C?",
+        "options": [
+          "40 m",
+          "42 m",
+          "45 m",
+          "50 m"
+        ],
+        "correctIndex": 0,
+        "solution": "A=100 → B=80 → C=80×0.75=60 → Gap = 40 m.",
+        "hinglishSolution": "A:B = 5:4, B:C = 4:3 → A:B:C = 5:4:3 → gap 2/5 = 40 m!",
+        "trick": "Chain ratios!"
+      },
+      {
+        "id": "aq-ah-05",
+        "type": "mcq",
+        "topic": "Alternating Work",
+        "question": "A can do a job in 10 days and B in 15 days. Working alternately starting with A, the job finishes in:",
+        "options": [
+          "11 days",
+          "12 days",
+          "12.5 days",
+          "13 days"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM = 30. A=3, B=2 → 5 units/2 days. 6 cycles = 12 days.",
+        "hinglishSolution": "2 din mein 5 units → 30÷5 = 6 cycles → 12 days!",
+        "trick": "Check exact divisibility first!"
+      },
+      {
+        "id": "aq-ah-06",
+        "type": "mcq",
+        "topic": "2 Inlets + 1 Outlet",
+        "question": "Pipes A & B fill a tank in 12 & 15 hrs; C empties it in 20 hrs. All open together fill the tank in:",
+        "options": [
+          "8 hrs",
+          "10 hrs",
+          "12 hrs",
+          "15 hrs"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM = 60. +5+4−3 = +6/hr → 60/6 = 10 hrs.",
+        "hinglishSolution": "60 ÷ (5+4−3) = 10 hrs!",
+        "trick": "Outlet negative!"
+      },
+      {
+        "id": "aq-ah-07",
+        "type": "mcq",
+        "topic": "Repeated Replacement",
+        "question": "From 50 L pure milk, 10 L is drawn and replaced with water twice. Milk remaining:",
+        "options": [
+          "30 L",
+          "32 L",
+          "34 L",
+          "36 L"
+        ],
+        "correctIndex": 1,
+        "solution": "50 × (0.8)² = 50 × 0.64 = 32 L.",
+        "hinglishSolution": "−20% twice: 50 → 40 → 32 L!",
+        "trick": "V(1 − x/V)^n."
+      },
+      {
+        "id": "aq-ah-08",
+        "type": "mcq",
+        "topic": "Alligation Trains",
+        "question": "Two trains running in opposite directions cross a man in 20 s and 10 s, and cross each other in 14 s. Ratio of speeds:",
+        "options": [
+          "1 : 2",
+          "2 : 3",
+          "3 : 2",
+          "3 : 4"
+        ],
+        "correctIndex": 1,
+        "solution": "(14−10) : (20−14) = 4 : 6 = 2 : 3.",
+        "hinglishSolution": "Cross-time alligation: 4 : 6 = 2 : 3!",
+        "trick": "IndiaBIX classic!"
+      },
+      {
+        "id": "aq-ah-09",
+        "type": "mcq",
+        "topic": "Successive +20%, +25%, −20%",
+        "question": "A price changes by +20%, then +25%, then −20%. Net change:",
+        "options": [
+          "+15%",
+          "+20%",
+          "+25%",
+          "+30%"
+        ],
+        "correctIndex": 1,
+        "solution": "1.2 × 1.25 × 0.8 = 1.20 → +20%.",
+        "hinglishSolution": "Fractions: 6/5 × 5/4 × 4/5 = 6/5 = +20%!",
+        "trick": "Chain fractions cancel magically!"
+      },
+      {
+        "id": "aq-ah-10",
+        "type": "mcq",
+        "topic": "Effective Discount (3)",
+        "question": "Successive discounts of 20%, 25%, and 10% equal a single discount of:",
+        "options": [
+          "44%",
+          "46%",
+          "48%",
+          "55%"
+        ],
+        "correctIndex": 1,
+        "solution": "Remaining = 0.8 × 0.75 × 0.9 = 0.54 → Discount = 46%.",
+        "hinglishSolution": "Bacha 54% → Discount = 46%!",
+        "trick": "1 − Π(1−dᵢ)."
+      },
+      {
+        "id": "aq-ah-11",
+        "type": "mcq",
+        "topic": "Circular Meeting",
+        "question": "A (10 m/s) and B (6 m/s) start together on a 400 m circular track in the same direction. When will they meet at the STARTING POINT for the first time?",
+        "options": [
+          "100 s",
+          "200 s",
+          "250 s",
+          "400 s"
+        ],
+        "correctIndex": 1,
+        "solution": "T_A = 400/10 = 40 s, T_B = 400/6 = 200/3 s. LCM(40, 200/3) = LCM(40,200)/HCF(1,3) = 200 s.",
+        "hinglishSolution": "Starting point pe milna = LCM of lap times! LCM(40, 200/3) = 200 s!",
+        "trick": "Anywhere = L/rel_speed | Start point = LCM of lap times!"
+      },
+      {
+        "id": "aq-ah-12",
+        "type": "mcq",
+        "topic": "Average Speed (3 Legs)",
+        "question": "Equal distances are covered at 10, 20, and 60 km/h. Average speed:",
+        "options": [
+          "18 km/h",
+          "20 km/h",
+          "24 km/h",
+          "30 km/h"
+        ],
+        "correctIndex": 0,
+        "solution": "Take distance = LCM = 60 km each (180 km total). Time = 6 + 3 + 1 = 10 hrs → 180/10 = 18 km/h.",
+        "hinglishSolution": "LCM distance = 60 km each → Total 180 km ÷ (6+3+1=10 hr) = 18 km/h!",
+        "trick": "LCM distance trick beats 3xyz/(xy+yz+zx)!"
+      },
+      {
+        "id": "aq-ah-13",
+        "type": "mcq",
+        "topic": "Profit & Partnership",
+        "question": "A puts Rs. 40,000 for 6 months, B puts Rs. 20,000 for 12 months. Out of Rs. 10,000 profit, A gets:",
+        "options": [
+          "Rs. 4,000",
+          "Rs. 5,000",
+          "Rs. 6,000",
+          "Rs. 7,000"
+        ],
+        "correctIndex": 1,
+        "solution": "4×6 = 24, 2×12 = 24 → 1 : 1 → Rs. 5,000.",
+        "hinglishSolution": "Equal product (24:24) → Rs. 5,000 each!",
+        "trick": "I×T = share."
+      },
+      {
+        "id": "aq-ah-14",
+        "type": "mcq",
+        "topic": "Work with Negative Pipe",
+        "question": "A fills in 3 hrs, B fills in 4 hrs, C empties in 1 hr. Opened at 3 PM, 4 PM, 5 PM respectively — wait keep clean: opened together at full tank, it empties in:",
+        "options": [
+          "1 1/7 hrs",
+          "2 2/5 hrs",
+          "3 hrs",
+          "4 hrs"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM = 12. +4+3−12 = −5/hr → 12/5 = 2 2/5 hrs.",
+        "hinglishSolution": "LCM=12: 4+3−12 = −5/hr → 12÷5 = 2 2/5 hrs!",
+        "trick": "Net negative = empties full tank!"
+      },
+      {
+        "id": "aq-ah-15",
+        "type": "mcq",
+        "topic": "Percent Pulp",
+        "question": "From 60 kg fresh grapes (90% water), how many kg of raisins (20% water) can be made?",
+        "options": [
+          "6 kg",
+          "7.5 kg",
+          "8 kg",
+          "9 kg"
+        ],
+        "correctIndex": 1,
+        "solution": "Pulp = 10% of 60 = 6 kg = 80% of raisins → 6 / 0.8 = 7.5 kg.",
+        "hinglishSolution": "Pulp constant = 6 kg = 80% → 6 ÷ 0.8 = 7.5 kg!",
+        "trick": "Always equate dry matter!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-sici-01",
+  "title": "Simple & Compound Interest + Installments — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Simple & Compound Interest + Installments",
+  "chapterOrder": 3,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX SI & CI (Primary), Syllabus Module 3 (High Priority, 2–4 Qs), Tcs_prime_2027.pdf (pp. 35–40).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-si1-01",
+        "type": "mcq",
+        "topic": "Simple Interest (IndiaBIX)",
+        "question": "A sum of money at simple interest amounts to Rs. 815 in 3 years and to Rs. 854 in 4 years. The sum is:",
+        "options": [
+          "Rs. 650",
+          "Rs. 690",
+          "Rs. 698",
+          "Rs. 700"
+        ],
+        "correctIndex": 2,
+        "solution": "SI for 1 year = 854 − 815 = Rs. 39. SI for 3 years = 39 × 3 = Rs. 117. Principal = 815 − 117 = Rs. 698.",
+        "hinglishSolution": "SI har saal SAME hota hai! 1 saal ka SI = 854 − 815 = 39. 3 saal ka SI = 39 × 3 = 117. Principal = 815 − 117 = Rs. 698!",
+        "trick": "IndiaBIX top-asked! A(4) − A(3) = 1 saal ka SI."
+      },
+      {
+        "id": "a-si1-02",
+        "type": "mcq",
+        "topic": "Simple Interest (IndiaBIX)",
+        "question": "A sum of Rs. 13,900 was divided into two parts and lent at 14% p.a. and 11% p.a. simple interest respectively. If the total SI earned in 2 years is Rs. 3,508, what was the amount lent at 11% p.a.?",
+        "options": [
+          "Rs. 6,400",
+          "Rs. 6,500",
+          "Rs. 7,200",
+          "Rs. 7,500"
+        ],
+        "correctIndex": 0,
+        "solution": "Let x be lent at 14% and (13900 − x) at 11%. (x×14×2 + (13900−x)×11×2)/100 = 3508 → 6x = 45000 → x = 7500. Scheme B (11%) = 13900 − 7500 = Rs. 6,400.",
+        "hinglishSolution": "1 saal ka total SI = 3508 ÷ 2 = 1754. Agar poora 13,900 @14% hota to SI = 1946. Diff = 1946 − 1754 = 192. Rate diff = 3%. So 11% wala part = 192 ÷ 3% = Rs. 6,400!",
+        "trick": "Alligation/Assumption trick: saara paisa 14% pe maan lo, extra interest ÷ rate diff = 11% wala paisa!"
+      },
+      {
+        "id": "a-si1-03",
+        "type": "mcq",
+        "topic": "Simple Interest (IndiaBIX)",
+        "question": "A sum fetched a total simple interest of Rs. 4,016.25 at the rate of 9% p.a. in 5 years. What is the sum?",
+        "options": [
+          "Rs. 4,462.50",
+          "Rs. 8,032.50",
+          "Rs. 8,900",
+          "Rs. 8,925"
+        ],
+        "correctIndex": 3,
+        "solution": "P = (SI × 100) / (R × T) = (4016.25 × 100) / (9 × 5) = 401625 / 45 = Rs. 8,925.",
+        "hinglishSolution": "Direct formula: P = (SI × 100) ÷ (R × T) = 401625 ÷ 45 = Rs. 8,925!",
+        "trick": "5×9 = 45% = 4016.25 → 1% = 89.25 → 100% = 8925!"
+      },
+      {
+        "id": "a-si1-04",
+        "type": "mcq",
+        "topic": "Simple Interest (IndiaBIX)",
+        "question": "How much time will it take for an amount of Rs. 450 to yield Rs. 81 as interest at 4.5% per annum simple interest?",
+        "options": [
+          "3.5 years",
+          "4 years",
+          "4.5 years",
+          "5 years"
+        ],
+        "correctIndex": 1,
+        "solution": "T = (SI × 100) / (P × R) = (81 × 100) / (450 × 4.5) = 8100 / 2025 = 4 years.",
+        "hinglishSolution": "T = (81 × 100) ÷ (450 × 4.5) = 8100 ÷ 2025 = 4 years!",
+        "trick": "Check mentally: 1 saal ka SI = 4.5% of 450 = 20.25. 81 ÷ 20.25 = 4 saal!"
+      },
+      {
+        "id": "a-si1-05",
+        "type": "mcq",
+        "topic": "Simple Interest (IndiaBIX)",
+        "question": "Reema took a loan of Rs. 1,200 with simple interest for as many years as the rate of interest. If she paid Rs. 432 as interest at the end of the loan period, what was the rate of interest?",
+        "options": [
+          "3.6%",
+          "6%",
+          "18%",
+          "12%"
+        ],
+        "correctIndex": 1,
+        "solution": "Since T = R: (1200 × R × R)/100 = 432 → 12R² = 432 → R² = 36 → R = 6%.",
+        "hinglishSolution": "Jab R = T ho to seedha 12R² = 432 → R² = 36 → R = 6%!",
+        "trick": "Formula: R = √((SI × 100) / P) jab Rate aur Time barabar hon!"
+      },
+      {
+        "id": "a-si1-06",
+        "type": "mcq",
+        "topic": "CI − SI Difference (IndiaBIX)",
+        "question": "The difference between compound interest and simple interest on a certain sum for 2 years at 4% per annum is Re. 1. Find the sum.",
+        "options": [
+          "Rs. 600",
+          "Rs. 625",
+          "Rs. 650",
+          "Rs. 675"
+        ],
+        "correctIndex": 1,
+        "solution": "For 2 years, CI − SI = P × (R/100)² → 1 = P × (4/100)² = P/625 → P = Rs. 625.",
+        "hinglishSolution": "2 saal ke liye golden formula: Diff = P × (R/100)². 1 = P × (1/25)² → P = 625!",
+        "trick": "Yaad rakho: 2 saal ka CI−SI = P(R/100)². 4% = 1/25, square = 1/625!"
+      },
+      {
+        "id": "a-si1-07",
+        "type": "mcq",
+        "topic": "Compound Interest (IndiaBIX)",
+        "question": "A bank offers 5% compound interest calculated on a half-yearly basis. A customer deposits Rs. 1,600 each on 1st January and 1st July of a year. At the end of the year, the amount he would have gained by way of interest is:",
+        "options": [
+          "Rs. 120",
+          "Rs. 121",
+          "Rs. 122",
+          "Rs. 123"
+        ],
+        "correctIndex": 1,
+        "solution": "Half-yearly rate = 2.5%. 1st deposit grows for 2 half-years: 1600×(1.025)² = 1681. 2nd grows for 1 half-year: 1600×1.025 = 1640. Total = 3321. Interest = 3321 − 3200 = Rs. 121.",
+        "hinglishSolution": "Rate half-yearly = 2.5%. Jan wala 1600 pe 2 baar: 1600 + 40 + 40 + 1 = 1681. Jul wala 1600 pe 1 baar: 1600 + 40 = 1640. Total interest = 81 + 40 = Rs. 121!",
+        "trick": "IndiaBIX #1 CI question! Tree method se 10 second mein: 40 + 40 + 1 + 40 = 121."
+      },
+      {
+        "id": "a-si1-08",
+        "type": "mcq",
+        "topic": "CI from SI (IndiaBIX)",
+        "question": "There is 60% increase in an amount in 6 years at simple interest. What will be the compound interest of Rs. 12,000 after 3 years at the same rate?",
+        "options": [
+          "Rs. 2,160",
+          "Rs. 3,120",
+          "Rs. 3,972",
+          "Rs. 6,240"
+        ],
+        "correctIndex": 2,
+        "solution": "60% in 6 yrs at SI → R = 10% p.a. For 3 yrs CI at 10%: net % = 33.1%. CI = 12,000 × 33.1% = Rs. 3,972.",
+        "hinglishSolution": "6 saal mein 60% → Rate = 10%/yr! 10% pe 3 saal ka CI hamesha 33.1% hota hai. 12,000 × 33.1% = Rs. 3,972!",
+        "trick": "Rat lo: 10% CI → 2 yr = 21%, 3 yr = 33.1%, 4 yr = 46.41%!"
+      },
+      {
+        "id": "a-si1-09",
+        "type": "mcq",
+        "topic": "CI Yearly vs Half-Yearly (IndiaBIX)",
+        "question": "What is the difference between compound interests on Rs. 5,000 for 1½ years at 4% p.a. compounded yearly and half-yearly?",
+        "options": [
+          "Rs. 2.04",
+          "Rs. 3.06",
+          "Rs. 4.80",
+          "Rs. 8.30"
+        ],
+        "correctIndex": 0,
+        "solution": "Yearly: 5000 × 1.04 × 1.02 = 5304. Half-yearly: 5000 × (1.02)³ = 5306.04. Difference = Rs. 2.04.",
+        "hinglishSolution": "Yearly: 1 saal @4% (=200) + half yr @2% (=104) → 304. Half-yearly: 3 slots @2% → 100, 102, 104.04 → 306.04. Diff = Rs. 2.04!",
+        "trick": "Shortcut: 2% of 2% of 5000 = 2, plus 2% of 2 = 0.04 → Rs. 2.04!"
+      },
+      {
+        "id": "a-si1-10",
+        "type": "mcq",
+        "topic": "IndiaBIX Rate %",
+        "question": "A sum of Rs. 12,500 amounts to Rs. 15,500 in 4 years at simple interest. What is the rate of interest?",
+        "options": [
+          "3%",
+          "4%",
+          "5%",
+          "6%"
+        ],
+        "correctIndex": 3,
+        "solution": "SI = 15,500 − 12,500 = 3,000. R = (3000×100)/(12500×4) = 6%.",
+        "hinglishSolution": "SI = 3,000 (4 saal) → 1 saal = 750. Rate = (750 ÷ 12,500)×100 = 6%!",
+        "trick": "IndiaBIX classic!"
+      },
+      {
+        "id": "a-si1-11",
+        "type": "mcq",
+        "topic": "IndiaBIX Two Borrowers",
+        "question": "A lent Rs. 5,000 to B for 2 years and Rs. 3,000 to C for 4 years at the same SI rate and received Rs. 2,200 total interest. The rate p.a. is:",
+        "options": [
+          "5%",
+          "7%",
+          "8%",
+          "10%"
+        ],
+        "correctIndex": 3,
+        "solution": "(10000 + 12000)R/100 = 2200 → 220R = 2200 → R = 10%.",
+        "hinglishSolution": "Effective principal = 5000×2 + 3000×4 = 22,000. Rate = (2200 ÷ 22000)×100 = 10%!",
+        "trick": "IndiaBIX classic! Multiply P×T and add!"
+      },
+      {
+        "id": "a-si1-12",
+        "type": "mcq",
+        "topic": "IndiaBIX Principal",
+        "question": "A man took a loan at 12% p.a. simple interest. After 3 years he paid Rs. 5,400 interest only. The principal borrowed was:",
+        "options": [
+          "Rs. 12,000",
+          "Rs. 14,000",
+          "Rs. 15,000",
+          "Rs. 18,000"
+        ],
+        "correctIndex": 2,
+        "solution": "36% of P = 5,400 → P = 540,000 / 36 = Rs. 15,000.",
+        "hinglishSolution": "12×3 = 36% = 5,400 → 1% = 150 → 100% = Rs. 15,000!",
+        "trick": "IndiaBIX direct formula!"
+      },
+      {
+        "id": "a-si1-13",
+        "type": "mcq",
+        "topic": "SI & CI 2 Yrs",
+        "question": "For 2 years at a certain rate, SI is Rs. 100 and CI is Rs. 104. Find the rate of interest p.a.",
+        "options": [
+          "4%",
+          "6%",
+          "8%",
+          "10%"
+        ],
+        "correctIndex": 2,
+        "solution": "1st yr SI = 50. Extra CI in 2nd yr = 4. Rate = (4/50)×100 = 8%.",
+        "hinglishSolution": "1 saal ka SI = 50. Extra interest (4) 50 pe laga hai → R = (4÷50)×100 = 8%!",
+        "trick": "R = 2(CI − SI) / SI × 100!"
+      },
+      {
+        "id": "a-si1-14",
+        "type": "mcq",
+        "topic": "SI Sum in 2 Years",
+        "question": "What is the simple interest on Rs. 4,500 at 8% p.a. for 2 years?",
+        "options": [
+          "Rs. 640",
+          "Rs. 700",
+          "Rs. 720",
+          "Rs. 760"
+        ],
+        "correctIndex": 2,
+        "solution": "16% of 4,500 = Rs. 720.",
+        "hinglishSolution": "8×2 = 16%. 45 × 16 = Rs. 720!",
+        "trick": "4500 × 0.16 = 720."
+      },
+      {
+        "id": "a-si1-15",
+        "type": "mcq",
+        "topic": "IndiaBIX Effective Rate",
+        "question": "A financier claims to lend at SI 10% p.a., but adds interest every 6 months to the principal. The effective rate is:",
+        "options": [
+          "10%",
+          "10.25%",
+          "10.5%",
+          "11%"
+        ],
+        "correctIndex": 1,
+        "solution": "5 + 5 + (5×5)/100 = 10.25%.",
+        "hinglishSolution": "Ye actually CI half-yearly ban gaya! 5 + 5 + 0.25 = 10.25%!",
+        "trick": "IndiaBIX tricky wording!"
+      }
+    ]
+  }
+}

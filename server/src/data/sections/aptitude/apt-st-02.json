@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-st-02",
+  "title": "Statistics — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Statistics",
+  "chapterOrder": 12,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT PYQs, Syllabus Module 14, Tcs_prime_2027.pdf (pp. 65–69).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-st2-01",
+        "type": "mcq",
+        "topic": "Coefficient of Variation",
+        "question": "If the mean of a dataset is 20 and the standard deviation is 4, what is the Coefficient of Variation (CV)?",
+        "options": [
+          "10%",
+          "15%",
+          "20%",
+          "25%"
+        ],
+        "correctIndex": 2,
+        "solution": "CV = (SD / Mean) × 100 = (4 / 20) × 100 = 20%.",
+        "hinglishSolution": "CV = (SD ÷ Mean) × 100 = (4 ÷ 20) × 100 = 20%!",
+        "trick": "Kam CV matlab zyada consistency!"
+      },
+      {
+        "id": "a-st2-02",
+        "type": "mcq",
+        "topic": "Variance Scaling",
+        "question": "The variance of a dataset is 9. If every observation is multiplied by 2 and 10 is subtracted, what is the new variance?",
+        "options": [
+          "9",
+          "18",
+          "36",
+          "26"
+        ],
+        "correctIndex": 2,
+        "solution": "Subtracting 10 has no effect. Multiplying by 2 multiplies variance by 2² = 4: 9 × 4 = 36.",
+        "hinglishSolution": "Subtract 10 ignore karo! Multiply 2 se Variance 2² = 4× ho jaayega → 9 × 4 = 36!",
+        "trick": "SD × |k|, Variance × k²!"
+      },
+      {
+        "id": "a-st2-03",
+        "type": "mcq",
+        "topic": "Zero Variance",
+        "question": "What is the standard deviation of the dataset {7, 7, 7, 7, 7}?",
+        "options": [
+          "0",
+          "1",
+          "7",
+          "√7"
+        ],
+        "correctIndex": 0,
+        "solution": "All values are identical (no spread), so SD = 0.",
+        "hinglishSolution": "Saare numbers same hain, zero spread → SD = 0!",
+        "trick": "Constant dataset ki Range = SD = Variance = 0."
+      },
+      {
+        "id": "a-st2-04",
+        "type": "mcq",
+        "topic": "Interquartile Range (IQR)",
+        "question": "Find the interquartile range (IQR) of {1, 3, 5, 7, 9, 11, 13}.",
+        "options": [
+          "6",
+          "8",
+          "10",
+          "12"
+        ],
+        "correctIndex": 1,
+        "solution": "Q2 = 7. Lower half {1,3,5} → Q1 = 3. Upper half {9,11,13} → Q3 = 11. IQR = Q3 − Q1 = 11 − 3 = 8.",
+        "hinglishSolution": "Beech wala 7 alag karo: left half {1,3,5} ka median Q1=3, right half {9,11,13} ka median Q3=11. IQR = 11 − 3 = 8!",
+        "trick": "IQR = Q3 − Q1."
+      },
+      {
+        "id": "a-st2-05",
+        "type": "mcq",
+        "topic": "Mean Deviation",
+        "question": "Find the mean deviation about the mean for {2, 4, 6, 8}.",
+        "options": [
+          "1",
+          "1.5",
+          "2",
+          "2.5"
+        ],
+        "correctIndex": 2,
+        "solution": "Mean = 5. Absolute deviations = 3, 1, 1, 3. Sum = 8. MD = 8 / 4 = 2.",
+        "hinglishSolution": "Mean = 5. Absolute gaps: |2−5|=3, |4−5|=1, |6−5|=1, |8−5|=3. Avg = 8÷4 = 2!",
+        "trick": "MD = Σ|x − mean| / n."
+      },
+      {
+        "id": "a-st2-06",
+        "type": "mcq",
+        "topic": "Mode Identification",
+        "question": "What is the mode of {3, 5, 3, 7, 5, 3, 9}?",
+        "options": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "correctIndex": 0,
+        "solution": "3 appears 3 times (highest frequency).",
+        "hinglishSolution": "3 sabse zyada baar (3 baar) aaya hai → Mode = 3!",
+        "trick": "Mode = most frequent value."
+      },
+      {
+        "id": "a-st2-07",
+        "type": "mcq",
+        "topic": "Median Calculation",
+        "question": "Find the median of {12, 1, 15, 3, 9}.",
+        "options": [
+          "3",
+          "9",
+          "12",
+          "15"
+        ],
+        "correctIndex": 1,
+        "solution": "Sort first: {1, 3, 9, 12, 15}. Middle value = 9.",
+        "hinglishSolution": "Sort karo: 1, 3, 9, 12, 15. Middle value = 9!",
+        "trick": "Bina sort kiye kabhi middle value mat pick karo!"
+      },
+      {
+        "id": "a-st2-08",
+        "type": "mcq",
+        "topic": "Empirical Median",
+        "question": "In a distribution, the mode is 18 and the mean is 12. Using the empirical relation, find the median.",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "correctIndex": 1,
+        "solution": "3×Median = Mode + 2×Mean = 18 + 24 = 42 → Median = 14.",
+        "hinglishSolution": "3 Median = Mode + 2 Mean = 18 + 24 = 42 → Median = 42÷3 = 14!",
+        "trick": "Median = (Mode + 2×Mean) / 3."
+      },
+      {
+        "id": "a-st2-09",
+        "type": "mcq",
+        "topic": "SD from Variance",
+        "question": "If the variance of a dataset is 49, what is its standard deviation?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "24.5"
+        ],
+        "correctIndex": 1,
+        "solution": "√49 = 7.",
+        "hinglishSolution": "SD = √Variance = √49 = 7!",
+        "trick": "Non-negative root."
+      },
+      {
+        "id": "a-st2-10",
+        "type": "mcq",
+        "topic": "Mean Scaling",
+        "question": "If mean = 18 and each number is doubled and 3 is added, new mean is:",
+        "options": [
+          "36",
+          "39",
+          "42",
+          "21"
+        ],
+        "correctIndex": 1,
+        "solution": "2(18) + 3 = 39.",
+        "hinglishSolution": "Mean pe SAARE operations lagte hain: 18×2 + 3 = 39!",
+        "trick": "Mean obeys full linear transform!"
+      },
+      {
+        "id": "a-st2-11",
+        "type": "mcq",
+        "topic": "Median Shift",
+        "question": "If median = 20 and 6 is subtracted from each number, new median is:",
+        "options": [
+          "14",
+          "20",
+          "26",
+          "10"
+        ],
+        "correctIndex": 0,
+        "solution": "20 − 6 = 14.",
+        "hinglishSolution": "Median bhi −6 shift hoga: 14!",
+        "trick": "Linear shift!"
+      },
+      {
+        "id": "a-st2-12",
+        "type": "mcq",
+        "topic": "Midrange",
+        "question": "What is the midrange of {3, 7, 11, 15, 21}?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "correctIndex": 2,
+        "solution": "(Min + Max)/2 = (3 + 21)/2 = 12.",
+        "hinglishSolution": "(3+21) ÷ 2 = 12!",
+        "trick": "Midrange = (Min+Max)/2."
+      },
+      {
+        "id": "a-st2-13",
+        "type": "mcq",
+        "topic": "Skewness Direction",
+        "question": "If Mean > Median > Mode, the distribution is:",
+        "options": [
+          "Positively skewed",
+          "Negatively skewed",
+          "Symmetric",
+          "Uniform"
+        ],
+        "correctIndex": 0,
+        "solution": "Long tail to the right pulls Mean above Median → positively skewed.",
+        "hinglishSolution": "Right tail lamba → Mean bada → Positive skew!",
+        "trick": "Mean > Median = Right/Positive skew!"
+      },
+      {
+        "id": "a-st2-14",
+        "type": "mcq",
+        "topic": "Outlier Sensitivity",
+        "question": "Which measure of central tendency is MOST affected by extreme outliers?",
+        "options": [
+          "Mean",
+          "Median",
+          "Mode",
+          "IQR"
+        ],
+        "correctIndex": 0,
+        "solution": "Mean includes every exact value, so outliers distort it most.",
+        "hinglishSolution": "1 extreme value Mean ko sabse zyada hilata hai!",
+        "trick": "Salary reports use Median for this reason!"
+      },
+      {
+        "id": "a-st2-15",
+        "type": "mcq",
+        "topic": "Range of Negatives",
+        "question": "Find the range of {−5, −2, 0, 4, 8}.",
+        "options": [
+          "3",
+          "11",
+          "13",
+          "15"
+        ],
+        "correctIndex": 2,
+        "solution": "8 − (−5) = 13.",
+        "hinglishSolution": "Max (8) − Min (−5) = 8 + 5 = 13!",
+        "trick": "Minus-minus plus!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-av-02",
+  "title": "Averages — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Averages",
+  "chapterOrder": 9,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Average, Tcs_prime_2027.pdf (pp. 47–52), TCS NQT PYQs.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-av2-01",
+        "type": "mcq",
+        "topic": "Overlap Element",
+        "question": "The average of 11 numbers is 60. The average of the first 6 is 58 and that of the last 6 is 63. Find the 6th number.",
+        "options": [
+          "64",
+          "66",
+          "68",
+          "70"
+        ],
+        "correctIndex": 1,
+        "solution": "(6×58 + 6×63) − 11×60 = (348 + 378) − 660 = 726 − 660 = 66.",
+        "hinglishSolution": "Deviation trick (60 se): first 6 = −2×6 = −12. Last 6 = +3×6 = +18. Net = +6 → 6th number = 60 + 6 = 66!",
+        "trick": "Overlap number = BaseAvg + sum of deviations!"
+      },
+      {
+        "id": "a-av2-02",
+        "type": "mcq",
+        "topic": "Family Baby Age",
+        "question": "Three years ago, the average age of a family of 5 members was 17 years. A baby having been born, the average age of the family is the same today. The present age of the baby is:",
+        "options": [
+          "1 year",
+          "2 years",
+          "3 years",
+          "4 years"
+        ],
+        "correctIndex": 1,
+        "solution": "Present sum of 5 = 5×20 = 100. Present sum of 6 = 6×17 = 102 → Baby = 2 years.",
+        "hinglishSolution": "3 saal pehle 5 log avg 17 → aaj 5 log avg 20 (=100). Baby aane ke baad 6 log avg 17 (=102). Baby = 102 − 100 = 2 yrs!",
+        "trick": "IndiaBIX super-famous! Purane members ka sum aaj ke liye shift karo!"
+      },
+      {
+        "id": "a-av2-03",
+        "type": "mcq",
+        "topic": "Weighted Boys & Girls",
+        "question": "A class has 30 boys with average age 15 and 20 girls with average age 12. What is the overall average age?",
+        "options": [
+          "13.5",
+          "13.8",
+          "14.0",
+          "14.2"
+        ],
+        "correctIndex": 1,
+        "solution": "(30×15 + 20×12) / 50 = (450 + 240) / 50 = 690 / 50 = 13.8.",
+        "hinglishSolution": "Ratio 3:2 lo: (3×15 + 2×12) ÷ 5 = (45+24) ÷ 5 = 69÷5 = 13.8!",
+        "trick": "Counts ka ratio (3:2) use karo — chhoti multiplication!"
+      },
+      {
+        "id": "a-av2-04",
+        "type": "mcq",
+        "topic": "Person Leaves Group",
+        "question": "The average age of 10 students is 20 years. If one student aged 29 leaves, what is the new average?",
+        "options": [
+          "18",
+          "19",
+          "19.5",
+          "21"
+        ],
+        "correctIndex": 1,
+        "solution": "(200 − 29) / 9 = 171 / 9 = 19.",
+        "hinglishSolution": "Extra 9 years (29−20) le kar gaya → bache 9 logon se 1-1 ghatega → 20 − 1 = 19!",
+        "trick": "Deviation leave: NewAvg = OldAvg − (Left − OldAvg)/(n − 1)!"
+      },
+      {
+        "id": "a-av2-05",
+        "type": "mcq",
+        "topic": "Average Speed",
+        "question": "A car goes from A to B at 40 km/h and returns at 60 km/h. What is its average speed?",
+        "options": [
+          "45 km/h",
+          "48 km/h",
+          "50 km/h",
+          "52 km/h"
+        ],
+        "correctIndex": 1,
+        "solution": "2xy / (x+y) = (2×40×60) / 100 = 48 km/h.",
+        "hinglishSolution": "Equal distance → harmonic mean: 2xy/(x+y) = 4800/100 = 48 km/h!",
+        "trick": "Kabhi (40+60)/2 = 50 mat tick karo!"
+      },
+      {
+        "id": "a-av2-06",
+        "type": "mcq",
+        "topic": "Multiples Average",
+        "question": "What is the average of the first 10 multiples of 5?",
+        "options": [
+          "25",
+          "27.5",
+          "30",
+          "32.5"
+        ],
+        "correctIndex": 1,
+        "solution": "AP: first=5, last=50. Average = (5 + 50)/2 = 27.5.",
+        "hinglishSolution": "AP hai! Average = (First + Last) ÷ 2 = (5 + 50) ÷ 2 = 27.5!",
+        "trick": "Kisi bhi AP ka average = (first + last) / 2!"
+      },
+      {
+        "id": "a-av2-07",
+        "type": "mcq",
+        "topic": "Average of Squares",
+        "question": "Find the average of the squares of the first 5 natural numbers.",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "correctIndex": 2,
+        "solution": "Sum = 1+4+9+16+25 = 55. Average = 55/5 = 11.",
+        "hinglishSolution": "1+4+9+16+25 = 55. 55 ÷ 5 = 11! Formula: (n+1)(2n+1)/6 = 6×11/6 = 11!",
+        "trick": "Avg of first n squares = (n+1)(2n+1)/6!"
+      },
+      {
+        "id": "a-av2-08",
+        "type": "mcq",
+        "topic": "Constant Shift Rule",
+        "question": "The average of 12 numbers is 24. If 5 is added to each number, what is the new average?",
+        "options": [
+          "24",
+          "29",
+          "30",
+          "60"
+        ],
+        "correctIndex": 1,
+        "solution": "Adding k to every value shifts the average by +k: 24 + 5 = 29.",
+        "hinglishSolution": "Har number mein 5 jodoge to average bhi seedha +5 badh jaayega: 24 + 5 = 29!",
+        "trick": "Same operation (+, −, ×, ÷) avg pe seedha apply hota hai!"
+      },
+      {
+        "id": "a-av2-09",
+        "type": "mcq",
+        "topic": "Two-Part Speed/Value",
+        "question": "If the average of 20 and x is 50, what is x?",
+        "options": [
+          "60",
+          "70",
+          "80",
+          "90"
+        ],
+        "correctIndex": 2,
+        "solution": "(20 + x) / 2 = 50 → x = 100 − 20 = 80.",
+        "hinglishSolution": "Sum = 2×50 = 100 → x = 100 − 20 = 80!",
+        "trick": "Sum = n × Average."
+      },
+      {
+        "id": "a-av2-10",
+        "type": "mcq",
+        "topic": "3-Part Weighted",
+        "question": "A student scores 70 in a subject of weight 2 and 85 in a subject of weight 1. Weighted average is:",
+        "options": [
+          "75",
+          "76",
+          "77.5",
+          "80"
+        ],
+        "correctIndex": 0,
+        "solution": "(140 + 85)/3 = 225/3 = 75.",
+        "hinglishSolution": "(70×2 + 85×1) ÷ 3 = 225 ÷ 3 = 75!",
+        "trick": "Weighted avg = Σwx / Σw."
+      },
+      {
+        "id": "a-av2-11",
+        "type": "mcq",
+        "topic": "Odd Numbers Avg",
+        "question": "What is the average of the first 15 odd natural numbers?",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "17"
+        ],
+        "correctIndex": 1,
+        "solution": "Sum = n², Avg = n²/n = n = 15.",
+        "hinglishSolution": "Pehle n odd numbers ka avg hamesha n hota hai → 15!",
+        "trick": "Odd avg = n | Even avg = n+1!"
+      },
+      {
+        "id": "a-av2-12",
+        "type": "mcq",
+        "topic": "Even Numbers Avg",
+        "question": "What is the average of the first 20 even natural numbers?",
+        "options": [
+          "19",
+          "20",
+          "21",
+          "22"
+        ],
+        "correctIndex": 2,
+        "solution": "Avg = n + 1 = 21.",
+        "hinglishSolution": "Pehle n even numbers ka avg = n+1 = 21!",
+        "trick": "Even avg = n+1!"
+      },
+      {
+        "id": "a-av2-13",
+        "type": "mcq",
+        "topic": "Two Groups Combined",
+        "question": "Group A has 40 items averaging 20; Group B has 60 items averaging 30. Combined average:",
+        "options": [
+          "24",
+          "25",
+          "26",
+          "27"
+        ],
+        "correctIndex": 2,
+        "solution": "(2×20 + 3×30)/5 = 130/5 = 26.",
+        "hinglishSolution": "Ratio 2:3 → (40+90)/5 = 26!",
+        "trick": "Use group ratio!"
+      },
+      {
+        "id": "a-av2-14",
+        "type": "mcq",
+        "topic": "Subtract Constant",
+        "question": "Average of 8 numbers is 19. If 4 is subtracted from each, new average:",
+        "options": [
+          "14",
+          "15",
+          "16",
+          "19"
+        ],
+        "correctIndex": 1,
+        "solution": "19 − 4 = 15.",
+        "hinglishSolution": "Seedha 19 − 4 = 15!",
+        "trick": "Shift rule!"
+      },
+      {
+        "id": "a-av2-15",
+        "type": "mcq",
+        "topic": "Missing Number",
+        "question": "The average of 5 numbers is 18. If four of them are 12, 16, 20, 22, find the fifth.",
+        "options": [
+          "18",
+          "19",
+          "20",
+          "22"
+        ],
+        "correctIndex": 2,
+        "solution": "90 − 70 = 20.",
+        "hinglishSolution": "Total = 90. Sum of 4 = 70 → 5th = 20!",
+        "trick": "Sum = n × avg."
+      }
+    ]
+  }
+}

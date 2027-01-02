@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-di-set-01",
+  "title": "Advanced DI & Set Theory — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Advanced DI & Set Theory",
+  "chapterOrder": 3,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "Talent Battle TCS PYQs, Tcs_prime_2027.pdf (pp. 85–89), PrepInsta.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-di-01",
+        "type": "mcq",
+        "topic": "4-Set Max Overlap (TCS PYQ)",
+        "question": "In a class, 95% take Marketing, 80% Finance, 84% Ops, and 90% HR. What is the MAXIMUM percentage who took all four?",
+        "options": [
+          "75%",
+          "80%",
+          "84%",
+          "90%"
+        ],
+        "correctIndex": 1,
+        "solution": "Maximum intersection of sets cannot exceed the smallest set = min(95, 80, 84, 90) = 80%.",
+        "hinglishSolution": "Max overlap hamesha sabse chhote % ke barabar hota hai → min(95,80,84,90) = 80%!",
+        "trick": "Max(A∩B∩C∩D) = min(A, B, C, D)!"
+      },
+      {
+        "id": "aq-di-02",
+        "type": "mcq",
+        "topic": "4-Set Min Overlap (TCS PYQ)",
+        "question": "In the same class (Marketing 95%, Finance 80%, Ops 84%, HR 90%), what is the MINIMUM percentage who took all four?",
+        "options": [
+          "45%",
+          "49%",
+          "56%",
+          "60%"
+        ],
+        "correctIndex": 1,
+        "solution": "Complement method: miss rates = 5% + 20% + 16% + 10% = 51%. Minimum doing all four = 100% − 51% = 49%.",
+        "hinglishSolution": "Fail/miss % add karo: 5 + 20 + 16 + 10 = 51%. Min all-four = 100 − 51 = 49%!",
+        "trick": "Min overlap = 100% − Σ(100% − each %)!"
+      },
+      {
+        "id": "aq-di-03",
+        "type": "mcq",
+        "topic": "3-Set Union",
+        "question": "Out of 120 students: 60 play Cricket (C), 50 Football (F), 40 Hockey (H); 20 C∩F, 15 F∩H, 10 C∩H, 5 all three. How many play AT LEAST one sport?",
+        "options": [
+          "105",
+          "110",
+          "115",
+          "120"
+        ],
+        "correctIndex": 1,
+        "solution": "60 + 50 + 40 − (20 + 15 + 10) + 5 = 150 − 45 + 5 = 110.",
+        "hinglishSolution": "Singles jodo (150) − doubles ghatao (45) + triple jodo (5) = 110!",
+        "trick": "Inclusion-Exclusion formula!"
+      },
+      {
+        "id": "aq-di-04",
+        "type": "mcq",
+        "topic": "3-Set None",
+        "question": "From the same 120-student survey (at least one = 110), how many play NONE of the three sports?",
+        "options": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "correctIndex": 1,
+        "solution": "120 − 110 = 10.",
+        "hinglishSolution": "Total (120) − Union (110) = 10!",
+        "trick": "None = Total − n(A∪B∪C)."
+      },
+      {
+        "id": "aq-di-05",
+        "type": "mcq",
+        "topic": "3-Set Only A",
+        "question": "From the same survey (C=60, C∩F=20, C∩H=10, all three=5), how many play ONLY Cricket?",
+        "options": [
+          "30",
+          "35",
+          "40",
+          "45"
+        ],
+        "correctIndex": 1,
+        "solution": "60 − 20 − 10 + 5 = 35.",
+        "hinglishSolution": "Cricket (60) − C∩F (20) − C∩H (10) + triple (5, jo 2 baar ghat gaya tha) = 35!",
+        "trick": "Add back center once!"
+      },
+      {
+        "id": "aq-di-06",
+        "type": "mcq",
+        "topic": "3-Set Exactly Two",
+        "question": "From the same survey (C∩F=20, F∩H=15, C∩H=10, all three=5), how many play EXACTLY TWO sports?",
+        "options": [
+          "25",
+          "30",
+          "35",
+          "45"
+        ],
+        "correctIndex": 1,
+        "solution": "(20−5) + (15−5) + (10−5) = 15 + 10 + 5 = 30.",
+        "hinglishSolution": "Har overlap se center (5) ghatao: 15 + 10 + 5 = 30!",
+        "trick": "Exactly 2 = Σ(pairwise) − 3×(all three)!"
+      },
+      {
+        "id": "aq-di-07",
+        "type": "mcq",
+        "topic": "Pie Chart Degrees",
+        "question": "In a pie chart of a company's budget, R&D accounts for 30%. What is the central angle of the R&D sector?",
+        "options": [
+          "90°",
+          "100°",
+          "108°",
+          "120°"
+        ],
+        "correctIndex": 2,
+        "solution": "30% × 360° = 108°.",
+        "hinglishSolution": "10% = 36° → 30% = 3 × 36° = 108°!",
+        "trick": "1% = 3.6° rat lo!"
+      },
+      {
+        "id": "aq-di-08",
+        "type": "mcq",
+        "topic": "Degrees to %",
+        "question": "A sector in a pie chart subtends an angle of 72° at the centre. What percentage of the total does it represent?",
+        "options": [
+          "18%",
+          "20%",
+          "22%",
+          "25%"
+        ],
+        "correctIndex": 1,
+        "solution": "(72 / 360) × 100 = 20%.",
+        "hinglishSolution": "72 ÷ 3.6 = 20%!",
+        "trick": "72° = 1/5 = 20%!"
+      },
+      {
+        "id": "aq-di-09",
+        "type": "mcq",
+        "topic": "DI Caselet — Male Count",
+        "question": "Employee data:\n\n| Dept | Total Employees | Male % |\n|---|---|---|\n| IT | 400 | 60% |\n| HR | 200 | 30% |\n| Ops | 300 | 50% |\n\nHow many total MALE employees are in the company?",
+        "options": [
+          "420",
+          "440",
+          "450",
+          "460"
+        ],
+        "correctIndex": 2,
+        "solution": "IT: 240, HR: 60, Ops: 150 → 240+60+150 = 450.",
+        "hinglishSolution": "IT=240, HR=60, Ops=150 → total = 450!",
+        "trick": "Quick mental split."
+      },
+      {
+        "id": "aq-di-10",
+        "type": "mcq",
+        "topic": "DI Caselet — Female %",
+        "question": "Employee data:\n\n| Dept | Total Employees | Male % |\n|---|---|---|\n| IT | 400 | 60% |\n| HR | 200 | 30% |\n| Ops | 300 | 50% |\n\nWhat percentage of all employees are FEMALE?",
+        "options": [
+          "45%",
+          "48%",
+          "50%",
+          "52%"
+        ],
+        "correctIndex": 2,
+        "solution": "Total = 900, Male = 450 → Female = 450 → 50%.",
+        "hinglishSolution": "900 mein 450 Male → 450 Female = 50%!",
+        "trick": "Exact half!"
+      },
+      {
+        "id": "aq-di-11",
+        "type": "mcq",
+        "topic": "DI Caselet — Ratio",
+        "question": "Employee data:\n\n| Dept | Total Employees | Male % |\n|---|---|---|\n| IT | 400 | 60% |\n| HR | 200 | 30% |\n| Ops | 300 | 50% |\n\nWhat is the ratio of IT females to HR females?",
+        "options": [
+          "4 : 3",
+          "8 : 7",
+          "6 : 5",
+          "10 : 9"
+        ],
+        "correctIndex": 1,
+        "solution": "IT F = 160; HR F = 140 → 160 : 140 = 8 : 7.",
+        "hinglishSolution": "160 : 140 → 20 se kaato → 8 : 7!",
+        "trick": "Simple ratio."
+      },
+      {
+        "id": "aq-di-12",
+        "type": "mcq",
+        "topic": "DI Caselet — Dept Diff",
+        "question": "Employee data:\n\n| Dept | Total Employees | Male % |\n|---|---|---|\n| IT | 400 | 60% |\n| HR | 200 | 30% |\n| Ops | 300 | 50% |\n\nHow many more males are in IT than in Ops?",
+        "options": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "correctIndex": 2,
+        "solution": "IT M = 240, Ops M = 150 → Diff = 90.",
+        "hinglishSolution": "240 − 150 = 90!",
+        "trick": "Direct subtract."
+      },
+      {
+        "id": "aq-di-13",
+        "type": "mcq",
+        "topic": "Power Set Size",
+        "question": "How many total subsets does a set with 5 elements have?",
+        "options": [
+          "16",
+          "25",
+          "31",
+          "32"
+        ],
+        "correctIndex": 3,
+        "solution": "2⁵ = 32.",
+        "hinglishSolution": "Formula: 2ⁿ = 2⁵ = 32!",
+        "trick": "Proper subsets = 2ⁿ − 1."
+      },
+      {
+        "id": "aq-di-14",
+        "type": "mcq",
+        "topic": "Proper Subsets",
+        "question": "How many PROPER subsets does a set with 5 elements have?",
+        "options": [
+          "24",
+          "30",
+          "31",
+          "32"
+        ],
+        "correctIndex": 2,
+        "solution": "2⁵ − 1 = 31 (excludes the set itself).",
+        "hinglishSolution": "32 − 1 (set itself) = 31!",
+        "trick": "Proper = 2ⁿ − 1."
+      },
+      {
+        "id": "aq-di-15",
+        "type": "mcq",
+        "topic": "2-Set Only A",
+        "question": "If n(A) = 35, n(B) = 45, and n(A ∪ B) = 60, find n(only A).",
+        "options": [
+          "15",
+          "20",
+          "25",
+          "30"
+        ],
+        "correctIndex": 0,
+        "solution": "n(A∩B) = 35+45−60 = 20. Only A = 35 − 20 = 15.",
+        "hinglishSolution": "Intersection = 20. Only A = 35 − 20 = 15!",
+        "trick": "Direct subtraction!"
+      }
+    ]
+  }
+}

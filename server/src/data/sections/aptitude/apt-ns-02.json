@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-ns-02",
+  "title": "Simplification, BODMAS & Number System — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Simplification, BODMAS & Number System",
+  "chapterOrder": 1,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT 2026–27 Syllabus Module 1, Tcs_prime_2027.pdf (pp. 12–22), IndiaBIX.",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-ns2-01",
+        "type": "mcq",
+        "topic": "Surds & Indices",
+        "question": "Evaluate: (256)^0.16 × (256)^0.09",
+        "options": [
+          "4",
+          "16",
+          "64",
+          "256.25"
+        ],
+        "correctIndex": 0,
+        "solution": "Same base → add exponents: 256^(0.16 + 0.09) = 256^0.25 = 256^(1/4) = (4^4)^(1/4) = 4.",
+        "hinglishSolution": "Base same hai (256), to powers add karo: 0.16 + 0.09 = 0.25 = 1/4. Ab 256^(1/4) = 4 (kyunki 4^4 = 256)!",
+        "trick": "IndiaBIX classic! a^m × a^n = a^(m+n). 0.25 = 1/4 yaad rakho."
+      },
+      {
+        "id": "a-ns2-02",
+        "type": "mcq",
+        "topic": "Factors",
+        "question": "How many total positive divisors (factors) does 3600 have?",
+        "options": [
+          "36",
+          "40",
+          "45",
+          "48"
+        ],
+        "correctIndex": 2,
+        "solution": "3600 = 2^4 × 3^2 × 5^2. Number of factors = (4+1)(2+1)(2+1) = 5 × 3 × 3 = 45.",
+        "hinglishSolution": "Prime factorisation karo: 3600 = 36 × 100 = (2^2×3^2)(2^2×5^2) = 2^4 × 3^2 × 5^2. Har power mein +1 karke multiply karo: 5×3×3 = 45!",
+        "trick": "Formula: N = p^a · q^b · r^c → Factors = (a+1)(b+1)(c+1)."
+      },
+      {
+        "id": "a-ns2-03",
+        "type": "mcq",
+        "topic": "Recurring Decimals",
+        "question": "Express the recurring decimal 0.363636... as a fraction in simplest form.",
+        "options": [
+          "9/25",
+          "4/11",
+          "36/100",
+          "2/5"
+        ],
+        "correctIndex": 1,
+        "solution": "0.36̄ = 36/99. Divide numerator and denominator by 9 → 4/11.",
+        "hinglishSolution": "Jitne digits repeat ho rahe hain (2 digits: 36), neeche utne 9 lagao: 36/99. 9 se kaato → 4/11!",
+        "trick": "0.ab̄ = ab/99 aur 0.abc̄ = abc/999. 2 second ka formula!"
+      },
+      {
+        "id": "a-ns2-04",
+        "type": "mcq",
+        "topic": "HCF & LCM",
+        "question": "The HCF and LCM of two numbers are 12 and 180 respectively. If one number is 36, find the other number.",
+        "options": [
+          "48",
+          "60",
+          "72",
+          "90"
+        ],
+        "correctIndex": 1,
+        "solution": "Product of two numbers = HCF × LCM → 36 × x = 12 × 180 → x = 2160 / 36 = 60.",
+        "hinglishSolution": "Rule: Pehla × Doosra = HCF × LCM. 36 × x = 12 × 180 → x = (12 × 180) ÷ 36 = 60!",
+        "trick": "Sirf 2 numbers ke liye valid: A × B = HCF × LCM."
+      },
+      {
+        "id": "a-ns2-05",
+        "type": "mcq",
+        "topic": "Infinite Surds",
+        "question": "Find the value of √(6 + √(6 + √(6 + ... ∞))).",
+        "options": [
+          "2",
+          "3",
+          "6",
+          "√6"
+        ],
+        "correctIndex": 1,
+        "solution": "Let x = √(6 + x) → x² − x − 6 = 0 → (x−3)(x+2) = 0. Since x > 0, x = 3.",
+        "hinglishSolution": "6 ko 2 lagataar numbers mein todo: 6 = 2 × 3. Beech mein '+' sign hai, to bada factor = 3 answer!",
+        "trick": "√(n(n+1) + ...) = n+1 (bada factor); agar '−' ho to n (chhota factor)!"
+      },
+      {
+        "id": "a-ns2-06",
+        "type": "mcq",
+        "topic": "Algebraic Simplification",
+        "question": "Simplify: (0.6² − 0.4²) ÷ (0.6 − 0.4)",
+        "options": [
+          "0.2",
+          "1.0",
+          "0.52",
+          "1.2"
+        ],
+        "correctIndex": 1,
+        "solution": "Using a² − b² = (a−b)(a+b), the expression simplifies to a + b = 0.6 + 0.4 = 1.0.",
+        "hinglishSolution": "Identity lagao: (a² − b²)/(a − b) = a + b. So 0.6 + 0.4 = 1.0!",
+        "trick": "Square calculate mat karo — seedha a + b add karo!"
+      },
+      {
+        "id": "a-ns2-07",
+        "type": "mcq",
+        "topic": "Remainder Theorem",
+        "question": "A number when divided by 899 gives remainder 63. What remainder will the same number give when divided by 29?",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "correctIndex": 1,
+        "solution": "899 = 29 × 31 (divisible by 29). So simply divide the old remainder by 29: 63 = 29×2 + 5 → remainder is 5.",
+        "hinglishSolution": "899, 29 se poora kat jaata hai (29×31=899). To seedha purane remainder 63 ko 29 se divide karo: 63 − 58 = 5!",
+        "trick": "Jab naya divisor purane ka factor ho, seedha old remainder ÷ new divisor karo!"
+      },
+      {
+        "id": "a-ns2-08",
+        "type": "mcq",
+        "topic": "Sum of First n Terms",
+        "question": "What is the sum of the first 20 odd natural numbers?",
+        "options": [
+          "210",
+          "380",
+          "400",
+          "420"
+        ],
+        "correctIndex": 2,
+        "solution": "Sum of first n odd natural numbers = n² = 20² = 400.",
+        "hinglishSolution": "Pehle n odd numbers ka sum seedha n² hota hai! 20² = 400.",
+        "trick": "Odd sum = n² | Even sum = n(n+1) | Natural sum = n(n+1)/2. Rat lo!"
+      },
+      {
+        "id": "a-ns2-09",
+        "type": "mcq",
+        "topic": "Fraction Comparison",
+        "question": "Which of the following fractions is the largest?",
+        "options": [
+          "3/4",
+          "5/6",
+          "7/9",
+          "11/14"
+        ],
+        "correctIndex": 1,
+        "solution": "Decimals: 3/4 = 0.75, 5/6 ≈ 0.833, 7/9 ≈ 0.778, 11/14 ≈ 0.786. Largest is 5/6.",
+        "hinglishSolution": "Cross-multiply ya decimal check karo: 3/4=0.75, 5/6=0.833, 7/9=0.778, 11/14=0.786. Sabse bada 5/6 hai!",
+        "trick": "Cross multiply shortcut: 5/6 vs 11/14 → 5×14=70 > 6×11=66 → 5/6 bada hai!"
+      },
+      {
+        "id": "a-ns2-10",
+        "type": "mcq",
+        "topic": "Coprime Pair",
+        "question": "Which of the following pairs of numbers are coprime?",
+        "options": [
+          "(14, 21)",
+          "(15, 25)",
+          "(18, 35)",
+          "(12, 18)"
+        ],
+        "correctIndex": 2,
+        "solution": "HCF(18, 35) = 1 (18 = 2×3², 35 = 5×7). All others share a factor > 1.",
+        "hinglishSolution": "Coprime = HCF 1! 18 (2,3) aur 35 (5,7) mein kuch bhi common nahi → (18, 35)!",
+        "trick": "Common prime factor na ho to coprime!"
+      },
+      {
+        "id": "a-ns2-11",
+        "type": "mcq",
+        "topic": "Even Natural Sum",
+        "question": "What is the sum of the first 15 even natural numbers?",
+        "options": [
+          "210",
+          "225",
+          "240",
+          "255"
+        ],
+        "correctIndex": 2,
+        "solution": "Sum of first n even natural numbers = n(n+1) = 15 × 16 = 240.",
+        "hinglishSolution": "Formula: n(n+1) = 15 × 16 = 240!",
+        "trick": "Odd = n² | Even = n(n+1)!"
+      },
+      {
+        "id": "a-ns2-12",
+        "type": "mcq",
+        "topic": "Perfect Square Check",
+        "question": "What least number must be multiplied to 72 to make it a perfect square?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "correctIndex": 0,
+        "solution": "72 = 36 × 2 = 2³ × 3². Multiply by 2 to get 144 = 12².",
+        "hinglishSolution": "72 = 2×2×2×3×3. Ek 2 akela bacha hai → 2 se multiply karo → 144 (12²)!",
+        "trick": "Unpaired prime factors ko pair karo!"
+      },
+      {
+        "id": "a-ns2-13",
+        "type": "mcq",
+        "topic": "Divisibility by 8",
+        "question": "Which of the following numbers is divisible by 8?",
+        "options": [
+          "4,314",
+          "5,624",
+          "7,812",
+          "9,236"
+        ],
+        "correctIndex": 1,
+        "solution": "Check last 3 digits: 624 ÷ 8 = 78 (exact). All others leave non-zero remainders.",
+        "hinglishSolution": "Sirf last 3 digits check karo: 624 ÷ 8 = 78 ✓!",
+        "trick": "8 se check karne ke liye poora number mat divide karo!"
+      },
+      {
+        "id": "a-ns2-14",
+        "type": "mcq",
+        "topic": "Negative Exponent",
+        "question": "Evaluate: (1/2)^(−3) + (1/3)^(−2).",
+        "options": [
+          "15",
+          "17",
+          "19",
+          "21"
+        ],
+        "correctIndex": 1,
+        "solution": "2³ + 3² = 8 + 9 = 17.",
+        "hinglishSolution": "Negative power fraction ko palat deti hai: 2³ + 3² = 8 + 9 = 17!",
+        "trick": "(a/b)^(-n) = (b/a)^n."
+      },
+      {
+        "id": "a-ns2-15",
+        "type": "mcq",
+        "topic": "Squares Sum",
+        "question": "Find the sum of squares of the first 6 natural numbers (1²+2²+...+6²).",
+        "options": [
+          "77",
+          "84",
+          "91",
+          "105"
+        ],
+        "correctIndex": 2,
+        "solution": "n(n+1)(2n+1)/6 = 6×7×13/6 = 91.",
+        "hinglishSolution": "Formula: n(n+1)(2n+1)/6 = 7 × 13 = 91!",
+        "trick": "1+4+9+16+25+36 = 91."
+      }
+    ]
+  }
+}

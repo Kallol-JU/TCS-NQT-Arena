@@ -5,7 +5,7 @@
   "chapter": "Puzzles (Floors, Attributes & Order)",
   "chapterOrder": 7,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–4 Qs), TUF, PrepInsta.",
@@ -154,6 +154,102 @@
         "solution": "4 strikes have 3 intervals → 6 ÷ 3 = 2 sec per interval. 8 strikes have 7 intervals → 7 × 2 = 14 seconds.",
         "hinglishSolution": "TCS classic trap! 4 bajne mein 4 strikes hote hain par GAPS sirf (4−1) = 3 hote hain! 3 gaps = 6 sec → 1 gap = 2 sec. 8 bajne mein (8−1) = 7 gaps → 7 × 2 = 14 sec!",
         "trick": "Interval formula: Time = (n2 − 1) / (n1 − 1) × T1. (8−1)/(4−1) × 6 = 14 sec!"
+      },
+      {
+        "id": "r-pz2-10",
+        "type": "mcq",
+        "topic": "Floor Parity",
+        "question": "Four people P, Q, R, S live on floors 1–4. P is on an odd floor but not floor 1. Q is on the floor immediately below P. R is on floor 4. Who is on floor 1?",
+        "options": [
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "correctIndex": 3,
+        "solution": "Odd floor ≠ 1 → P = floor 3. Q below P → Q = floor 2. R = floor 4 → Floor 1 = S.",
+        "hinglishSolution": "P = 3 (odd, ≠1), Q = 2, R = 4 → bacha S = floor 1!",
+        "trick": "Eliminate floor 1 immediately."
+      },
+      {
+        "id": "r-pz2-11",
+        "type": "mcq",
+        "topic": "Weight Ranking",
+        "question": "Five bags W1..W5: W1 > W2 > W3; W4 is lighter than W3; W5 is heavier than W1. Which is the heaviest?",
+        "options": [
+          "W1",
+          "W2",
+          "W4",
+          "W5"
+        ],
+        "correctIndex": 3,
+        "solution": "W5 > W1 > W2 > W3 > W4 → heaviest is W5.",
+        "hinglishSolution": "W5 > W1 > W2 > W3 > W4 → sabse bhari W5!",
+        "trick": "Link chains cleanly."
+      },
+      {
+        "id": "r-pz2-12",
+        "type": "mcq",
+        "topic": "Month Order",
+        "question": "Three meetings M1, M2, M3 are in Jan, Feb, Mar. M2 is after M1. M3 is NOT in Mar. Which meeting is in Mar?",
+        "options": [
+          "M1",
+          "M2",
+          "M3",
+          "M1 or M2"
+        ],
+        "correctIndex": 1,
+        "solution": "M3 ≠ Mar and M2 > M1 → M3=Jan, M1=Feb, M2=Mar (only valid if M2 is last — wait M1=Jan, M3=Feb, M2=Mar also gives M2 in Mar!). Either way, M2 MUST be in Mar!",
+        "hinglishSolution": "M3 Mar mein nahi hai, aur M1 ke baad M2 hai (so M1 bhi Mar mein nahi!) → March = M2!",
+        "trick": "Negative elimination: M1≠Mar (before M2) and M3≠Mar → Mar MUST be M2!"
+      },
+      {
+        "id": "r-pz2-13",
+        "type": "mcq",
+        "topic": "City-Hobby Elimination",
+        "question": "Kiran, Lalit, Meera live in Delhi, Mumbai, Pune. Kiran is not in Delhi. Lalit is in Mumbai. Who is in Delhi?",
+        "options": [
+          "Kiran",
+          "Lalit",
+          "Meera",
+          "Cannot be determined"
+        ],
+        "correctIndex": 2,
+        "solution": "Lalit = Mumbai. Kiran ≠ Delhi → Kiran = Pune → Meera = Delhi.",
+        "hinglishSolution": "Lalit = Mumbai, Kiran ≠ Delhi → Kiran = Pune, Meera = Delhi!",
+        "trick": "Direct elimination."
+      },
+      {
+        "id": "r-pz2-14",
+        "type": "mcq",
+        "topic": "Score Comparison",
+        "question": "In a test, X scored more than Y, Z scored less than Y, and W scored more than X. Who scored the second highest?",
+        "options": [
+          "X",
+          "Y",
+          "Z",
+          "W"
+        ],
+        "correctIndex": 0,
+        "solution": "Order: W > X > Y > Z → second highest is X.",
+        "hinglishSolution": "Order: W > X > Y > Z → 2nd highest = X!",
+        "trick": "Always write highest to lowest."
+      },
+      {
+        "id": "r-pz2-15",
+        "type": "mcq",
+        "topic": "Floor Gap",
+        "question": "A, B, C, D live on floors 1–4. Two floors are between A and D. A is below D. B is on floor 2. Who is on floor 3?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "correctIndex": 2,
+        "solution": "Two floors between A & D → A=1, D=4. B=2 → C=3.",
+        "hinglishSolution": "2 ka gap matlab extreme ends: A=1, D=4. B=2 → Floor 3 = C!",
+        "trick": "'Two between' in 4 slots forces positions 1 & 4!"
       }
     ]
   }

@@ -1,0 +1,256 @@
+{
+  "id": "advanced-qr-seating-01",
+  "title": "Complex Seating & Matrix Puzzles — Mock 1",
+  "sectionKey": "advanced_qr",
+  "chapter": "Complex Seating & Matrix Puzzles",
+  "chapterOrder": 8,
+  "mockNumber": 1,
+  "durationSec": 1500,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT Advanced Reasoning PYQs (AutoCoder, Talent Battle), Tcs_prime_2027.pdf.",
+  "sections": {
+    "advanced_qr": [
+      {
+        "id": "aq-st-01",
+        "type": "mcq",
+        "topic": "6-Circle (AutoCoder PYQ)",
+        "question": "Six people A–F sit around a circle facing centre. Clockwise: A is immediately after B, C immediately after A, E is opposite B, D immediately after E. Who sits opposite C?",
+        "options": [
+          "A",
+          "B",
+          "D",
+          "F"
+        ],
+        "correctIndex": 3,
+        "solution": "Seats 1–6 CW: B(1), A(2), C(3), E(4), D(5), F(6). Opposite C(3) is 3+3=6 → F.",
+        "hinglishSolution": "Number 1–6 clockwise! B=1, A=2, C=3, E=4, D=5, F=6 → opp C = F!",
+        "trick": "Exact TCS PYQ — opposite differ by 3!"
+      },
+      {
+        "id": "aq-st-02",
+        "type": "mcq",
+        "topic": "8-Person Opposite",
+        "question": "Around an 8-person circle facing centre, A sits 3rd right of B. C sits opposite A. How many people sit strictly between B and C going the shorter way?",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0,
+        "solution": "B(1), A(4) [3rd right]. Opposite A(4) is C(8). Between B(1) and C(8) there are 0 people!",
+        "hinglishSolution": "B=1, A=4 (3rd right), C=8 (opp A) → B aur C adjacent hain (0 between)!",
+        "trick": "Always number 1–8!"
+      },
+      {
+        "id": "aq-st-03",
+        "type": "mcq",
+        "topic": "Square In/Out",
+        "question": "4 people sit at corners facing centre and 4 at mid-sides facing outward. If P sits at a mid-side facing outward, which direction is his LEFT?",
+        "options": [
+          "Anticlockwise",
+          "Clockwise",
+          "Towards centre",
+          "Diagonally across"
+        ],
+        "correctIndex": 0,
+        "solution": "Facing outward → Right is CW, Left is ACW.",
+        "hinglishSolution": "Outward face → Left = Anticlockwise!",
+        "trick": "In: L=CW | Out: L=ACW!"
+      },
+      {
+        "id": "aq-st-04",
+        "type": "mcq",
+        "topic": "5-Friend Linear (PYQ)",
+        "question": "Five friends P, Q, R, S, T stand left to right. P is 1st, T is 5th. Q, R, S fill 2–4 with Q immediately before R, and S NOT next to P. Who stands in the exact middle?",
+        "options": [
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "correctIndex": 1,
+        "solution": "S cannot be at 2 → order must be P, Q, R, S, T. Middle (3rd) = R.",
+        "hinglishSolution": "S position 2 pe nahi ho sakta → P, Q, R, S, T → middle = R!",
+        "trick": "Exact TCS Advanced Reasoning PYQ!"
+      },
+      {
+        "id": "aq-st-05",
+        "type": "mcq",
+        "topic": "Floor + Parity (6 Floors)",
+        "question": "Six friends A–F live on floors 1–6 (1=bottom). A=6, B=1, E=3, F=2. C is on a floor ABOVE D. Which floor does C live on?",
+        "options": [
+          "4",
+          "5",
+          "3",
+          "2"
+        ],
+        "correctIndex": 1,
+        "solution": "Remaining floors are 4 and 5. Since C > D, C = 5 and D = 4.",
+        "hinglishSolution": "Bache floors: 4 aur 5. C > D → C = 5, D = 4!",
+        "trick": "Strike out filled floors immediately!"
+      },
+      {
+        "id": "aq-st-06",
+        "type": "mcq",
+        "topic": "Parallel Rows (8)",
+        "question": "Row 1 (North): A, B, C, D. Row 2 (South): P, Q, R, S. If A sits at the left end of Row 1 and faces S, which end of Row 2 is S sitting at?",
+        "options": [
+          "S's own right end",
+          "S's own left end",
+          "Middle",
+          "Cannot determine"
+        ],
+        "correctIndex": 0,
+        "solution": "Facing South, the West/left side from viewer's angle is S's own RIGHT end.",
+        "hinglishSolution": "Viewer ke left pe S hai, par S South face kar raha hai → uska apna RIGHT end!",
+        "trick": "Flip your perspective for South-facing rows!"
+      },
+      {
+        "id": "aq-st-07",
+        "type": "mcq",
+        "topic": "Matrix Attribute Match",
+        "question": "Three engineers (X, Y, Z) use (Python, Java, C++) and live in (BLR, HYD, PUN). X uses Python and isn't in HYD. Y is in HYD and doesn't use Java. Who uses Java?",
+        "options": [
+          "X",
+          "Y",
+          "Z",
+          "Cannot determine"
+        ],
+        "correctIndex": 2,
+        "solution": "X = Python. Y ≠ Java (and Python taken) → Y = C++. So Z = Java.",
+        "hinglishSolution": "X=Python, Y≠Java → Y=C++ → bacha Z=Java!",
+        "trick": "Simple grid elimination!"
+      },
+      {
+        "id": "aq-st-08",
+        "type": "mcq",
+        "topic": "Day + Subject",
+        "question": "Mon–Fri: 5 subjects. Math is on Wed. Physics is before Chemistry. English is on Fri. History is on Mon. Which subject is on Tue?",
+        "options": [
+          "Physics",
+          "Chemistry",
+          "Math",
+          "History"
+        ],
+        "correctIndex": 0,
+        "solution": "Mon=Hist, Wed=Math, Fri=Eng. Remaining Tue & Thu → Physics < Chem → Tue=Physics, Thu=Chem.",
+        "hinglishSolution": "Slots: Mon(H), Tue(P), Wed(M), Thu(C), Fri(E) → Tue = Physics!",
+        "trick": "Fixed anchors first!"
+      },
+      {
+        "id": "aq-st-09",
+        "type": "mcq",
+        "topic": "Hexagon Table",
+        "question": "Six people sit at the 6 corners of a regular hexagon facing centre. Moving clockwise: A, B, C, D, E, F. Who is diagonally opposite B?",
+        "options": [
+          "D",
+          "E",
+          "F",
+          "C"
+        ],
+        "correctIndex": 1,
+        "solution": "Hexagon opposite = +3 steps: B(2) + 3 = 5 → E.",
+        "hinglishSolution": "Opposite = +3 → B + 3 = E!",
+        "trick": "Same as 6-person circle!"
+      },
+      {
+        "id": "aq-st-10",
+        "type": "mcq",
+        "topic": "Box Stack (7)",
+        "question": "7 boxes numbered 1 (bottom) to 7 (top). Exact middle box is:",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "(7+1)/2 = 4.",
+        "hinglishSolution": "Middle of 7 = 4th box!",
+        "trick": "(n+1)/2."
+      },
+      {
+        "id": "aq-st-11",
+        "type": "mcq",
+        "topic": "Circular Gap",
+        "question": "In a 7-person circle, how many distinct pairs of non-adjacent people exist?",
+        "options": [
+          "12",
+          "14",
+          "15",
+          "21"
+        ],
+        "correctIndex": 1,
+        "solution": "Total pairs = ⁷C₂ = 21. Adjacent pairs = 7. Non-adjacent = 21 − 7 = 14.",
+        "hinglishSolution": "Diagonals of heptagon: 7×4÷2 = 14!",
+        "trick": "n(n−3)/2!"
+      },
+      {
+        "id": "aq-st-12",
+        "type": "mcq",
+        "topic": "Dual Constraint",
+        "question": "P, Q, R, S sit in a row facing North. P & S are NOT adjacent. Q is at the left end. R is at the right end. Wait—then P & S MUST be adjacent in positions 2 & 3! So this condition is:",
+        "options": [
+          "Unique solution",
+          "Impossible / Contradictory",
+          "2 solutions",
+          "4 solutions"
+        ],
+        "correctIndex": 1,
+        "solution": "With ends filled by Q & R, only 2 adjacent middle slots remain for P & S → contradiction.",
+        "hinglishSolution": "Beech ki 2 seats adjacent hain, so P aur S alag nahi baith sakte → Contradictory!",
+        "trick": "Spot impossible constraints fast!"
+      },
+      {
+        "id": "aq-st-13",
+        "type": "mcq",
+        "topic": "Queue Front/Back",
+        "question": "In a queue of 30 people, X is 12th from front and Y is 10th from back. How many people stand strictly between X and Y?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 2,
+        "solution": "Since 12 + 10 = 22 < 30 (no overlap), between = 30 − 22 = 8.",
+        "hinglishSolution": "Overlap nahi hai (12+10<30) → 30 − 22 = 8!",
+        "trick": "No overlap: Total − (L + R)!"
+      },
+      {
+        "id": "aq-st-14",
+        "type": "mcq",
+        "topic": "Overlap Queue",
+        "question": "In a queue of 20 people, X is 14th from front and Y is 12th from back. How many people stand strictly between X and Y?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "solution": "Overlap (14+12=26 > 20). Between = (L + R) − Total − 2 = 26 − 20 − 2 = 4.",
+        "hinglishSolution": "Overlap formula: (L+R) − Total − 2 = 26 − 20 − 2 = 4!",
+        "trick": "Never forget the −2 for X and Y themselves!"
+      },
+      {
+        "id": "aq-st-15",
+        "type": "mcq",
+        "topic": "Blood + Seating",
+        "question": "A couple (husband H, wife W) sit opposite each other in a 4-person circle. Their son S sits to H's immediate right. Where does their daughter D sit?",
+        "options": [
+          "Opposite S",
+          "Immediate right of W",
+          "Immediate left of W",
+          "Opposite H"
+        ],
+        "correctIndex": 0,
+        "solution": "H & W opposite → remaining two seats are S & D, so D sits opposite S.",
+        "hinglishSolution": "Couple opposite → bache 2 seats (S aur D) bhi opposite honge!",
+        "trick": "4-seat circle has only 2 opposite pairs!"
+      }
+    ]
+  }
+}

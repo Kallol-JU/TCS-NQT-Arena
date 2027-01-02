@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-rp-01",
+  "title": "Ratio & Proportion — Mock 1",
+  "sectionKey": "aptitude",
+  "chapter": "Ratio & Proportion",
+  "chapterOrder": 6,
+  "mockNumber": 1,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "IndiaBIX Ratio & Proportion (Primary), Syllabus Module 6 (2–3 Qs), Tcs_prime_2027.pdf (pp. 41–46).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-rp1-01",
+        "type": "mcq",
+        "topic": "Salary Increment (IndiaBIX)",
+        "question": "The salaries of A, B, and C are in the ratio 2 : 3 : 5. If increments of 15%, 10%, and 20% are allowed respectively, what will be the new ratio?",
+        "options": [
+          "3 : 3 : 10",
+          "10 : 11 : 20",
+          "23 : 33 : 60",
+          "23 : 33 : 55"
+        ],
+        "correctIndex": 2,
+        "solution": "Take 200, 300, 500. New = 230, 330, 600 → divide by 10 → 23 : 33 : 60.",
+        "hinglishSolution": "200, 300, 500 maano! Increments add karo: 230, 330, 600 → 10 kaat do → 23 : 33 : 60!",
+        "trick": "IndiaBIX classic! Ratio ko 100 se multiply karke % calculate karo!"
+      },
+      {
+        "id": "a-rp1-02",
+        "type": "mcq",
+        "topic": "Ratio from % (IndiaBIX)",
+        "question": "If 40% of a number is equal to two-third of another number, what is the ratio of the first number to the second number?",
+        "options": [
+          "2 : 5",
+          "3 : 7",
+          "5 : 3",
+          "7 : 3"
+        ],
+        "correctIndex": 2,
+        "solution": "2/5 A = 2/3 B → A/B = 5/3 → 5 : 3.",
+        "hinglishSolution": "40% = 2/5. So (2/5)A = (2/3)B → 2 kaat do → A/B = 5/3 (5 : 3)!",
+        "trick": "Percentage ko fraction mein badlo, cross-multiply 1 sec mein!"
+      },
+      {
+        "id": "a-rp1-03",
+        "type": "mcq",
+        "topic": "Fourth Proportional (IndiaBIX)",
+        "question": "Find the fourth proportional to 5, 8, and 15.",
+        "options": [
+          "18",
+          "19",
+          "20",
+          "24"
+        ],
+        "correctIndex": 3,
+        "solution": "5 : 8 :: 15 : x → x = (8 × 15) / 5 = 24.",
+        "hinglishSolution": "5/8 = 15/x → 5 se 15 (×3) → 8 × 3 = 24!",
+        "trick": "4th proportional = (b × c) / a!"
+      },
+      {
+        "id": "a-rp1-04",
+        "type": "mcq",
+        "topic": "Ratio Shift (IndiaBIX)",
+        "question": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the new numbers are in the ratio 12 : 23. The smaller number is:",
+        "options": [
+          "27",
+          "33",
+          "49",
+          "55"
+        ],
+        "correctIndex": 1,
+        "solution": "(3x − 9)/(5x − 9) = 12/23 → 69x − 207 = 60x − 108 → 9x = 99 → x = 11. Smaller = 3×11 = 33.",
+        "hinglishSolution": "Cross-multiply karo: 23(3x−9) = 12(5x−9) → 9x = 99 → x = 11. Smaller = 3×11 = 33!",
+        "trick": "Difference check: 3:5 (gap 2) vs 12:23 (gap 11) → scale 1st by 11 = 33:55, gap 33−12=21... equation zyada clean hai yahan!"
+      },
+      {
+        "id": "a-rp1-05",
+        "type": "mcq",
+        "topic": "Coins Problem (IndiaBIX)",
+        "question": "In a bag, there are coins of 25p, 10p, and 5p in the ratio of 1 : 2 : 3. If there is Rs. 30 in all, how many 5p coins are there?",
+        "options": [
+          "50",
+          "100",
+          "150",
+          "200"
+        ],
+        "correctIndex": 2,
+        "solution": "Total value = 25(1x) + 10(2x) + 5(3x) = 60x paise = 3000 paise → x = 50. Number of 5p coins = 3×50 = 150.",
+        "hinglishSolution": "Rs. 30 = 3000 paise. Value = 25(1) + 10(2) + 5(3) = 60x paise = 3000 → x = 50. 5p coins = 3 × 50 = 150!",
+        "trick": "IndiaBIX SUPER favorite! Sabko paise mein convert karo."
+      },
+      {
+        "id": "a-rp1-06",
+        "type": "mcq",
+        "topic": "Mean Proportional",
+        "question": "Find the mean proportional between 9 and 25.",
+        "options": [
+          "12",
+          "15",
+          "17",
+          "20"
+        ],
+        "correctIndex": 1,
+        "solution": "Mean proportional = √(9 × 25) = 3 × 5 = 15.",
+        "hinglishSolution": "Formula: √(a × b) = √(9 × 25) = 3 × 5 = 15!",
+        "trick": "Mean = √(ab) | Third = b²/a | Fourth = bc/a!"
+      },
+      {
+        "id": "a-rp1-07",
+        "type": "mcq",
+        "topic": "Third Proportional",
+        "question": "Find the third proportional to 4 and 12.",
+        "options": [
+          "24",
+          "30",
+          "36",
+          "48"
+        ],
+        "correctIndex": 2,
+        "solution": "Third proportional = 12² / 4 = 144 / 4 = 36.",
+        "hinglishSolution": "4 : 12 :: 12 : x → ×3 ho raha hai → 12 × 3 = 36!",
+        "trick": "Third proportional = b² / a."
+      },
+      {
+        "id": "a-rp1-08",
+        "type": "mcq",
+        "topic": "Combining Ratios",
+        "question": "If A : B = 2 : 3 and B : C = 4 : 5, then find A : B : C.",
+        "options": [
+          "2 : 3 : 5",
+          "8 : 12 : 15",
+          "4 : 6 : 15",
+          "6 : 12 : 15"
+        ],
+        "correctIndex": 1,
+        "solution": "Make B common (LCM of 3, 4 = 12): A:B = 8:12, B:C = 12:15 → 8 : 12 : 15.",
+        "hinglishSolution": "Plot method: 2×4 : 3×4 : 3×5 = 8 : 12 : 15!",
+        "trick": "Reverse 'N' multiply: A:B = a:b, B:C = c:d → ac : bc : bd!"
+      },
+      {
+        "id": "a-rp1-09",
+        "type": "mcq",
+        "topic": "Dividing Amount",
+        "question": "If Rs. 600 is divided among A, B, and C in the ratio 2 : 3 : 5, what is the largest share?",
+        "options": [
+          "Rs. 180",
+          "Rs. 240",
+          "Rs. 300",
+          "Rs. 360"
+        ],
+        "correctIndex": 2,
+        "solution": "Total parts = 10. Largest (5 parts) = (5/10) × 600 = Rs. 300.",
+        "hinglishSolution": "Total = 2+3+5 = 10 parts = 600 → 1 part = 60 → Largest (5 parts) = Rs. 300!",
+        "trick": "5/10 = 1/2 → seedha 600 ka aadha = 300!"
+      },
+      {
+        "id": "a-rp1-10",
+        "type": "mcq",
+        "topic": "Inverse Ratio",
+        "question": "If 3A = 4B = 5C, find A : B : C.",
+        "options": [
+          "3 : 4 : 5",
+          "20 : 15 : 12",
+          "15 : 20 : 12",
+          "12 : 15 : 20"
+        ],
+        "correctIndex": 1,
+        "solution": "LCM(3,4,5)=60 → A:B:C = 60/3 : 60/4 : 60/5 = 20 : 15 : 12.",
+        "hinglishSolution": "Hide & multiply: A=4×5=20, B=3×5=15, C=3×4=12!",
+        "trick": "Hide-one trick!"
+      },
+      {
+        "id": "a-rp1-11",
+        "type": "mcq",
+        "topic": "Sum to Ratio",
+        "question": "Two numbers are in the ratio 4 : 7 and their difference is 21. Find the larger number.",
+        "options": [
+          "28",
+          "42",
+          "49",
+          "56"
+        ],
+        "correctIndex": 2,
+        "solution": "3 units = 21 → 1 unit = 7 → Larger = 7×7 = 49.",
+        "hinglishSolution": "Diff = 3 parts = 21 → 1 part = 7 → 7×7 = 49!",
+        "trick": "Mental math!"
+      },
+      {
+        "id": "a-rp1-12",
+        "type": "mcq",
+        "topic": "Sub-duplicate Ratio",
+        "question": "What is the sub-duplicate ratio of 16 : 25?",
+        "options": [
+          "2 : 5",
+          "4 : 5",
+          "8 : 12.5",
+          "256 : 625"
+        ],
+        "correctIndex": 1,
+        "solution": "√16 : √25 = 4 : 5.",
+        "hinglishSolution": "Sub-duplicate = square root! 4 : 5.",
+        "trick": "Square root of both terms."
+      },
+      {
+        "id": "a-rp1-13",
+        "type": "mcq",
+        "topic": "Triplicate Ratio",
+        "question": "What is the triplicate ratio of 2 : 3?",
+        "options": [
+          "4 : 9",
+          "6 : 9",
+          "8 : 27",
+          "2 : 9"
+        ],
+        "correctIndex": 2,
+        "solution": "2³ : 3³ = 8 : 27.",
+        "hinglishSolution": "Triplicate = cube! 8 : 27.",
+        "trick": "a³ : b³."
+      },
+      {
+        "id": "a-rp1-14",
+        "type": "mcq",
+        "topic": "Mean Prop 4 & 16",
+        "question": "Find the mean proportional between 4 and 16.",
+        "options": [
+          "6",
+          "8",
+          "10",
+          "12"
+        ],
+        "correctIndex": 1,
+        "solution": "√(4×16) = √64 = 8.",
+        "hinglishSolution": "√64 = 8!",
+        "trick": "√ab."
+      },
+      {
+        "id": "a-rp1-15",
+        "type": "mcq",
+        "topic": "Proportions Check",
+        "question": "If 4 : x :: x : 9 (x > 0), find x.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "correctIndex": 1,
+        "solution": "x² = 36 → x = 6.",
+        "hinglishSolution": "x² = 4×9 = 36 → x = 6!",
+        "trick": "Product of means = product of extremes."
+      }
+    ]
+  }
+}

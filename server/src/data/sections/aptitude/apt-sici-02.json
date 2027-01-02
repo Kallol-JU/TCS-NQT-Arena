@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-sici-02",
+  "title": "Simple & Compound Interest + Installments — Mock 2",
+  "sectionKey": "aptitude",
+  "chapter": "Simple & Compound Interest + Installments",
+  "chapterOrder": 3,
+  "mockNumber": 2,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT PYQs (Installments), IndiaBIX, Syllabus Module 3 (Circled High Priority).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-si2-01",
+        "type": "mcq",
+        "topic": "SI Equal Installment",
+        "question": "What annual installment will discharge a debt of Rs. 848 due in 4 years at 4% per annum simple interest?",
+        "options": [
+          "Rs. 190",
+          "Rs. 200",
+          "Rs. 210",
+          "Rs. 212"
+        ],
+        "correctIndex": 1,
+        "solution": "Let installment = x. Total paid = x + x(1 + 4/100) + x(1 + 8/100) + x(1 + 12/100) = 4.24x = 848 → x = Rs. 200.",
+        "hinglishSolution": "4 equal installments ko 100 maano: Year 4 = 100, Year 3 = 104, Year 2 = 108, Year 1 = 112. Total = 424. 424 units = Rs. 848 → 1 unit = 2 → Installment (100 units) = Rs. 200!",
+        "trick": "SI Installment super trick: 100, 100+R, 100+2R... jodo aur Debt ke equal rakho!"
+      },
+      {
+        "id": "a-si2-02",
+        "type": "mcq",
+        "topic": "CI Equal Installment",
+        "question": "A sum of Rs. 2,100 is borrowed at 10% p.a. compound interest, to be paid back in 2 equal annual installments. What is the value of each installment?",
+        "options": [
+          "Rs. 1,100",
+          "Rs. 1,200",
+          "Rs. 1,210",
+          "Rs. 1,250"
+        ],
+        "correctIndex": 2,
+        "solution": "P = x/(1.1) + x/(1.1)² = x(10/11 + 100/121) = x(210/121) = 2100 → x = Rs. 1,210.",
+        "hinglishSolution": "10% = 1/10 → ratio 10 : 11. Do saal ke liye square: 100 : 121. Pehli row ×11 → 110 : 121. Total Principal = 110 + 100 = 210 units = Rs. 2100 → 1 unit = 10 → Installment (121) = Rs. 1,210!",
+        "trick": "CI Installment Ratio Trick: Year 1 (10:11)×11, Year 2 (100:121). Har TCS exam mein aata hai!"
+      },
+      {
+        "id": "a-si2-03",
+        "type": "mcq",
+        "topic": "CI Equal Installment",
+        "question": "A sum of Rs. 2,550 is borrowed at 4% p.a. compound interest and repaid in 2 equal annual installments. Find each installment.",
+        "options": [
+          "Rs. 1,300",
+          "Rs. 1,326",
+          "Rs. 1,352",
+          "Rs. 1,380"
+        ],
+        "correctIndex": 2,
+        "solution": "4% = 1/25 → ratio 25:26. Year 1 scaled: 650:676. Year 2: 625:676. Total P = 1275 units = 2550 → 1 unit = 2 → Installment = 676×2 = Rs. 1,352.",
+        "hinglishSolution": "4% = 1/25 → 25:26. Second year = 625:676. First year ×26 = 650:676. Total = 1275 units = 2550 → 1 unit = 2 → Installment = 676×2 = Rs. 1,352!",
+        "trick": "Installment = 26² × multiplier. Always check options divisible by (1 + R/100)² numerator!"
+      },
+      {
+        "id": "a-si2-04",
+        "type": "mcq",
+        "topic": "CI Period (IndiaBIX)",
+        "question": "The compound interest on Rs. 30,000 at 7% per annum is Rs. 4,347. The period (in years) is:",
+        "options": [
+          "2 years",
+          "2.5 years",
+          "3 years",
+          "4 years"
+        ],
+        "correctIndex": 0,
+        "solution": "Amount = 30,000 + 4,347 = 34,347. 34,347 / 30,000 = 11,449 / 10,000 = (107/100)². Hence T = 2 years.",
+        "hinglishSolution": "Amount = 34,347. Check 7% of 30,000 = 2,100. 2 saal = 2100 + 2100 + 147 (= 7% of 2100) = 4,347! Answer: 2 years.",
+        "trick": "Direct check: 2100×2 = 4200, jo 4347 ke bahut kareeb hai → seedha T = 2!"
+      },
+      {
+        "id": "a-si2-05",
+        "type": "mcq",
+        "topic": "SI Equal Installment",
+        "question": "What annual payment will discharge a debt of Rs. 6,450 due in 4 years at 5% per annum simple interest?",
+        "options": [
+          "Rs. 1,400",
+          "Rs. 1,500",
+          "Rs. 1,550",
+          "Rs. 1,600"
+        ],
+        "correctIndex": 1,
+        "solution": "100 + 105 + 110 + 115 = 430 units = Rs. 6,450 → 1 unit = 15 → Installment = 100×15 = Rs. 1,500.",
+        "hinglishSolution": "100, 105, 110, 115 ka sum = 430. 430 units = 6450 → 1 unit = 15 → Installment = Rs. 1,500!",
+        "trick": "Aasan shortcut: 6450 ÷ 4.3 = 1500!"
+      },
+      {
+        "id": "a-si2-06",
+        "type": "mcq",
+        "topic": "CI Equal Installment (3 Yrs)",
+        "question": "A loan of Rs. 3,310 is to be paid back in 3 equal annual installments at 10% p.a. compound interest. Find each installment.",
+        "options": [
+          "Rs. 1,210",
+          "Rs. 1,300",
+          "Rs. 1,331",
+          "Rs. 1,441"
+        ],
+        "correctIndex": 2,
+        "solution": "10% = 1/10 → Installment = 11³ = 1331 units. Present values: 1000 + 1100 + 1210 = 3310 units = Rs. 3,310 → Each installment = Rs. 1,331.",
+        "hinglishSolution": "10% CI 3 yrs ke liye: 1000 + 1100 + 1210 = 3310 units. Ye seedha Rs. 3,310 ke barabar hai → Installment = 11³ = Rs. 1,331!",
+        "trick": "10% CI Installment (3 yrs) hamesha 1331 ka multiple hoga — 2 sec mein option pakdo!"
+      },
+      {
+        "id": "a-si2-07",
+        "type": "mcq",
+        "topic": "SI Doubling",
+        "question": "At what rate percent per annum will a sum of money double itself in 8 years at simple interest?",
+        "options": [
+          "10%",
+          "12%",
+          "12.5%",
+          "15%"
+        ],
+        "correctIndex": 2,
+        "solution": "Doubling means SI = P = 100% of P. Rate = 100 / 8 = 12.5% p.a.",
+        "hinglishSolution": "Double matlab 100% interest. 8 saal mein 100% → 1 saal mein 100 ÷ 8 = 12.5%!",
+        "trick": "SI n-times formula: R × T = (n − 1) × 100."
+      },
+      {
+        "id": "a-si2-08",
+        "type": "mcq",
+        "topic": "CI Multiplying Rule",
+        "question": "A sum of money placed at compound interest doubles itself in 5 years. In how many years will it amount to 8 times itself?",
+        "options": [
+          "10 years",
+          "12 years",
+          "15 years",
+          "20 years"
+        ],
+        "correctIndex": 2,
+        "solution": "8 = 2³. So it takes 3 doubling periods = 3 × 5 = 15 years.",
+        "hinglishSolution": "5 saal mein 2 guna → 10 saal mein 4 guna → 15 saal mein 8 guna!",
+        "trick": "CI mein Time add hota hai jab Amount multiply hota hai: 2^k → k × T."
+      },
+      {
+        "id": "a-si2-09",
+        "type": "mcq",
+        "topic": "CI − SI for 3 Years",
+        "question": "The difference between CI and SI on a sum at 10% p.a. for 3 years is Rs. 93. Find the sum.",
+        "options": [
+          "Rs. 2,500",
+          "Rs. 3,000",
+          "Rs. 3,500",
+          "Rs. 4,000"
+        ],
+        "correctIndex": 1,
+        "solution": "For 3 yrs at 10%: CI = 33.1%, SI = 30%. Diff = 3.1% = 93 → 1% = 30 → P = Rs. 3,000.",
+        "hinglishSolution": "10% pe 3 saal: CI = 33.1%, SI = 30%. Diff = 3.1% = 93 → 1% = 30 → 100% = Rs. 3,000!",
+        "trick": "3-year diff formula: P(R/100)²(3 + R/100). 10% pe seedha 3.1% yaad rakho!"
+      },
+      {
+        "id": "a-si2-10",
+        "type": "mcq",
+        "topic": "CI Rate from Ratio",
+        "question": "A sum at CI becomes Rs. 2,420 in 2 years and Rs. 2,662 in 3 years. Find the rate.",
+        "options": [
+          "8%",
+          "9%",
+          "10%",
+          "12%"
+        ],
+        "correctIndex": 2,
+        "solution": "(2662−2420)/2420 × 100 = 242/2420 × 100 = 10%.",
+        "hinglishSolution": "Diff = 242. 242 ÷ 2420 = 10%!",
+        "trick": "A₃ − A₂ = R% of A₂!"
+      },
+      {
+        "id": "a-si2-11",
+        "type": "mcq",
+        "topic": "SI Tripling Time",
+        "question": "A sum doubles in 6 years at SI. In how many years will it triple?",
+        "options": [
+          "10 yrs",
+          "12 yrs",
+          "15 yrs",
+          "18 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "+1P takes 6 yrs → +2P takes 12 yrs.",
+        "hinglishSolution": "Double = +1P (6 yr). Triple = +2P (12 yr)!",
+        "trick": "T₂ = T₁ × (n₂−1)/(n₁−1)."
+      },
+      {
+        "id": "a-si2-12",
+        "type": "mcq",
+        "topic": "CI Tripling Rule",
+        "question": "A sum triples in 4 years at CI. In how many years will it become 27 times?",
+        "options": [
+          "8 yrs",
+          "12 yrs",
+          "16 yrs",
+          "36 yrs"
+        ],
+        "correctIndex": 1,
+        "solution": "27 = 3³ → 3 × 4 = 12 years.",
+        "hinglishSolution": "4 yr → 3×, 8 yr → 9×, 12 yr → 27×!",
+        "trick": "Power k × time T!"
+      },
+      {
+        "id": "a-si2-13",
+        "type": "mcq",
+        "topic": "SI Equal Parts",
+        "question": "Rs. 2,600 is divided into 2 parts such that SI on 1st at 10% for 5 yrs equals SI on 2nd at 9% for 6 yrs. Ratio of 1st : 2nd?",
+        "options": [
+          "25 : 27",
+          "27 : 25",
+          "10 : 9",
+          "5 : 6"
+        ],
+        "correctIndex": 1,
+        "solution": "50% of A = 54% of B → A/B = 54/50 = 27 : 25.",
+        "hinglishSolution": "50A = 54B → A:B = 27:25!",
+        "trick": "Equal SI → P₁ : P₂ = R₂T₂ : R₁T₁!"
+      },
+      {
+        "id": "a-si2-14",
+        "type": "mcq",
+        "topic": "CI Principal Find",
+        "question": "At what principal will 10% CI yield Rs. 630 in 2 years?",
+        "options": [
+          "Rs. 2,500",
+          "Rs. 3,000",
+          "Rs. 3,200",
+          "Rs. 3,500"
+        ],
+        "correctIndex": 1,
+        "solution": "21% = 630 → 1% = 30 → P = Rs. 3,000.",
+        "hinglishSolution": "2 yr 10% CI = 21%! 21% = 630 → 100% = Rs. 3,000!",
+        "trick": "21×3 = 63!"
+      },
+      {
+        "id": "a-si2-15",
+        "type": "mcq",
+        "topic": "CI 2-Yr Diff at 5%",
+        "question": "The difference between CI and SI for 2 years at 5% p.a. is Rs. 25. Find the principal.",
+        "options": [
+          "Rs. 8,000",
+          "Rs. 10,000",
+          "Rs. 12,000",
+          "Rs. 15,000"
+        ],
+        "correctIndex": 1,
+        "solution": "Diff = P × (5/100)² = P/400 = 25 → P = Rs. 10,000.",
+        "hinglishSolution": "5% = 1/20, square = 1/400. P = 25 × 400 = Rs. 10,000!",
+        "trick": "P = Diff × (100/R)²!"
+      }
+    ]
+  }
+}

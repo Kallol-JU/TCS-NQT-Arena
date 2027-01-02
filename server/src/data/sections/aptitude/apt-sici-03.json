@@ -1,0 +1,256 @@
+{
+  "id": "aptitude-sici-03",
+  "title": "Simple & Compound Interest + Installments — Mock 3",
+  "sectionKey": "aptitude",
+  "chapter": "Simple & Compound Interest + Installments",
+  "chapterOrder": 3,
+  "mockNumber": 3,
+  "durationSec": 1200,
+  "perItemTimed": false,
+  "calculatorEnabled": true,
+  "sourceNotes": "TCS NQT PYQs, IndiaBIX, Tcs_prime_2027.pdf (pp. 35–40).",
+  "sections": {
+    "aptitude": [
+      {
+        "id": "a-si3-01",
+        "type": "mcq",
+        "topic": "CI Rate from Consecutive Years",
+        "question": "A sum of money at compound interest amounts to Rs. 1,210 in 2 years and Rs. 1,331 in 3 years. Find the rate of interest per annum.",
+        "options": [
+          "8%",
+          "9%",
+          "10%",
+          "12%"
+        ],
+        "correctIndex": 2,
+        "solution": "Interest in 3rd year = 1331 − 1210 = 121. Rate = (121 / 1210) × 100 = 10%.",
+        "hinglishSolution": "Consecutive saalon ke amount ka difference hi 3rd saal ka interest hai! 1331 − 1210 = 121. Rate = (121 ÷ 1210) × 100 = 10%!",
+        "trick": "CI consecutive years shortcut: R = [(A_{n+1} − A_n) / A_n] × 100!"
+      },
+      {
+        "id": "a-si3-02",
+        "type": "mcq",
+        "topic": "CI 2nd Year Only",
+        "question": "Find the compound interest for the SECOND year alone on Rs. 8,000 at 10% per annum compounded annually.",
+        "options": [
+          "Rs. 800",
+          "Rs. 840",
+          "Rs. 880",
+          "Rs. 1,680"
+        ],
+        "correctIndex": 2,
+        "solution": "1st year interest = 10% of 8,000 = 800. 2nd year interest = 800 + 10% of 800 = Rs. 880.",
+        "hinglishSolution": "Sirf 2nd year ka interest poocha hai (total nahi)! 1st yr = 800, 2nd yr = 800 + 80 = Rs. 880!",
+        "trick": "Dhyan se padho: 'for the 2nd year' ≠ 'for 2 years'."
+      },
+      {
+        "id": "a-si3-03",
+        "type": "mcq",
+        "topic": "Effective Annual Rate",
+        "question": "What is the effective annual rate of interest corresponding to a nominal rate of 10% per annum payable half-yearly?",
+        "options": [
+          "10%",
+          "10.25%",
+          "10.5%",
+          "11%"
+        ],
+        "correctIndex": 1,
+        "solution": "Half-yearly rate = 5%. Effective rate = 5 + 5 + (5×5)/100 = 10.25%.",
+        "hinglishSolution": "Half-yearly rate = 5%. Successive formula: 5 + 5 + 25/100 = 10.25%!",
+        "trick": "Effective rate = 2r + r²/100% (r = half-yearly rate)."
+      },
+      {
+        "id": "a-si3-04",
+        "type": "mcq",
+        "topic": "Quarterly Compounding",
+        "question": "Find the compound interest on Rs. 16,000 at 20% per annum for 9 months, compounded quarterly.",
+        "options": [
+          "Rs. 2,400",
+          "Rs. 2,520",
+          "Rs. 2,522",
+          "Rs. 2,600"
+        ],
+        "correctIndex": 2,
+        "solution": "Quarterly rate = 20/4 = 5%. 9 months = 3 quarters. A = 16000 × (1.05)³ = 16000 × 9261/8000 = 18,522. CI = 2,522.",
+        "hinglishSolution": "Quarterly → Rate ÷ 4 = 5%, Time = 3 quarters. 16000 × (21/20)³ = 2 × 9261 = 18,522. CI = 18,522 − 16,000 = Rs. 2,522!",
+        "trick": "21³ = 9261 aur 20³ = 8000 — TCS NQT mein 5% quarterly bahut repeat hota hai!"
+      },
+      {
+        "id": "a-si3-05",
+        "type": "mcq",
+        "topic": "SI Installment Practice",
+        "question": "What annual installment will discharge a debt of Rs. 1,720 due in 4 years at 5% p.a. simple interest?",
+        "options": [
+          "Rs. 380",
+          "Rs. 400",
+          "Rs. 420",
+          "Rs. 430"
+        ],
+        "correctIndex": 1,
+        "solution": "100 + 105 + 110 + 115 = 430 units = 1720 → 1 unit = 4 → Installment = Rs. 400.",
+        "hinglishSolution": "Sum of 4 units = 100+105+110+115 = 430. 1720 ÷ 430 = 4 → Installment = 4×100 = Rs. 400!",
+        "trick": "43 × 4 = 172! Mental math!"
+      },
+      {
+        "id": "a-si3-06",
+        "type": "mcq",
+        "topic": "SI Ratio Time",
+        "question": "A sum of money triples itself in 12 years at simple interest. In how many years will it become 5 times itself at the same rate?",
+        "options": [
+          "16 years",
+          "20 years",
+          "24 years",
+          "30 years"
+        ],
+        "correctIndex": 2,
+        "solution": "Triples → +2P in 12 yrs → +1P every 6 yrs. To become 5 times → +4P = 4 × 6 = 24 years.",
+        "hinglishSolution": "Triple matlab +2P hua 12 saal mein (yaani +1P har 6 saal mein). 5 times matlab +4P chahiye → 4 × 6 = 24 saal!",
+        "trick": "SI formula: T₂/T₁ = (n₂ − 1) / (n₁ − 1) = 4/2 = 2 → T₂ = 24!"
+      },
+      {
+        "id": "a-si3-07",
+        "type": "mcq",
+        "topic": "CI 2-Year Net %",
+        "question": "What is the compound interest on Rs. 10,000 at 8% p.a. compounded annually for 2 years?",
+        "options": [
+          "Rs. 1,600",
+          "Rs. 1,648",
+          "Rs. 1,664",
+          "Rs. 1,680"
+        ],
+        "correctIndex": 2,
+        "solution": "Effective % = 8 + 8 + 64/100 = 16.64%. CI = 10,000 × 16.64% = Rs. 1,664.",
+        "hinglishSolution": "8% ke liye 2 saal ka CI% = 8+8+0.64 = 16.64%. 10,000 ka 16.64% = Rs. 1,664!",
+        "trick": "2-year CI% = 2R + R²/100."
+      },
+      {
+        "id": "a-si3-08",
+        "type": "mcq",
+        "topic": "Basic SI",
+        "question": "Find the principal that yields a simple interest of Rs. 1,440 in 4 years at 12% p.a.",
+        "options": [
+          "Rs. 2,500",
+          "Rs. 3,000",
+          "Rs. 3,200",
+          "Rs. 3,600"
+        ],
+        "correctIndex": 1,
+        "solution": "Total SI % = 4 × 12 = 48%. 48% = 1,440 → 1% = 30 → 100% = Rs. 3,000.",
+        "hinglishSolution": "4 × 12 = 48%. 48% = 1440 → 1% = 30 → Principal = Rs. 3,000!",
+        "trick": "48 × 3 = 144 — bina formula ke solve!"
+      },
+      {
+        "id": "a-si3-09",
+        "type": "mcq",
+        "topic": "SI Half-Year Rate",
+        "question": "What is the compound interest on Rs. 10,000 for 1 year at 8% p.a. compounded half-yearly?",
+        "options": [
+          "Rs. 800",
+          "Rs. 816",
+          "Rs. 832",
+          "Rs. 840"
+        ],
+        "correctIndex": 1,
+        "solution": "Half-yearly rate = 4%, 2 periods. Effective % = 4 + 4 + 0.16 = 8.16%. CI = Rs. 816.",
+        "hinglishSolution": "Half-yearly rate = 4% (2 baar). Net % = 8.16% → Rs. 816!",
+        "trick": "Extra interest over yearly (800) = 4% of 400 = Rs. 16!"
+      },
+      {
+        "id": "a-si3-10",
+        "type": "mcq",
+        "topic": "SI Fraction Principal",
+        "question": "Simple interest on a sum is 1/9 of the principal and the number of years equals the rate %. Find the rate.",
+        "options": [
+          "3%",
+          "3 1/3%",
+          "4%",
+          "4 1/2%"
+        ],
+        "correctIndex": 1,
+        "solution": "R² = (1/9)×100 = 100/9 → R = 10/3 = 3 1/3%.",
+        "hinglishSolution": "R = √(100/9) = 10/3 = 3 1/3%!",
+        "trick": "When R = T, R = √((SI/P)×100)!"
+      },
+      {
+        "id": "a-si3-11",
+        "type": "mcq",
+        "topic": "CI at 20% 2 Yrs",
+        "question": "Find the compound interest on Rs. 5,000 at 20% p.a. for 2 years.",
+        "options": [
+          "Rs. 2,000",
+          "Rs. 2,100",
+          "Rs. 2,200",
+          "Rs. 2,400"
+        ],
+        "correctIndex": 2,
+        "solution": "Net % = 20+20+4 = 44%. 44% of 5,000 = Rs. 2,200.",
+        "hinglishSolution": "20% 2 yr CI = 44%. 5000 × 0.44 = Rs. 2,200!",
+        "trick": "Half of 4400 = 2200!"
+      },
+      {
+        "id": "a-si3-12",
+        "type": "mcq",
+        "topic": "SI Rate Doubling",
+        "question": "If a sum doubles in 10 years at SI, what is the rate % p.a.?",
+        "options": [
+          "8%",
+          "10%",
+          "12%",
+          "12.5%"
+        ],
+        "correctIndex": 1,
+        "solution": "R = 100/10 = 10%.",
+        "hinglishSolution": "100 ÷ 10 = 10%!",
+        "trick": "R = 100 / T for doubling at SI."
+      },
+      {
+        "id": "a-si3-13",
+        "type": "mcq",
+        "topic": "CI Amount",
+        "question": "What will Rs. 8,000 amount to in 3 years at 5% p.a. compound interest?",
+        "options": [
+          "Rs. 9,200",
+          "Rs. 9,261",
+          "Rs. 9,300",
+          "Rs. 9,400"
+        ],
+        "correctIndex": 1,
+        "solution": "8000 × (21/20)³ = 21³ = Rs. 9,261.",
+        "hinglishSolution": "20³ = 8000 → 21³ = Rs. 9,261!",
+        "trick": "21³ = 9261 rat lo!"
+      },
+      {
+        "id": "a-si3-14",
+        "type": "mcq",
+        "topic": "SI 2-Yr vs 3-Yr",
+        "question": "At SI, a sum gives Rs. 600 interest in 2 years. What interest will it give in 5 years at the same rate?",
+        "options": [
+          "Rs. 1,200",
+          "Rs. 1,400",
+          "Rs. 1,500",
+          "Rs. 1,800"
+        ],
+        "correctIndex": 2,
+        "solution": "1 yr = 300 → 5 yrs = 5×300 = Rs. 1,500.",
+        "hinglishSolution": "2 yr = 600 → 1 yr = 300 → 5 yr = Rs. 1,500!",
+        "trick": "SI is linear in time!"
+      },
+      {
+        "id": "a-si3-15",
+        "type": "mcq",
+        "topic": "Diff 2 Yrs at 10%",
+        "question": "Find CI − SI on Rs. 7,000 at 10% p.a. for 2 years.",
+        "options": [
+          "Rs. 60",
+          "Rs. 70",
+          "Rs. 80",
+          "Rs. 100"
+        ],
+        "correctIndex": 1,
+        "solution": "1% of 7,000 = Rs. 70.",
+        "hinglishSolution": "10% 2 yr: CI=21%, SI=20% → diff = 1% = Rs. 70!",
+        "trick": "At 10% for 2 yrs, diff is always 1% of P!"
+      }
+    ]
+  }
+}

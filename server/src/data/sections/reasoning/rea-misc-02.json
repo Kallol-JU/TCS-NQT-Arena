@@ -5,7 +5,7 @@
   "chapter": "Dice, Cubes, Ranking, Clocks & Calendar",
   "chapterOrder": 10,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (pp. 80–84), TUF.",
@@ -170,6 +170,86 @@
         "solution": "121 (11²), 144 (12²), and 169 (13²) are perfect squares; 195 is not (14² = 196).",
         "hinglishSolution": "121 = 11², 144 = 12², 169 = 13² — yeh sab perfect squares hain! 195 square nahi hai (14² = 196 hota hai).",
         "trick": "1 se 30 tak squares yaad rakho — TCS Reasoning & Quant dono mein 30% time bachta hai!"
+      },
+      {
+        "id": "r-ms2-11",
+        "type": "mcq",
+        "topic": "Clock Angle",
+        "question": "What is the smaller angle between the hands of a clock at 8:20?",
+        "options": [
+          "120°",
+          "125°",
+          "130°",
+          "135°"
+        ],
+        "correctIndex": 2,
+        "solution": "|30(8) − 5.5(20)| = |240 − 110| = 130°.",
+        "hinglishSolution": "|240 − 110| = 130°!",
+        "trick": "Formula: |30H − 5.5M|."
+      },
+      {
+        "id": "r-ms2-12",
+        "type": "mcq",
+        "topic": "Painted Cube (1 Face)",
+        "question": "A 5×5×5 cube is painted red on all sides and cut into 125 unit cubes. How many have EXACTLY ONE face painted?",
+        "options": [
+          "27",
+          "36",
+          "54",
+          "60"
+        ],
+        "correctIndex": 2,
+        "solution": "6(n − 2)² = 6(3)² = 54.",
+        "hinglishSolution": "Har face ke beech mein 3×3 = 9 cubes → 6×9 = 54!",
+        "trick": "1-face = 6(n−2)²."
+      },
+      {
+        "id": "r-ms2-13",
+        "type": "mcq",
+        "topic": "Ranking Opposite End",
+        "question": "In a class of 45 students, Maya ranks 18th from the top. What is her rank from the bottom?",
+        "options": [
+          "27th",
+          "28th",
+          "29th",
+          "26th"
+        ],
+        "correctIndex": 1,
+        "solution": "Bottom = Total − Top + 1 = 45 − 18 + 1 = 28th.",
+        "hinglishSolution": "45 − 18 + 1 = 28th!",
+        "trick": "Total − Rank + 1!"
+      },
+      {
+        "id": "r-ms2-14",
+        "type": "mcq",
+        "topic": "Leap Year Check",
+        "question": "Which of the following is a leap year?",
+        "options": [
+          "1900",
+          "2100",
+          "2000",
+          "2200"
+        ],
+        "correctIndex": 2,
+        "solution": "Century years must be divisible by 400. Only 2000 ÷ 400 = 5.",
+        "hinglishSolution": "Century year ko 400 se check karo (4 se nahi!) → 2000!",
+        "trick": "1900, 2100, 2200 leap year NAHI hain!"
+      },
+      {
+        "id": "r-ms2-15",
+        "type": "mcq",
+        "topic": "Mirror Clock",
+        "question": "A clock shows 4:20 in a mirror. What is the actual time?",
+        "options": [
+          "7:40",
+          "8:40",
+          "7:20",
+          "8:20"
+        ],
+        "correctIndex": 0,
+        "solution": "11:60 − 4:20 = 7:40.",
+        "hinglishSolution": "Mirror time = 11:60 − given = 11:60 − 4:20 = 7:40!",
+        "trick": "11:60 se subtract karo!"
       }
     ]
   }

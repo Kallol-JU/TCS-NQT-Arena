@@ -5,7 +5,7 @@
   "chapter": "Coding–Decoding & Alphabets",
   "chapterOrder": 1,
   "mockNumber": 3,
-  "durationSec": 720,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "IndiaBIX Logical Reasoning (Artificial Language & Essential Part) + TCS NQT PYQs.",
@@ -170,6 +170,86 @@
         "solution": "Birds fly in the 'sky'. In the given code, 'sky' is called 'star'. Therefore, birds fly in the 'star'.",
         "hinglishSolution": "Original answer socho: birds kahan udte hain? 'sky' mein. Ab dekho question mein 'sky' ko kya bola gaya hai — 'star'! Isliye answer = star.",
         "trick": "Substitution coding mein pehle real-world answer pakdo, phir sirf ek step aage mapping check karo (chain follow mat karo)."
+      },
+      {
+        "id": "r-cod3-11",
+        "type": "mcq",
+        "topic": "Increasing Shift (+1,+2,+3)",
+        "question": "If 'CAT' is coded as 'DCW' (+1,+2,+3), how is 'DOG' coded?",
+        "options": [
+          "EQJ",
+          "ERJ",
+          "EPJ",
+          "EQI"
+        ],
+        "correctIndex": 0,
+        "solution": "D+1=E, O+2=Q, G+3=J → EQJ.",
+        "hinglishSolution": "D+1=E, O+2=Q, G+3=J → EQJ!",
+        "trick": "Progressive shift (+1,+2,+3,+4...) TCS ka favorite pattern hai!"
+      },
+      {
+        "id": "r-cod3-12",
+        "type": "mcq",
+        "topic": "Consonant/Vowel Shift",
+        "question": "If vowels shift +1 and consonants shift −1, how is 'CODE' coded?",
+        "options": [
+          "BPCF",
+          "BNCF",
+          "BPCD",
+          "DPDF"
+        ],
+        "correctIndex": 0,
+        "solution": "C(c)→B, O(v)→P, D(c)→C, E(v)→F → BPCF.",
+        "hinglishSolution": "Consonants −1 (C→B, D→C), Vowels +1 (O→P, E→F) → BPCF!",
+        "trick": "Jab uniform shift fail ho, vowel vs consonant check karo!"
+      },
+      {
+        "id": "r-cod3-13",
+        "type": "mcq",
+        "topic": "Reverse Alphabet Position",
+        "question": "If Z=1, Y=2, ..., A=26, what is the code for 'GO'?",
+        "options": [
+          "32",
+          "31",
+          "22",
+          "25"
+        ],
+        "correctIndex": 0,
+        "solution": "G=27−7=20, O=27−15=12. Sum = 32.",
+        "hinglishSolution": "Reverse position = 27 − normal! G = 20, O = 12 → 20+12 = 32!",
+        "trick": "Quick: sum of N letters reversed = 27N − normal sum!"
+      },
+      {
+        "id": "r-cod3-14",
+        "type": "mcq",
+        "topic": "Symbol Coding",
+        "question": "If '+' means '×', '×' means '−', '−' means '÷', and '÷' means '+', evaluate: 12 − 4 + 3 × 2 ÷ 5.",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "correctIndex": 1,
+        "solution": "Rewrite: 12 ÷ 4 × 3 − 2 + 5 = 3 × 3 − 2 + 5 = 9 − 2 + 5 = 12.",
+        "hinglishSolution": "Symbols badlo: 12 ÷ 4 × 3 − 2 + 5 = 3×3 − 2 + 5 = 12!",
+        "trick": "Pehle saare symbols rewrite karo, phir BODMAS!"
+      },
+      {
+        "id": "r-cod3-15",
+        "type": "mcq",
+        "topic": "Middle Letter Alphabet",
+        "question": "Which letter is exactly midway between F and P in the English alphabet?",
+        "options": [
+          "J",
+          "K",
+          "L",
+          "M"
+        ],
+        "correctIndex": 1,
+        "solution": "F=6, P=16. Midpoint = (6+16)/2 = 11 → K.",
+        "hinglishSolution": "F(6) aur P(16) ka average = (6+16)÷2 = 11 → K!",
+        "trick": "Midway letter = average of positions!"
       }
     ]
   }

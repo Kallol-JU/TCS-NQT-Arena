@@ -5,7 +5,7 @@
   "chapter": "Coding–Decoding & Alphabets",
   "chapterOrder": 1,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (4–5 Qs), Tcs_prime_2027.pdf (pp. 106–108), PrepInsta.",
@@ -170,6 +170,86 @@
         "solution": "Positions are multiplied: B(2)×E(5) = 10, C(3)×F(6) = 18. Therefore D(4)×G(7) = 28.",
         "hinglishSolution": "Yahan letter positions ko multiply kiya gaya hai: B=2, E=5 → 2×5 = 10. C=3, F=6 → 3×6 = 18. So D=4, G=7 → 4×7 = 28.",
         "trick": "Do-letter word se 2-digit number (10, 18, 28) bane toh '+' se pehle '×' check karo."
+      },
+      {
+        "id": "r-cd1-11",
+        "type": "mcq",
+        "topic": "Forward Shift (+2)",
+        "question": "If 'MANGO' is coded as 'OCPIQ', how is 'APPLE' coded in the same language?",
+        "options": [
+          "CRRNG",
+          "BQQMF",
+          "CRRMG",
+          "DRRNG"
+        ],
+        "correctIndex": 0,
+        "solution": "Each letter shifts +2: A+2=C, P+2=R, P+2=R, L+2=N, E+2=G → CRRNG.",
+        "hinglishSolution": "M→O (+2), A→C (+2), N→P (+2), G→I (+2), O→Q (+2). APPLE mein +2 lagao → CRRNG!",
+        "trick": "Pehle aur last letter ka shift check karke options eliminate karo!"
+      },
+      {
+        "id": "r-cd1-12",
+        "type": "mcq",
+        "topic": "Opposite Letters",
+        "question": "In a code, 'CODE' is written as 'XLWV'. How is 'MATH' written?",
+        "options": [
+          "NZGS",
+          "NZHS",
+          "MZGS",
+          "NYGS"
+        ],
+        "correctIndex": 0,
+        "solution": "Opposite letter pair (sum = 27): M↔N, A↔Z, T↔G, H↔S → NZGS.",
+        "hinglishSolution": "Sum 27 trick: M(13)+N(14)=27, A(1)+Z(26)=27, T(20)+G(7)=27, H(8)+S(19)=27 → NZGS!",
+        "trick": "Opposite pairs yaad rakho: AZ, BY, CX, DW, EV, FU, GT, HS, IR, JQ, KP, LO, MN!"
+      },
+      {
+        "id": "r-cd1-13",
+        "type": "mcq",
+        "topic": "Letter Sum Code",
+        "question": "If 'DOG' = 26 and 'CAT' = 24, what is 'SMART' equal to?",
+        "options": [
+          "69",
+          "70",
+          "71",
+          "72"
+        ],
+        "correctIndex": 2,
+        "solution": "A=1..Z=26: S(19)+M(13)+A(1)+R(18)+T(20) = 71.",
+        "hinglishSolution": "EJOTY se positions jodo: S(19)+M(13)+A(1)+R(18)+T(20) = 71!",
+        "trick": "EJOTY = 5, 10, 15, 20, 25 — positions 1 second mein!"
+      },
+      {
+        "id": "r-cd1-14",
+        "type": "mcq",
+        "topic": "Backward Shift (−1)",
+        "question": "If 'PLANE' is coded as 'OKZMD', how is 'TRAIN' coded?",
+        "options": [
+          "SQZHM",
+          "USBJO",
+          "SQZIM",
+          "SRZHM"
+        ],
+        "correctIndex": 0,
+        "solution": "Each letter shifts −1: T−1=S, R−1=Q, A−1=Z, I−1=H, N−1=M → SQZHM.",
+        "hinglishSolution": "Har letter ek step peeche: P→O, A→Z (wrap!). TRAIN → SQZHM!",
+        "trick": "A − 1 = Z (circular wrap-around)."
+      },
+      {
+        "id": "r-cd1-15",
+        "type": "mcq",
+        "topic": "Word Substitution",
+        "question": "If 'white' is called 'blue', 'blue' is called 'red', 'red' is called 'yellow', and 'yellow' is called 'green', what is the colour of human blood?",
+        "options": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Green"
+        ],
+        "correctIndex": 1,
+        "solution": "Human blood is red. In this code, 'red' is called 'yellow'.",
+        "hinglishSolution": "Asli colour = Red. Question mein 'red is called YELLOW' → answer Yellow!",
+        "trick": "Substitution code mein sirf 'real answer → is called X' dekho!"
       }
     ]
   }

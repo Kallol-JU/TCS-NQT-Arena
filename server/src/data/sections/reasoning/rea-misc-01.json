@@ -5,7 +5,7 @@
   "chapter": "Dice, Cubes, Ranking, Clocks & Calendar",
   "chapterOrder": 10,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus, Tcs_prime_2027.pdf (pp. 112–121), TUF.",
@@ -170,6 +170,86 @@
         "solution": "Subtract from 11:60 → 11:60 − 3:20 = 8:40.",
         "hinglishSolution": "Mirror image time nikalne ke liye seedha 11:60 (ya 12:00) se minus kar do: 11:60 − 3:20 = 8:40!",
         "trick": "Mirror Image = 11:60 − Time. Water Image = 18:30 − Time!"
+      },
+      {
+        "id": "r-ms1-11",
+        "type": "mcq",
+        "topic": "Clock Angle",
+        "question": "What is the smaller angle between the hour and minute hands at 3:30?",
+        "options": [
+          "60°",
+          "75°",
+          "80°",
+          "90°"
+        ],
+        "correctIndex": 1,
+        "solution": "|30(3) − 5.5(30)| = |90 − 165| = 75°.",
+        "hinglishSolution": "Formula: |30H − 5.5M| = |90 − 165| = 75°!",
+        "trick": "Rat lo: Angle = |30H − 5.5M|!"
+      },
+      {
+        "id": "r-ms1-12",
+        "type": "mcq",
+        "topic": "Painted Cube (0 Faces)",
+        "question": "A 4×4×4 cube is painted on all 6 faces and cut into 64 unit cubes. How many smaller cubes have NO face painted?",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "correctIndex": 2,
+        "solution": "(n − 2)³ = (4 − 2)³ = 8.",
+        "hinglishSolution": "Inner unpainted cubes = (n − 2)³ = 2³ = 8!",
+        "trick": "Cube formulas: 0-face=(n−2)³, 1-face=6(n−2)², 2-face=12(n−2), 3-face=8!"
+      },
+      {
+        "id": "r-ms1-13",
+        "type": "mcq",
+        "topic": "Ranking Total",
+        "question": "In a row, Karan is 14th from the left and 21st from the right. How many people are in the row?",
+        "options": [
+          "33",
+          "34",
+          "35",
+          "36"
+        ],
+        "correctIndex": 1,
+        "solution": "Total = L + R − 1 = 14 + 21 − 1 = 34.",
+        "hinglishSolution": "L + R − 1 = 14 + 21 − 1 = 34!",
+        "trick": "Dono side se count karne par Karan 2 baar count hua, isliye −1!"
+      },
+      {
+        "id": "r-ms1-14",
+        "type": "mcq",
+        "topic": "Calendar Odd Days",
+        "question": "If today is Monday, what day of the week will it be after 62 days?",
+        "options": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "correctIndex": 0,
+        "solution": "62 mod 7 = 6 odd days. Monday + 6 = Sunday (same as Monday − 1).",
+        "hinglishSolution": "62 ÷ 7 remainder = 6. Monday + 6 (= −1) = Sunday!",
+        "trick": "+6 odd days = −1 day!"
+      },
+      {
+        "id": "r-ms1-15",
+        "type": "mcq",
+        "topic": "Standard Die",
+        "question": "In a standard die (where opposite faces sum to 7), which number is opposite to 2?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2,
+        "solution": "7 − 2 = 5.",
+        "hinglishSolution": "Standard die: opposite sum = 7 → 7 − 2 = 5!",
+        "trick": "Standard die: 1↔6, 2↔5, 3↔4!"
       }
     ]
   }

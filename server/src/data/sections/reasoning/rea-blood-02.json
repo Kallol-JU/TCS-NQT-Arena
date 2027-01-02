@@ -5,7 +5,7 @@
   "chapter": "Blood Relations",
   "chapterOrder": 3,
   "mockNumber": 2,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 122–123), PrepInsta.",
@@ -170,6 +170,86 @@
         "solution": "A is mother of B; E and D are B's children (since D is E's brother). Therefore A is the grandmother of D.",
         "hinglishSolution": "A(−) → B → E(−) — D(+). A B ki maa hain aur D B ka beta hai → A D ki Grandmother hain!",
         "trick": "2 generation upar female = Grandmother (Dadi/Nani)."
+      },
+      {
+        "id": "r-br2-11",
+        "type": "mcq",
+        "topic": "Coded Gender Check",
+        "question": "If 'P ÷ Q' means P is the mother of Q, 'P × Q' means P is the father of Q, and 'P − Q' means P is the brother of Q, which expression shows 'M is the paternal uncle of R'?",
+        "options": [
+          "M − N × R",
+          "M × N − R",
+          "M − N ÷ R",
+          "N − M × R"
+        ],
+        "correctIndex": 0,
+        "solution": "M − N (M is brother of N) and N × R (N is father of R). Father's brother = paternal uncle.",
+        "hinglishSolution": "Paternal uncle = father ka bhai! 'M − N' (M bhai hai N ka) + 'N × R' (N pita hai R ka) → M − N × R!",
+        "trick": "Gender elimination: M male hona chahiye aur +1 generation upar!"
+      },
+      {
+        "id": "r-br2-12",
+        "type": "mcq",
+        "topic": "Marriage Chain",
+        "question": "B is the father of Q. B has only two children. Q is the brother of R. R is the daughter of P. A is the granddaughter of P. S is the father of A. How is S related to Q?",
+        "options": [
+          "Son",
+          "Son-in-law",
+          "Brother",
+          "Brother-in-law"
+        ],
+        "correctIndex": 3,
+        "solution": "B(+) & P(−) are parents of Q(+) and R(−). S is husband of R (since A is granddaughter of P and S is A's father). Thus S is Q's brother-in-law.",
+        "hinglishSolution": "B aur P couple hain; unke 2 bachche Q(+) aur R(−). A unki granddaughter hai aur S uska papa → S, R ka husband hai → Q ka Brother-in-law!",
+        "trick": "Couple links (=) aur sibling links (−) alag symbols se banao!"
+      },
+      {
+        "id": "r-br2-13",
+        "type": "mcq",
+        "topic": "Introducing a Woman",
+        "question": "Introducing a woman, Rajesh said, 'Her father's only son is my father.' How is Rajesh related to that woman?",
+        "options": [
+          "Brother",
+          "Nephew",
+          "Son",
+          "Cousin"
+        ],
+        "correctIndex": 1,
+        "solution": "'Her father's only son' = woman's brother = Rajesh's father. So Rajesh is the son of her brother → Nephew.",
+        "hinglishSolution": "Woman ke papa ka eklauta beta = woman ka bhai = Rajesh ke papa. Woman Rajesh ki Bua hai → Rajesh uska Nephew hai!",
+        "trick": "Careful: 'How is RAJESH related to WOMAN' poocha hai (Nephew, not Aunt)!"
+      },
+      {
+        "id": "r-br2-14",
+        "type": "mcq",
+        "topic": "Sibling Count",
+        "question": "In a joint family, there are father, mother, 3 married sons, and 1 unmarried daughter. Of the sons, 2 have 2 daughters each and 1 has a son. How many female members are there in the family?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 3,
+        "solution": "Mother (1) + 3 daughters-in-law (3) + 1 unmarried daughter (1) + 2×2 granddaughters (4) = 9 females.",
+        "hinglishSolution": "Count carefully: Maa (1) + 3 bahu (3) + 1 beti (1) + 4 potiyan (2×2) = 9 females!",
+        "trick": "Married sons = unki wives add karna mat bhoolo!"
+      },
+      {
+        "id": "r-br2-15",
+        "type": "mcq",
+        "topic": "Only Daughter Trap",
+        "question": "A man pointing to a photograph says, 'The lady in the photograph is my nephew's maternal grandmother.' How is the lady related to the man's sister who has no other sister?",
+        "options": [
+          "Mother",
+          "Aunt",
+          "Mother-in-law",
+          "Sister"
+        ],
+        "correctIndex": 0,
+        "solution": "Man's nephew = his sister's son. The nephew's maternal grandmother = sister's mother → Mother.",
+        "hinglishSolution": "Nephew = sister ka beta. Beta ki naani (maternal grandmother) = sister ki MAA (Mother)!",
+        "trick": "'Nephew's maternal grandmother' = seedha 'sister's mother'!"
       }
     ]
   }

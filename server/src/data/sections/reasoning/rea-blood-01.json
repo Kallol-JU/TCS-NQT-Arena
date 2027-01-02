@@ -5,7 +5,7 @@
   "chapter": "Blood Relations",
   "chapterOrder": 3,
   "mockNumber": 1,
-  "durationSec": 900,
+  "durationSec": 1200,
   "perItemTimed": false,
   "calculatorEnabled": false,
   "sourceNotes": "TCS NQT 2026–27 Syllabus (2–3 Qs), Tcs_prime_2027.pdf (pp. 122–123), TUF.",
@@ -170,6 +170,86 @@
         "solution": "Q and R are sisters. P is Q's son and S is R's child. Children of siblings are cousins.",
         "hinglishSolution": "Q(−) aur R(−) dono sisters hain. P unmein se Q ka beta hai aur S R ka bachcha hai. Dono same generation mein hain → Cousins!",
         "trick": "Same generation + different parents (jo siblings hon) = ALWAYS Cousin."
+      },
+      {
+        "id": "r-br1-11",
+        "type": "mcq",
+        "topic": "Coded Blood Relation",
+        "question": "If 'A + B' means A is the father of B, 'A − B' means A is the sister of B, and 'A × B' means A is the brother of B, then how is P related to S in 'P + Q × R − S'?",
+        "options": [
+          "Father",
+          "Uncle",
+          "Brother",
+          "Grandfather"
+        ],
+        "correctIndex": 0,
+        "solution": "P is father of Q; Q is brother of R; R is sister of S. Thus Q, R, S are siblings, so P is the Father of S.",
+        "hinglishSolution": "P(+) → Q ka father. Q(×) → R ka bhai. R(−) → S ki behen. Q, R, S teeno bhai-behen hain → P, S ka bhi Father hai!",
+        "trick": "Generation arrow draw karo: same line (sibling) = ×/−, ek level upar = +!"
+      },
+      {
+        "id": "r-br1-12",
+        "type": "mcq",
+        "topic": "Pointing to a Man",
+        "question": "Pointing to a man, Sneha said, 'His mother is the only daughter of my mother.' How is Sneha related to the man?",
+        "options": [
+          "Sister",
+          "Aunt",
+          "Mother",
+          "Daughter"
+        ],
+        "correctIndex": 2,
+        "solution": "'Only daughter of my mother' = Sneha herself. So Sneha is the man's mother.",
+        "hinglishSolution": "'My mother's only daughter' = Sneha khud! Sentence ban gaya: 'His mother is Sneha' → Mother!",
+        "trick": "Self-reference phrase ('only daughter of my mother' for a female) = speaker khud!"
+      },
+      {
+        "id": "r-br1-13",
+        "type": "mcq",
+        "topic": "Family Tree",
+        "question": "A is the mother of B. C is the son of A. D is the brother of E. E is the daughter of B. Who is the grandmother of D?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ],
+        "correctIndex": 0,
+        "solution": "A → B (child) → E (daughter), and D is E's brother (B's son). So A (female) is the grandmother of D.",
+        "hinglishSolution": "3 generations banao: Gen 1: A(−) | Gen 2: B, C(+) | Gen 3: E(−), D(+). D ki grandmother = A!",
+        "trick": "Tree diagram vertically draw karo — 5 sec mein answer!"
+      },
+      {
+        "id": "r-br1-14",
+        "type": "mcq",
+        "topic": "In-Laws Puzzle",
+        "question": "If Amit is the brother of the son of Sunil's son, how is Amit related to Sunil?",
+        "options": [
+          "Son",
+          "Brother",
+          "Cousin",
+          "Grandson"
+        ],
+        "correctIndex": 3,
+        "solution": "Sunil's son's son = Sunil's grandson. The brother of a grandson is also Sunil's grandson.",
+        "hinglishSolution": "'Sunil's son's son' = Sunil ka pota (grandson). Uska bhai bhi Sunil ka Grandson hi hoga!",
+        "trick": "Peeche se todte jaao: 2 generations niche = Grandson!"
+      },
+      {
+        "id": "r-br1-15",
+        "type": "mcq",
+        "topic": "Maternal Relation",
+        "question": "X is the husband of Y. W is the daughter of X. Z is the husband of W. N is the daughter of Z. How is Y related to N?",
+        "options": [
+          "Mother",
+          "Aunt",
+          "Grandmother",
+          "Sister"
+        ],
+        "correctIndex": 2,
+        "solution": "X and Y are parents of W. W and Z are parents of N. Thus Y (female) is N's maternal grandmother.",
+        "hinglishSolution": "Y(−) = W ki maa. W(−) = N ki maa. Maa ki maa = Maternal Grandmother!",
+        "trick": "2 generations upar + female = Grandmother!"
       }
     ]
   }
