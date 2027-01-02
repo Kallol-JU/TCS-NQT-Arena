@@ -5,7 +5,7 @@ import cors from 'cors';
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { User, Attempt } from './models.js';
+import { User, Attempt, StudyResource } from './models.js';
 import { auth, fail } from './auth.js';
 import { loadMocks } from './mocks.js';
 import { getAttempt } from './state.js';
@@ -20,6 +20,20 @@ function loadCodingSheet() {
   if (!fs.existsSync(codingSheetPath)) return [];
   return JSON.parse(fs.readFileSync(codingSheetPath, 'utf8'));
 }
+
+const resourcesSeedPath = new URL('./data/resources/seed.json', import.meta.url);
+async function seedStudyResourcesIfEmpty() {
+  const count = await StudyResource.countDocuments();
+  if (count === 0 && fs.existsSync(resourcesSeedPath)) {
+    const seed = JSON.parse(fs.readFileSync(resourcesSeedPath, 'utf8'));
+    if (Array.isArray(seed) && seed.length) {
+      await StudyResource.insertMany(seed);
+      console.log(`Seeded ${seed.length} Study Docs topics from NQT doc.`);
+    }
+  }
+}
+
+const SOURCE_DOC_URL = 'https://docs.google.com/document/d/1j1HY1bMdfHsUzHowDHddz28p73-HuB-4IyEvEqvShK8/edit?tab=t.0';
 
 const app = express();
 app.use(cors({ origin: ['http://localhost:5173', process.env.CLIENT_URL].filter(Boolean) }));
@@ -160,6 +174,58 @@ app.post('/api/coding/:problemId/run', async (req, res) => {
   res.json({ results, custom });
 });
 
+// Study Docs (topic-wise YouTube videos + Drive PDFs + notes)
+const cleanLinks = arr =>
+  Array.isArray(arr)
+    ? arr
+        .map(x => ({ label: String(x?.label || '').trim(), url: String(x?.url || '').trim() }))
+        .filter(x => x.url && /^https?:\/\//i.test(x.url))
+    : [];
+
+app.get('/api/resources', async (req, res) => {
+  const items = await StudyResource.find().sort({ section: 1, order: 1, createdAt: 1 }).lean();
+  res.json({ sourceDocUrl: SOURCE_DOC_URL, items });
+});
+
+app.post('/api/resources', async (req, res) => {
+  const { section, topic, notes, order, videos, pdfs } = req.body || {};
+  if (!String(topic || '').trim()) fail(400, 'Topic title is required');
+  const doc = await StudyResource.create({
+    section: String(section || 'aptitude'),
+    topic: String(topic).trim(),
+    notes: String(notes || '').trim(),
+    order: Number.isFinite(Number(order)) ? Number(order) : 99,
+    videos: cleanLinks(videos),
+    pdfs: cleanLinks(pdfs),
+  });
+  res.status(201).json(doc);
+});
+
+app.put('/api/resources/:id', async (req, res) => {
+  const { section, topic, notes, order, videos, pdfs } = req.body || {};
+  if (!String(topic || '').trim()) fail(400, 'Topic title is required');
+  const doc = await StudyResource.findByIdAndUpdate(
+    req.params.id,
+    {
+      section: String(section || 'aptitude'),
+      topic: String(topic).trim(),
+      notes: String(notes || '').trim(),
+      order: Number.isFinite(Number(order)) ? Number(order) : 99,
+      videos: cleanLinks(videos),
+      pdfs: cleanLinks(pdfs),
+    },
+    { new: true },
+  );
+  if (!doc) fail(404, 'Resource not found');
+  res.json(doc);
+});
+
+app.delete('/api/resources/:id', async (req, res) => {
+  const doc = await StudyResource.findByIdAndDelete(req.params.id);
+  if (!doc) fail(404, 'Resource not found');
+  res.json({ deleted: true });
+});
+
 app.use('/api/attempts', attempts);
 app.use('/api/compiler', compiler);
 app.use('/api/stats', stats);
@@ -173,5 +239,6 @@ app.use((err, req, res, next) => {
 await mongoose.connect(process.env.MONGODB_URI);
 await Attempt.updateMany({ attemptNumber: { $exists: false } }, { attemptNumber: 1 });
 await Attempt.syncIndexes(); // drops the old one-attempt index
+await seedStudyResourcesIfEmpty();
 const port = process.env.PORT || 5000;
 app.listen(port, () => console.log(`API on ${port}`));

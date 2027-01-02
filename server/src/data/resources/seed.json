@@ -1,0 +1,62 @@
+[
+  {
+    "section": "reasoning",
+    "topic": "Clocks",
+    "notes": "Watch the video first, then go through the Drive PDF notes for shortcuts and angles formula.",
+    "order": 1,
+    "videos": [
+      { "label": "Clocks Lecture", "url": "https://www.youtube.com/watch?v=2AUYkNAf7OQ" }
+    ],
+    "pdfs": [
+      { "label": "Clocks PDF Notes", "url": "https://drive.google.com/file/d/1Zg6ytbCAJz5yoCuEimWUxIf0FalaKZ2S/view?usp=sharing" }
+    ]
+  },
+  {
+    "section": "aptitude",
+    "topic": "Speed, Distance, Time",
+    "notes": "Follow Striver's video for concepts, then revise the attached PDF.",
+    "order": 1,
+    "videos": [],
+    "pdfs": [
+      { "label": "Speed, Distance & Time PDF", "url": "https://drive.google.com/file/d/1QqQjSs579RoAFl8q1ghidZSQIjosqiej/view?usp=sharing" }
+    ]
+  },
+  {
+    "section": "aptitude",
+    "topic": "Number System",
+    "notes": "Start with the main Number System video, then watch Fermat's Little Theorem and follow-up videos before revising the PDF.",
+    "order": 2,
+    "videos": [
+      { "label": "Main Lecture", "url": "https://youtu.be/bJCdFBfSR5Q?si=YWZmLAg9BAtFGQUv" },
+      { "label": "Fermat's Little Theorem", "url": "https://youtu.be/-7I9NLQdfr0?si=Y7OEiPpVY07wK4_9" },
+      { "label": "Extra Concept 1", "url": "https://youtu.be/SVH8nt-3Yvc?si=oQpits-A4DSNtJ5C" },
+      { "label": "Extra Concept 2", "url": "https://youtu.be/ljoNS_8666g?si=cSQz27geIboOWegA" }
+    ],
+    "pdfs": [
+      { "label": "Number System PDF Notes", "url": "https://drive.google.com/file/d/15nl3aDf52c7DZAVVVH3U7I7vDXeOADZu/view?usp=sharing" }
+    ]
+  },
+  {
+    "section": "aptitude",
+    "topic": "HCF & LCM",
+    "notes": "Watch both lectures, then practice from the PDF notes.",
+    "order": 3,
+    "videos": [
+      { "label": "HCF & LCM Lecture 1", "url": "https://youtu.be/qN4mSUcOvB0?si=B3l3HtUtOspW56HW" },
+      { "label": "HCF & LCM Lecture 2", "url": "https://youtu.be/8Y-jrp8fO7s?si=Qi_Qbmmwzmdueyt7" }
+    ],
+    "pdfs": [
+      { "label": "HCF & LCM PDF Notes", "url": "https://drive.google.com/file/d/1h-84ljycNgMIA06X0U1L6T8fLQtFg4M_/view?usp=sharing" }
+    ]
+  },
+  {
+    "section": "aptitude",
+    "topic": "Time and Work",
+    "notes": "Follow Striver's video — easy, just understand the concepts, way easier than the rest of the chapters.",
+    "order": 4,
+    "videos": [],
+    "pdfs": [
+      { "label": "Time and Work PDF Notes", "url": "https://drive.google.com/file/d/1iQigbys6GN2XDkFOrOBhblAGlm-M2rLP/view?usp=sharing" }
+    ]
+  }
+]

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Editor from '@monaco-editor/react';
 import { api, message, useGet, BANDS, TOTAL_MCQ, TOTAL_DURATION_MIN } from '../lib';
+import StudyDocs from '../components/StudyDocs';
 
 const TABS = [
   { key: 'full_mock', label: 'Full Mock', desc: 'Complete TCS NQT mock tests in the updated exam pattern.' },
@@ -10,6 +11,7 @@ const TABS = [
   { key: 'reasoning', label: 'Reasoning', desc: 'Chapter-wise Foundation Reasoning mock tests with Hinglish solutions & shortcut tricks.' },
   { key: 'advanced_qr', label: 'Advanced Q&R', desc: 'Part B Advanced Quantitative & Reasoning chapter-wise mock tests (Digital / Prime level).' },
   { key: 'coding', label: 'Coding', desc: 'TCS NQT / Digital / Prime C++17 Coding Sheet — 95 problems (incl. 20 Story PYQs) with full-mock-style split editor, checkmarks & Hinglish approaches.' },
+  { key: 'study_docs', label: 'Study Docs', desc: 'Topic-wise YouTube video lectures followed by Google Drive PDF notes — synced from your NQT prep doc.' },
 ];
 
 const DIFF_CLASS = {
@@ -706,6 +708,7 @@ export default function Dashboard() {
   const { data, error } = useGet('/sections');
   const [tab, setTab] = useState('full_mock');
   const [codingMeta, setCodingMeta] = useState({ total: 95, solvedCount: 0, chapters: 13 });
+  const [docsCount, setDocsCount] = useState(5);
 
   if (!data) {
     return (
@@ -719,7 +722,7 @@ export default function Dashboard() {
   const fullMocks = data.full_mock || [];
   const realFullMocks = fullMocks.filter(m => !m.isSmokeTest);
 
-  const chapters = tab === 'full_mock' || tab === 'coding' ? [] : (data[tab] || []);
+  const chapters = tab === 'full_mock' || tab === 'coding' || tab === 'study_docs' ? [] : (data[tab] || []);
   const chapterMockCount = chapters.reduce((n, ch) => n + ch.mocks.length, 0);
 
   return (
@@ -732,7 +735,9 @@ export default function Dashboard() {
               ? 'Full Mocks'
               : activeTab.key === 'coding'
                 ? 'C++17 Coding Practice Sheet'
-                : `${activeTab.label} Tests`}
+                : activeTab.key === 'study_docs'
+                  ? 'Study Docs (Videos & PDFs)'
+                  : `${activeTab.label} Tests`}
           </h1>
           <p className="mt-1 text-sm text-slate-500">
             {activeTab.key === 'full_mock' ? BANDS : activeTab.desc}
@@ -744,20 +749,24 @@ export default function Dashboard() {
               ? `${realFullMocks.length} full ${realFullMocks.length === 1 ? 'mock' : 'mocks'} available`
               : activeTab.key === 'coding'
                 ? `${codingMeta.chapters} topics · ${codingMeta.solvedCount}/${codingMeta.total} solved`
-                : `${chapters.length} chapters · ${chapterMockCount} tests`}
+                : activeTab.key === 'study_docs'
+                  ? `${docsCount} topics · video + PDF`
+                  : `${chapters.length} chapters · ${chapterMockCount} tests`}
           </span>
         </div>
       </div>
 
       {/* 6-Section Switcher */}
-      <div className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs sm:grid-cols-6">
+      <div className="grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs sm:grid-cols-7">
         {TABS.map(t => {
           const isActive = tab === t.key;
           const count = t.key === 'full_mock'
             ? (data.full_mock?.length ?? 0)
             : t.key === 'coding'
               ? codingMeta.total
-              : (data[t.key] || []).reduce((n, ch) => n + ch.mocks.length, 0);
+              : t.key === 'study_docs'
+                ? docsCount
+                : (data[t.key] || []).reduce((n, ch) => n + ch.mocks.length, 0);
           return (
             <button
               key={t.key}
@@ -783,7 +792,9 @@ export default function Dashboard() {
       </div>
 
       {/* Tab Content */}
-      {tab === 'coding' ? (
+      {tab === 'study_docs' ? (
+        <StudyDocs onMeta={setDocsCount} />
+      ) : tab === 'coding' ? (
         <CodingSheet onMeta={setCodingMeta} />
       ) : tab === 'full_mock' ? (
         fullMocks.length === 0 ? (
