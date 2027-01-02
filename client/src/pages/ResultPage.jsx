@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
-import { useGet, role, roleClass, NAMES, PRIME_TARGETS, mcq, BANDS } from '../lib';
+import { useGet, role, roleClass, NAMES, PRIME_TARGETS, SECTION_MCQ_MAX, mcq, BANDS, TOTAL_MCQ } from '../lib';
 
 const CodeBlock = ({ h, t }) =>
   t ? (
@@ -10,6 +10,8 @@ const CodeBlock = ({ h, t }) =>
       </pre>
     </div>
   ) : null;
+
+const countWords = text => (text?.trim() ? text.trim().split(/\s+/).length : 0);
 
 export default function Result() {
   const { data: a, error } = useGet(`/attempts/${useParams().id}`);
@@ -58,7 +60,60 @@ export default function Result() {
     );
   };
 
+  const writtenReview = (k, q, i) => {
+    const s = a.answers[`${k}:${q.id}`];
+    const text = s?.text?.trim() || '';
+    const isEmail = q.type === 'email_writing';
+    return (
+      <div key={q.id} className="rounded-lg border border-slate-200 bg-slate-50/40 p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-sm font-semibold text-slate-900">
+            {isEmail ? 'Email Writing' : `Passage Recall${q.groupLabel ? ` · ${q.groupLabel}` : ` #${i + 1}`}`}
+          </span>
+          <span className="badge bg-indigo-50 text-indigo-700 ring-indigo-600/20">
+            Self-review · {countWords(text)} words · {s?.timeSpentSec ?? 0}s
+          </span>
+        </div>
+
+        {q.passage && (
+          <div className="mt-3 rounded-md border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600">
+            <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-slate-400">Original passage</div>
+            {q.passage}
+          </div>
+        )}
+
+        <p className="mt-3 whitespace-pre-wrap text-sm font-medium text-slate-800">{q.prompt || q.question}</p>
+
+        <div className="mt-3 rounded-md border border-blue-200 bg-white p-3 text-xs leading-relaxed text-slate-800">
+          <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-blue-600">Your response</div>
+          {text ? <p className="whitespace-pre-wrap">{text}</p> : <span className="text-slate-400 italic">No response submitted.</span>}
+        </div>
+
+        {(q.referenceAnswer || q.referenceSolution) && (
+          <div className="mt-2.5 rounded-md border border-emerald-200 bg-emerald-50/60 p-3 text-xs leading-relaxed text-emerald-950">
+            <div className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-emerald-700">
+              {isEmail ? 'Model email' : 'Sample expected answer'}
+            </div>
+            <p className="whitespace-pre-wrap">{q.referenceAnswer || q.referenceSolution}</p>
+          </div>
+        )}
+
+        {Array.isArray(q.keyPoints) && q.keyPoints.length > 0 && (
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {q.keyPoints.map(pt => (
+              <span key={pt} className="rounded bg-slate-100 px-2 py-0.5 text-[11px] text-slate-600">
+                ✓ {pt}
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+    );
+  };
+
   const question = (k, q, i) => {
+    if (q.type === 'instruction') return null;
+    if (q.type === 'passage_recall' || q.type === 'email_writing') return writtenReview(k, q, i);
     const s = a.answers[`${k}:${q.id}`];
     const right = s?.selected === q.correctIndex;
     const skipped = s?.selected == null;
@@ -131,9 +186,9 @@ export default function Result() {
 
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           <div className="rounded-lg border border-slate-200 bg-slate-50/70 p-3.5">
-            <div className="text-xs text-slate-500">Total MCQ</div>
+            <div className="text-xs text-slate-500">Total Auto-Graded MCQ</div>
             <div className="mt-1 text-2xl font-semibold tracking-tight text-slate-900 tabular-nums">
-              {mcq(a.scores)}<span className="text-sm font-normal text-slate-400">/80</span>
+              {mcq(a.scores)}<span className="text-sm font-normal text-slate-400">/{TOTAL_MCQ}</span>
             </div>
           </div>
           <div className="rounded-lg border border-slate-200 bg-slate-50/70 p-3.5">
@@ -158,7 +213,9 @@ export default function Result() {
           <div className="space-y-2.5">
             {Object.entries(NAMES).map(([k, n]) => {
               const score = a.scores[k];
-              const max = a.mock.sections[k].length;
+              const max = k === 'verbal'
+                ? a.mock.sections[k].filter(q => q.type !== 'instruction' && q.type !== 'passage_recall' && q.type !== 'email_writing').length || SECTION_MCQ_MAX[k]
+                : a.mock.sections[k].length;
               const target = PRIME_TARGETS[k];
               const pct = max ? Math.min(100, Math.round((score / max) * 100)) : 0;
               const targetPct = max ? Math.min(100, Math.round((target / max) * 100)) : 0;
@@ -185,24 +242,31 @@ export default function Result() {
               );
             })}
           </div>
-          <p className="text-xs text-slate-500">{BANDS}</p>
+          <p className="text-xs text-slate-500">
+            {BANDS} Written Passage Recall (8 items) &amp; Email Writing (1 item) are included below for self-review.
+          </p>
         </div>
       </div>
 
       <div className="space-y-3">
-        {Object.entries(NAMES).map(([k, n]) => (
-          <details key={k} className="box group p-0">
-            <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-3.5 text-sm font-semibold text-slate-900 hover:bg-slate-50">
-              <span>{n} — Solutions & Review</span>
-              <span className="text-xs font-normal text-slate-500 tabular-nums">
-                {a.scores[k]}/{a.mock.sections[k].length}
-              </span>
-            </summary>
-            <div className="space-y-4 border-t border-slate-100 p-5">
-              {a.mock.sections[k].map((q, i) => (k === 'coding' ? coding(q) : question(k, q, i)))}
-            </div>
-          </details>
-        ))}
+        {Object.entries(NAMES).map(([k, n]) => {
+          const max = k === 'verbal'
+            ? a.mock.sections[k].filter(q => q.type !== 'instruction' && q.type !== 'passage_recall' && q.type !== 'email_writing').length || SECTION_MCQ_MAX[k]
+            : a.mock.sections[k].length;
+          return (
+            <details key={k} className="box group p-0">
+              <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-3.5 text-sm font-semibold text-slate-900 hover:bg-slate-50">
+                <span>{n} — Solutions &amp; Review</span>
+                <span className="text-xs font-normal text-slate-500 tabular-nums">
+                  {a.scores[k]}/{max}
+                </span>
+              </summary>
+              <div className="space-y-4 border-t border-slate-100 p-5">
+                {a.mock.sections[k].map((q, i) => (k === 'coding' ? coding(q) : question(k, q, i)))}
+              </div>
+            </details>
+          );
+        })}
       </div>
     </div>
   );

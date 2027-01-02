@@ -47,22 +47,40 @@ export const FULL_NAMES = {
   coding: 'Advanced Coding',
 };
 
+export const VERBAL_SUB_LABELS = {
+  sentence_completion: 'Sentence Completion',
+  instruction: 'Instruction',
+  passage_recall: 'Passage Recall',
+  email_writing: 'Email Writing',
+};
+
+export const TOTAL_MCQ = 75; // 20 Num + 20 Verbal SC + 20 Reasoning + 15 Adv Q&R
+export const TOTAL_DURATION_MIN = 199; // 25 + 34 + 25 + 25 + 90
+
 export const PRIME_TARGETS = {
   numerical: 17,
-  verbal: 20,
+  verbal: 17,
   reasoning: 17,
   advanced_qr: 11,
+  coding: 2,
+};
+
+export const SECTION_MCQ_MAX = {
+  numerical: 20,
+  verbal: 20,
+  reasoning: 20,
+  advanced_qr: 15,
   coding: 2,
 };
 
 export function role(x) {
   const m = (n, v, r, a, c) =>
     x.numerical >= n && x.verbal >= v && x.reasoning >= r && x.advanced_qr >= a && x.coding >= c;
-  return m(17, 20, 17, 11, 2)
+  return m(17, 17, 17, 11, 2)
     ? 'Prime'
-    : m(15, 18, 15, 8, 1)
+    : m(15, 15, 15, 8, 1)
       ? 'Digital'
-      : m(12, 15, 12, 0, 0)
+      : m(12, 12, 12, 0, 0)
         ? 'Ninja'
         : 'Not qualified';
 }
@@ -75,4 +93,4 @@ export function roleClass(label) {
 }
 
 export const mcq = s => s.numerical + s.verbal + s.reasoning + s.advanced_qr;
-export const BANDS = 'Ninja: Num 12, Verbal 15, Reasoning 12 · Digital: 15, 18, 15, Adv 8, 1 code · Prime: 17, 20, 17, Adv 11, 2 codes.';
+export const BANDS = 'Ninja: Num 12, Verbal 12, Reasoning 12 · Digital: 15, 15, 15, Adv 8, 1 code · Prime: 17, 17, 17, Adv 11, 2 codes.';

@@ -1,7 +1,7 @@
 {
   "id": "mock-01",
   "mockId": "mock-01",
-  "title": "TCS NQT 2027 Full Mock 1",
+  "title": "TCS NQT 2027 Full Mock 1 (Updated Pattern)",
   "isSmokeTest": false,
   "sections": {
     "numerical": [
@@ -35,17 +35,17 @@
       },
       {
         "id": "num-3",
-        "topic": "Number System",
+        "topic": "Ages & Partnership",
         "difficulty": "medium",
-        "question": "How many trailing zeros are there in 320! ?",
+        "question": "A and B start a business by investing Rs. 24,000 and Rs. 36,000 respectively. After 4 months, A adds Rs. 12,000 more while B withdraws Rs. 12,000. If the annual profit is Rs. 30,000, what is A's share?",
         "options": [
-          "80",
-          "79",
-          "76",
-          "78"
+          "Rs. 14,000",
+          "Rs. 15,000",
+          "Rs. 16,000",
+          "Rs. 18,000"
         ],
-        "correctIndex": 3,
-        "solution": "Factors of 5 in 320! = ⌊320/5⌋ + ⌊320/25⌋ + ⌊320/125⌋ = 64 + 12 + 2 = 78."
+        "correctIndex": 2,
+        "solution": "A's share ratio = 24×4 + 36×8 = 384. B's share ratio = 36×4 + 24×8 = 336. Ratio A:B = 384:336 = 8:7. A's share = (8/15) × 30,000 = Rs. 16,000."
       },
       {
         "id": "num-4",
@@ -189,17 +189,17 @@
       },
       {
         "id": "num-14",
-        "topic": "Time, Speed & Distance",
+        "topic": "Boats & Streams",
         "difficulty": "easy",
-        "question": "A car drives from City P to City Q at 40 km/h and returns along the same route at 60 km/h. What is the average speed for the entire round trip?",
+        "question": "A boat travels 30 km downstream in 2 hours and 18 km upstream in 3 hours. What is the speed of the boat in still water and the speed of the stream respectively?",
         "options": [
-          "46 km/h",
-          "52 km/h",
-          "50 km/h",
-          "48 km/h"
+          "10.5 km/h and 4.5 km/h",
+          "9 km/h and 3 km/h",
+          "11 km/h and 4 km/h",
+          "12 km/h and 3 km/h"
         ],
-        "correctIndex": 3,
-        "solution": "Average speed for equal distances = 2xy / (x + y) = (2 × 40 × 60) / 100 = 48 km/h."
+        "correctIndex": 0,
+        "solution": "Downstream speed = 30/2 = 15 km/h; Upstream speed = 18/3 = 6 km/h. Still water speed = (15+6)/2 = 10.5 km/h; Stream speed = (15−6)/2 = 4.5 km/h."
       },
       {
         "id": "num-15",
@@ -231,17 +231,17 @@
       },
       {
         "id": "num-17",
-        "topic": "Clocks",
-        "difficulty": "easy",
-        "question": "What is the smaller angle between the hour and minute hands of a clock at 4:30?",
+        "topic": "SI & CI (Installment)",
+        "difficulty": "medium",
+        "question": "A sum of Rs. 2,100 is borrowed at 10% per annum compound interest (compounded annually) and repaid in two equal annual instalments. What is the value of each instalment?",
         "options": [
-          "55°",
-          "40°",
-          "45°",
-          "30°"
+          "Rs. 1,150",
+          "Rs. 1,210",
+          "Rs. 1,250",
+          "Rs. 1,320"
         ],
-        "correctIndex": 2,
-        "solution": "θ = |30H − 5.5M| = |30(4) − 5.5(30)| = |120 − 165| = 45°."
+        "correctIndex": 1,
+        "solution": "Let each instalment be x. Then x/1.1 + x/1.1² = 2100 → x(10/11 + 100/121) = 2100 → x(210/121) = 2100 → x = Rs. 1,210."
       },
       {
         "id": "num-18",
@@ -259,17 +259,17 @@
       },
       {
         "id": "num-19",
-        "topic": "Data Interpretation",
+        "topic": "Quadratic Equations",
         "difficulty": "medium",
-        "question": "Study the table below showing monthly units sold (in thousands) by a consumer electronics brand:\n\nYear | Laptops | Phones | Tablets\n2021 | 180     | 320    | 140\n2022 | 240     | 400    | 200\n2023 | 210     | 500    | 260\n2024 | 300     | 480    | 220\n2025 | 360     | 450    | 280\n\nWhat was the percentage change in Tablet sales from 2023 to 2024?",
+        "question": "Find the sum of the reciprocals of the roots of the quadratic equation 3x² − 10x + 8 = 0.",
         "options": [
-          "-15.38%",
-          "-18.18%",
-          "-23.08%",
-          "-21.42%"
+          "4/5",
+          "5/4",
+          "3/4",
+          "5/3"
         ],
-        "correctIndex": 0,
-        "solution": "Change = (220 − 260) / 260 × 100 = −40 / 260 × 100 = −15.38%."
+        "correctIndex": 1,
+        "solution": "Sum of roots (α + β) = 10/3, product of roots (αβ) = 8/3. Therefore 1/α + 1/β = (α + β)/(αβ) = (10/3)/(8/3) = 5/4."
       },
       {
         "id": "num-20",
@@ -288,354 +288,507 @@
     ],
     "verbal": [
       {
-        "id": "ver-1",
-        "topic": "Reading Comprehension",
+        "id": "ver-sc-1",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "easy",
-        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nAccording to the passage, what is the main advantage of continuous integration?",
+        "question": "Despite several unexpected setbacks during the migration, the engineering team managed to deploy the new portal _______ schedule.",
         "options": [
-          "It removes all intermittent failures automatically",
-          "It catches regressions within minutes of a code commit",
-          "It eliminates the need for production code reviews",
-          "It replaces end-to-end testing completely"
+          "ahead of",
+          "over to",
+          "beside with",
+          "along for"
         ],
-        "correctIndex": 1,
-        "solution": "The passage states that continuous integration catches regressions within minutes rather than weeks."
+        "correctIndex": 0,
+        "solution": "The correct idiomatic phrase is \"ahead of schedule\", meaning earlier than planned."
       },
       {
-        "id": "ver-2",
-        "topic": "Reading Comprehension",
-        "difficulty": "medium",
-        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhat happens when a test suite becomes flaky over time?",
+        "id": "ver-sc-2",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "Neither the regional manager nor the senior analysts _______ notified about the revised compliance deadline.",
         "options": [
-          "Unit tests stop executing on commits",
-          "Developers start ignoring alerts and lose trust in the pipeline",
-          "Ship cycles slow down immediately to zero",
-          "Teams rewrite the entire application from scratch"
+          "was",
+          "were",
+          "has been",
+          "is being"
         ],
         "correctIndex": 1,
-        "solution": "It explicitly states developers begin ignoring red alerts, eroding confidence in the entire pipeline."
+        "solution": "With \"neither...nor\", the verb agrees with the nearer subject (\"analysts\", plural), so \"were\" is correct."
       },
       {
-        "id": "ver-3",
-        "topic": "Reading Comprehension",
-        "difficulty": "medium",
-        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhat does the word 'brittle' most nearly mean in the context of the passage?",
+        "id": "ver-sc-3",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "The committee decided to _______ the proposal until the finance team could verify the quarterly cost estimates.",
         "options": [
-          "Fast and reliable",
-          "Expensive to license",
-          "Fragile and easily broken",
-          "Strictly documented"
+          "defer",
+          "enforce",
+          "accelerate",
+          "conclude"
+        ],
+        "correctIndex": 0,
+        "solution": "\"Defer\" means to postpone until a later time, fitting the wait for verification."
+      },
+      {
+        "id": "ver-sc-4",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "Scarcely had the keynote speaker begun her presentation _______ the auditorium lights flickered out.",
+        "options": [
+          "than",
+          "then",
+          "when",
+          "while"
         ],
         "correctIndex": 2,
-        "solution": "'Brittle checks' refers to fragile tests that break easily on minor changes."
+        "solution": "The correlative conjunction paired with \"scarcely\" or \"hardly\" is \"when\" (not \"than\")."
       },
       {
-        "id": "ver-4",
-        "topic": "Reading Comprehension",
+        "id": "ver-sc-5",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "easy",
-        "question": "Read the passage carefully and answer the question:\n\nSoftware teams increasingly adopt automated testing pipelines to ship updates faster without breaking existing features. Continuous integration runs unit and integration checks on every code commit, catching regressions within minutes rather than weeks. However, automation is not a substitute for thoughtful design. Poorly maintained test suites often suffer from flakiness, where tests fail intermittently without any actual bug in the application. Over time, developers begin ignoring red alerts, eroding confidence in the entire pipeline. Effective teams therefore treat test code with the same discipline as production code, pruning brittle checks and reserving end-to-end tests for the most critical user journeys.\n\nWhich of the following best describes the author's tone?",
+        "question": "Please ensure that all confidential client records are stored _______ the company data-retention policy.",
         "options": [
-          "Balanced and practical",
-          "Alarmist",
-          "Nostalgic",
-          "Sarcastic"
+          "in accordance with",
+          "in contrast to",
+          "on account of",
+          "in spite of"
         ],
         "correctIndex": 0,
-        "solution": "The passage weighs the benefit of automated testing against flakiness and recommends a disciplined approach."
+        "solution": "\"In accordance with\" means in compliance with a rule or policy."
       },
       {
-        "id": "ver-5",
-        "topic": "Error Spotting",
-        "difficulty": "easy",
-        "question": "Identify the part with a grammatical error:\n(A) Neither the manager / (B) nor his assistants / (C) was informed / (D) about the deadline shift.",
-        "options": [
-          "No error",
-          "Part A",
-          "Part C",
-          "Part B"
-        ],
-        "correctIndex": 2,
-        "solution": "With 'neither...nor', the verb agrees with the nearer subject ('assistants', plural). It should be 'were informed'."
-      },
-      {
-        "id": "ver-6",
-        "topic": "Error Spotting",
-        "difficulty": "easy",
-        "question": "Identify the part with a grammatical error:\n(A) The number of / (B) applicants for the Prime track / (C) have risen sharply / (D) this year.",
-        "options": [
-          "Part C",
-          "No error",
-          "Part A",
-          "Part B"
-        ],
-        "correctIndex": 0,
-        "solution": "'The number of' always takes a singular verb: 'has risen sharply'."
-      },
-      {
-        "id": "ver-7",
-        "topic": "Error Spotting",
+        "id": "ver-sc-6",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "medium",
-        "question": "Identify the part with a grammatical error:\n(A) Hardly had the server restarted / (B) than a sudden spike / (C) in traffic brought it / (D) down again.",
+        "question": "Her argument was so _______ that even the most sceptical board members eventually voted in favour of the redesign.",
         "options": [
-          "Part B",
-          "No error",
-          "Part C",
-          "Part A"
-        ],
-        "correctIndex": 0,
-        "solution": "'Hardly/Scarcely' pairs with 'when' (not 'than'). It should be 'when a sudden spike'."
-      },
-      {
-        "id": "ver-8",
-        "topic": "Error Spotting",
-        "difficulty": "easy",
-        "question": "Identify the part with a grammatical error:\n(A) The furniture / (B) in the new conference room / (C) were delivered / (D) yesterday morning.",
-        "options": [
-          "No error",
-          "Part A",
-          "Part B",
-          "Part C"
-        ],
-        "correctIndex": 3,
-        "solution": "'Furniture' is uncountable and takes a singular verb: 'was delivered'."
-      },
-      {
-        "id": "ver-9",
-        "topic": "Error Spotting",
-        "difficulty": "medium",
-        "question": "Identify the part with a grammatical error:\n(A) She is senior / (B) than her colleague / (C) by three years / (D) in the analytics team.",
-        "options": [
-          "No error",
-          "Part C",
-          "Part A",
-          "Part B"
-        ],
-        "correctIndex": 3,
-        "solution": "Latin comparatives like senior, junior, prior, superior take 'to', not 'than': 'senior to her colleague'."
-      },
-      {
-        "id": "ver-10",
-        "topic": "Error Spotting",
-        "difficulty": "medium",
-        "question": "Identify the part with a grammatical error:\n(A) Despite of / (B) the heavy rain, / (C) the campus drive started / (D) on schedule.",
-        "options": [
-          "Part B",
-          "No error",
-          "Part C",
-          "Part A"
-        ],
-        "correctIndex": 3,
-        "solution": "'Despite' is never followed by 'of'. Use 'Despite the heavy rain' or 'In spite of the heavy rain'."
-      },
-      {
-        "id": "ver-11",
-        "topic": "Fill in the Blanks",
-        "difficulty": "easy",
-        "question": "We are looking forward to ______ your team at the hackathon next week.",
-        "options": [
-          "meeting",
-          "meet",
-          "have met",
-          "met"
-        ],
-        "correctIndex": 0,
-        "solution": "The phrase 'look forward to' takes a gerund (-ing form): 'meeting'."
-      },
-      {
-        "id": "ver-12",
-        "topic": "Fill in the Blanks",
-        "difficulty": "medium",
-        "question": "The architect insisted ______ the database schema before writing any API routes.",
-        "options": [
-          "for finalise",
-          "on finalising",
-          "to finalise",
-          "in finalising"
+          "ambiguous",
+          "persuasive",
+          "redundant",
+          "volatile"
         ],
         "correctIndex": 1,
-        "solution": "Correct collocation is 'insist on + gerund': 'on finalising'."
+        "solution": "\"Persuasive\" explains why sceptical listeners were convinced to support the plan."
       },
       {
-        "id": "ver-13",
-        "topic": "Fill in the Blanks",
-        "difficulty": "medium",
-        "question": "If she ______ the edge cases earlier, the patch would not have failed in production.",
+        "id": "ver-sc-7",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "If the supplier _______ the components by Friday, the assembly line will avoid a costly delay next week.",
         "options": [
-          "would check",
-          "had checked",
-          "checked",
-          "checks"
+          "delivered",
+          "delivers",
+          "had delivered",
+          "would deliver"
         ],
         "correctIndex": 1,
-        "solution": "Third conditional structure: 'If + past perfect (had checked), would have + V3'."
+        "solution": "First conditional structure uses simple present (\"delivers\") in the if-clause with \"will + verb\" in the main clause."
       },
       {
-        "id": "ver-14",
-        "topic": "Fill in the Blanks",
-        "difficulty": "easy",
-        "question": "The new browser extension is fully ______ with both Chrome and Edge.",
-        "options": [
-          "comparable",
-          "compulsory",
-          "competent",
-          "compatible"
-        ],
-        "correctIndex": 3,
-        "solution": "'Compatible with' means able to work together smoothly."
-      },
-      {
-        "id": "ver-15",
-        "topic": "Fill in the Blanks",
+        "id": "ver-sc-8",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "medium",
-        "question": "The witness refused to ______ to the rumour during the press briefing.",
+        "question": "The new onboarding guide is remarkably _______; it condenses forty pages of dense policy into three clear checklists.",
         "options": [
-          "elude",
-          "illude",
-          "delude",
-          "allude"
-        ],
-        "correctIndex": 3,
-        "solution": "'Allude to' means refer indirectly. 'Elude' = escape; 'delude' = deceive."
-      },
-      {
-        "id": "ver-16",
-        "topic": "Sentence Improvement",
-        "difficulty": "easy",
-        "question": "Choose the best replacement for the underlined part:\n'I am knowing him since our first semester.'",
-        "options": [
-          "was knowing",
-          "No improvement",
-          "knew",
-          "have known"
-        ],
-        "correctIndex": 3,
-        "solution": "'Know' is a stative verb not used in continuous tense. With 'since', use present perfect: 'have known'."
-      },
-      {
-        "id": "ver-17",
-        "topic": "Sentence Improvement",
-        "difficulty": "medium",
-        "question": "Choose the best replacement for the underlined part:\n'We discussed about the deployment plan for an hour.'",
-        "options": [
-          "No improvement",
-          "discussed the deployment plan",
-          "discussed on the deployment plan",
-          "discussed over the deployment plan"
+          "verbose",
+          "concise",
+          "obscure",
+          "tedious"
         ],
         "correctIndex": 1,
-        "solution": "'Discuss' is transitive and takes no preposition."
+        "solution": "\"Concise\" means giving much information clearly in a few words."
       },
       {
-        "id": "ver-18",
-        "topic": "Sentence Improvement",
+        "id": "ver-sc-9",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "easy",
-        "question": "Choose the best replacement for the underlined part:\n'Please return back the signed offer letter by Friday.'",
+        "question": "By the time the support desk opened at nine, over fifty customers _______ tickets about the login outage.",
         "options": [
-          "return the signed offer letter",
-          "give return the signed offer letter",
-          "No improvement",
-          "return again the signed offer letter"
+          "submit",
+          "have submitted",
+          "had submitted",
+          "will submit"
+        ],
+        "correctIndex": 2,
+        "solution": "An action completed before another past action (\"opened\") takes the past perfect tense (\"had submitted\")."
+      },
+      {
+        "id": "ver-sc-10",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "The auditor praised the branch for its _______ adherence to safety protocols throughout the peak season.",
+        "options": [
+          "erratic",
+          "reluctant",
+          "rigorous",
+          "casual"
+        ],
+        "correctIndex": 2,
+        "solution": "\"Rigorous\" means thorough and strict, matching the auditor's praise."
+      },
+      {
+        "id": "ver-sc-11",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "The intern insisted _______ testing the script on a staging server before touching production data.",
+        "options": [
+          "on",
+          "at",
+          "for",
+          "to"
         ],
         "correctIndex": 0,
-        "solution": "'Return back' is redundant because 'return' already means give back."
+        "solution": "The verb \"insist\" is followed by the preposition \"on\" before a gerund (\"testing\")."
       },
       {
-        "id": "ver-19",
-        "topic": "Synonyms",
+        "id": "ver-sc-12",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
         "difficulty": "medium",
-        "question": "Choose the word closest in meaning to PRAGMATIC.",
+        "question": "_______ the heavy monsoon disrupted road transport, regional warehouses maintained steady delivery schedules using rail freight.",
         "options": [
-          "Practical",
-          "Theoretical",
-          "Idealistic",
-          "Emotional"
-        ],
-        "correctIndex": 0,
-        "solution": "'Pragmatic' means dealing with problems sensibly and realistically — practical."
-      },
-      {
-        "id": "ver-20",
-        "topic": "Synonyms",
-        "difficulty": "medium",
-        "question": "Choose the word closest in meaning to TENACIOUS.",
-        "options": [
-          "Hesitant",
-          "Careless",
-          "Persistent",
-          "Fragile"
-        ],
-        "correctIndex": 2,
-        "solution": "'Tenacious' means holding firmly to a purpose — persistent."
-      },
-      {
-        "id": "ver-21",
-        "topic": "Antonyms",
-        "difficulty": "easy",
-        "question": "Choose the word opposite in meaning to AMBIGUOUS.",
-        "options": [
-          "Obscure",
-          "Uncertain",
-          "Precise",
-          "Vague"
-        ],
-        "correctIndex": 2,
-        "solution": "'Ambiguous' means unclear or open to multiple interpretations; its opposite is 'precise'."
-      },
-      {
-        "id": "ver-22",
-        "topic": "Antonyms",
-        "difficulty": "medium",
-        "question": "Choose the word opposite in meaning to FRUGAL.",
-        "options": [
-          "Thrifty",
-          "Cautious",
-          "Economical",
-          "Extravagant"
-        ],
-        "correctIndex": 3,
-        "solution": "'Frugal' means sparing with money; its opposite is 'extravagant'."
-      },
-      {
-        "id": "ver-23",
-        "topic": "Idioms",
-        "difficulty": "easy",
-        "question": "What does the idiom 'to burn the midnight oil' mean?",
-        "options": [
-          "To waste money needlessly",
-          "To fix a mechanical fault",
-          "To start a heated argument",
-          "To work or study late into the night"
-        ],
-        "correctIndex": 3,
-        "solution": "It means working or studying late into the night."
-      },
-      {
-        "id": "ver-24",
-        "topic": "Para Jumbles",
-        "difficulty": "medium",
-        "question": "Arrange the sentences to form a coherent paragraph:\nP: As a result, downtime dropped by nearly 40%.\nQ: Legacy servers required manual patching every weekend.\nR: These updates often introduced unexpected outages.\nS: Last year, the engineering team migrated to managed cloud containers.",
-        "options": [
-          "RQSP",
-          "SQPR",
-          "QRSP",
-          "QSRP"
-        ],
-        "correctIndex": 2,
-        "solution": "Q introduces the legacy issue, R describes the outages caused by 'These updates', S states the migration fix, and P gives the result ('As a result'). Order: QRSP."
-      },
-      {
-        "id": "ver-25",
-        "topic": "Para Jumbles",
-        "difficulty": "medium",
-        "question": "Arrange the sentences to form a coherent paragraph:\nP: However, reading long-form books builds deep concentration.\nQ: Short-form videos make quick learning effortless.\nR: Students should therefore schedule both into their daily routine.\nS: Without that depth, tackling complex technical problems becomes harder.",
-        "options": [
-          "SQPR",
-          "QPSR",
-          "QPRS",
-          "PQRS"
+          "Therefore",
+          "Although",
+          "Moreover",
+          "Because"
         ],
         "correctIndex": 1,
-        "solution": "Q opens with short-form videos, P contrasts ('However'), S explains 'that depth', and R concludes ('therefore'). Order: QPSR."
+        "solution": "\"Although\" introduces the contrast between the disruption and steady deliveries."
+      },
+      {
+        "id": "ver-sc-13",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "Replacing legacy batch jobs with event-driven pipelines helped _______ latency from several minutes to under two seconds.",
+        "options": [
+          "mitigate",
+          "exacerbate",
+          "duplicate",
+          "prolong"
+        ],
+        "correctIndex": 0,
+        "solution": "\"Mitigate\" means to reduce the severity or impact of something (here, latency)."
+      },
+      {
+        "id": "ver-sc-14",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "Each of the shortlisted candidates _______ asked to bring two printed copies of their portfolio to the interview.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "have been"
+        ],
+        "correctIndex": 2,
+        "solution": "\"Each\" is singular and takes a singular verb (\"was\")."
+      },
+      {
+        "id": "ver-sc-15",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "The product launch failed to gain traction because the marketing campaign was _______ aligned with what small businesses actually needed.",
+        "options": [
+          "poorly",
+          "closely",
+          "seamlessly",
+          "firmly"
+        ],
+        "correctIndex": 0,
+        "solution": "\"Poorly aligned\" explains why the launch failed to gain traction."
+      },
+      {
+        "id": "ver-sc-16",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "Had I known about the traffic diversion near the flyover, I _______ an earlier train to the venue.",
+        "options": [
+          "will take",
+          "would take",
+          "would have taken",
+          "had taken"
+        ],
+        "correctIndex": 2,
+        "solution": "Inverted third conditional (\"Had I known\") pairs with \"would have + past participle\"."
+      },
+      {
+        "id": "ver-sc-17",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "Customers can _______ duplicate charges by contacting billing support within thirty days of the statement date.",
+        "options": [
+          "dispute",
+          "endorse",
+          "conceal",
+          "accumulate"
+        ],
+        "correctIndex": 0,
+        "solution": "You \"dispute\" an incorrect or duplicate charge with billing support."
+      },
+      {
+        "id": "ver-sc-18",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "easy",
+        "question": "The mentor advised the freshers to look _______ the immediate bug and identify the underlying design flaw.",
+        "options": [
+          "beyond",
+          "between",
+          "against",
+          "within"
+        ],
+        "correctIndex": 0,
+        "solution": "\"Look beyond\" means to see past the immediate issue to the bigger picture."
+      },
+      {
+        "id": "ver-sc-19",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "The newly installed solar microgrid proved _______ during the storm, keeping essential clinic equipment running continuously.",
+        "options": [
+          "fragile",
+          "resilient",
+          "obsolete",
+          "negligent"
+        ],
+        "correctIndex": 1,
+        "solution": "\"Resilient\" means able to withstand or recover quickly from difficult conditions."
+      },
+      {
+        "id": "ver-sc-20",
+        "type": "sentence_completion",
+        "durationSec": 25,
+        "topic": "Sentence Completion",
+        "difficulty": "medium",
+        "question": "No sooner had the patch been rolled back _______ error rates returned to their normal baseline.",
+        "options": [
+          "when",
+          "while",
+          "than",
+          "until"
+        ],
+        "correctIndex": 2,
+        "solution": "The correlative pair for \"No sooner\" is always \"than\"."
+      },
+      {
+        "id": "ver-inst-1",
+        "type": "instruction",
+        "durationSec": 25,
+        "topic": "Instruction",
+        "difficulty": "easy",
+        "title": "Passage Recall — Instructions (4 + 4 Items)",
+        "body": "In this section, you will answer 8 recall items based on 2 short passages (4 items per passage).",
+        "bullets": [
+          "Each item gives you 120 seconds total: 30 seconds to read the passage, then 90 seconds to write your answer.",
+          "After 30 seconds, the passage will automatically disappear and cannot be viewed again.",
+          "Write clear, concise sentences capturing the key facts from memory. No backtracking is allowed."
+        ]
+      },
+      {
+        "id": "ver-pr-1",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 1 (1/4)",
+        "passage": "Many mid-sized engineering firms have shifted to a hybrid work model since 2023. Internal surveys across fourteen companies indicate that developers report higher focus on deep-coding days spent at home, while cross-team brainstorming sessions are rated most effective in the office. However, uncoordinated attendance creates friction: when teammates arrive on different days, meetings still happen over video calls from office desks. To solve this, leading teams now designate two fixed anchor days each week for in-person collaboration, while leaving the remaining three days flexible. Early results show a 22 percent drop in voluntary attrition and more predictable commute traffic around technology parks.",
+        "prompt": "According to the passage, what activities do developers find most effective at home versus in the office?",
+        "keyPoints": [
+          "Higher focus on deep-coding days at home",
+          "Cross-team brainstorming most effective in the office"
+        ],
+        "referenceAnswer": "Developers report higher focus on deep-coding days when working from home, while cross-team brainstorming sessions are rated most effective in the office."
+      },
+      {
+        "id": "ver-pr-2",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 1 (2/4)",
+        "passage": "Many mid-sized engineering firms have shifted to a hybrid work model since 2023. Internal surveys across fourteen companies indicate that developers report higher focus on deep-coding days spent at home, while cross-team brainstorming sessions are rated most effective in the office. However, uncoordinated attendance creates friction: when teammates arrive on different days, meetings still happen over video calls from office desks. To solve this, leading teams now designate two fixed anchor days each week for in-person collaboration, while leaving the remaining three days flexible. Early results show a 22 percent drop in voluntary attrition and more predictable commute traffic around technology parks.",
+        "prompt": "What problem arises from uncoordinated attendance in a hybrid work model?",
+        "keyPoints": [
+          "Teammates arrive on different days",
+          "Meetings still happen over video calls from office desks"
+        ],
+        "referenceAnswer": "Uncoordinated attendance causes teammates to come into the office on different days, forcing meetings to remain on video calls even from office desks."
+      },
+      {
+        "id": "ver-pr-3",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 1 (3/4)",
+        "passage": "Many mid-sized engineering firms have shifted to a hybrid work model since 2023. Internal surveys across fourteen companies indicate that developers report higher focus on deep-coding days spent at home, while cross-team brainstorming sessions are rated most effective in the office. However, uncoordinated attendance creates friction: when teammates arrive on different days, meetings still happen over video calls from office desks. To solve this, leading teams now designate two fixed anchor days each week for in-person collaboration, while leaving the remaining three days flexible. Early results show a 22 percent drop in voluntary attrition and more predictable commute traffic around technology parks.",
+        "prompt": "What weekly schedule do leading teams use to fix hybrid coordination friction?",
+        "keyPoints": [
+          "Two fixed anchor days for in-person collaboration",
+          "Three remaining days left flexible"
+        ],
+        "referenceAnswer": "Leading teams designate two fixed anchor days each week for in-person collaboration and keep the remaining three days flexible."
+      },
+      {
+        "id": "ver-pr-4",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 1 (4/4)",
+        "passage": "Many mid-sized engineering firms have shifted to a hybrid work model since 2023. Internal surveys across fourteen companies indicate that developers report higher focus on deep-coding days spent at home, while cross-team brainstorming sessions are rated most effective in the office. However, uncoordinated attendance creates friction: when teammates arrive on different days, meetings still happen over video calls from office desks. To solve this, leading teams now designate two fixed anchor days each week for in-person collaboration, while leaving the remaining three days flexible. Early results show a 22 percent drop in voluntary attrition and more predictable commute traffic around technology parks.",
+        "prompt": "What two measurable outcomes were observed after adopting anchor days?",
+        "keyPoints": [
+          "22 percent drop in voluntary attrition",
+          "More predictable commute traffic around technology parks"
+        ],
+        "referenceAnswer": "Early results show a 22 percent reduction in voluntary attrition and more predictable commute traffic around technology parks."
+      },
+      {
+        "id": "ver-pr-5",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 2 (1/4)",
+        "passage": "Modern cloud providers are investing heavily in liquid cooling and renewable power to curb the electricity footprint of large data centres. Traditional air-cooled server halls spend nearly a third of their total power solely on fans and chillers. By circulating dielectric fluid directly across processor racks, operators recover waste heat and reuse it to warm nearby municipal buildings during winter months. At the same time, automated workload schedulers shift non-urgent batch jobs—such as nightly backups and analytics indexing—to regions experiencing surplus solar or wind generation. Analysts estimate these combined practices can cut carbon intensity by up to 40 percent without reducing application availability.",
+        "prompt": "How much electricity do traditional air-cooled data centres spend solely on cooling equipment?",
+        "keyPoints": [
+          "Nearly a third of total power",
+          "Used on fans and chillers"
+        ],
+        "referenceAnswer": "Traditional air-cooled server halls spend nearly a third of their total electricity purely on fans and chillers."
+      },
+      {
+        "id": "ver-pr-6",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 2 (2/4)",
+        "passage": "Modern cloud providers are investing heavily in liquid cooling and renewable power to curb the electricity footprint of large data centres. Traditional air-cooled server halls spend nearly a third of their total power solely on fans and chillers. By circulating dielectric fluid directly across processor racks, operators recover waste heat and reuse it to warm nearby municipal buildings during winter months. At the same time, automated workload schedulers shift non-urgent batch jobs—such as nightly backups and analytics indexing—to regions experiencing surplus solar or wind generation. Analysts estimate these combined practices can cut carbon intensity by up to 40 percent without reducing application availability.",
+        "prompt": "How do operators reuse waste heat captured by liquid cooling systems?",
+        "keyPoints": [
+          "Dielectric fluid circulates across processor racks",
+          "Waste heat warms nearby municipal buildings in winter"
+        ],
+        "referenceAnswer": "By circulating dielectric fluid directly across processor racks, operators recover waste heat and use it to warm nearby municipal buildings during winter."
+      },
+      {
+        "id": "ver-pr-7",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 2 (3/4)",
+        "passage": "Modern cloud providers are investing heavily in liquid cooling and renewable power to curb the electricity footprint of large data centres. Traditional air-cooled server halls spend nearly a third of their total power solely on fans and chillers. By circulating dielectric fluid directly across processor racks, operators recover waste heat and reuse it to warm nearby municipal buildings during winter months. At the same time, automated workload schedulers shift non-urgent batch jobs—such as nightly backups and analytics indexing—to regions experiencing surplus solar or wind generation. Analysts estimate these combined practices can cut carbon intensity by up to 40 percent without reducing application availability.",
+        "prompt": "Give examples of non-urgent batch jobs mentioned in the passage and explain how schedulers handle them.",
+        "keyPoints": [
+          "Nightly backups and analytics indexing",
+          "Shifted to regions with surplus solar or wind generation"
+        ],
+        "referenceAnswer": "Automated schedulers shift non-urgent batch jobs such as nightly backups and analytics indexing to regions with surplus solar or wind power."
+      },
+      {
+        "id": "ver-pr-8",
+        "type": "passage_recall",
+        "durationSec": 120,
+        "readDurationSec": 30,
+        "writeDurationSec": 90,
+        "topic": "Passage Recall",
+        "difficulty": "medium",
+        "groupLabel": "Passage 2 (4/4)",
+        "passage": "Modern cloud providers are investing heavily in liquid cooling and renewable power to curb the electricity footprint of large data centres. Traditional air-cooled server halls spend nearly a third of their total power solely on fans and chillers. By circulating dielectric fluid directly across processor racks, operators recover waste heat and reuse it to warm nearby municipal buildings during winter months. At the same time, automated workload schedulers shift non-urgent batch jobs—such as nightly backups and analytics indexing—to regions experiencing surplus solar or wind generation. Analysts estimate these combined practices can cut carbon intensity by up to 40 percent without reducing application availability.",
+        "prompt": "What reduction in carbon intensity do analysts estimate from these practices?",
+        "keyPoints": [
+          "Up to 40 percent reduction",
+          "Without reducing application availability"
+        ],
+        "referenceAnswer": "Analysts estimate these combined practices can reduce carbon intensity by up to 40 percent without lowering application availability."
+      },
+      {
+        "id": "ver-inst-2",
+        "type": "instruction",
+        "durationSec": 15,
+        "topic": "Instruction",
+        "difficulty": "easy",
+        "title": "Email Writing — Instructions",
+        "body": "You have 9 minutes (540 seconds) to compose a clear, polite, professional email based on the given scenario.",
+        "bullets": [
+          "Include a concise Subject line, proper greeting, body paragraphs, and sign-off.",
+          "Weave all required phrases naturally into your email.",
+          "Aim for 100–150 words with correct grammar and formal tone."
+        ]
+      },
+      {
+        "id": "ver-email-1",
+        "type": "email_writing",
+        "durationSec": 540,
+        "topic": "Email Writing",
+        "difficulty": "medium",
+        "minWords": 100,
+        "maxWords": 150,
+        "scenario": "You are a junior software engineer working on the Q2 Client Analytics Dashboard migration. During final integration testing, an unexpected upstream database schema change broke two revenue summary widgets. Write a formal email to your project manager, Ms. Nair, explaining the issue and requesting a 3-day extension to complete verification.",
+        "prompt": "Request a 3-day deadline extension while reassuring your manager that the migration remains on track.",
+        "requiredPhrases": [
+          "schema change",
+          "integration testing",
+          "3-day extension",
+          "regression checks",
+          "by Friday"
+        ],
+        "referenceSolution": "Subject: Request for 3-Day Extension – Q2 Client Analytics Dashboard Migration\n\nDear Ms. Nair,\n\nI am writing to share a brief status update regarding the Q2 Client Analytics Dashboard migration. During final integration testing yesterday, an unexpected upstream schema change affected two revenue summary widgets, causing discrepancies in the displayed totals.\n\nOur team has already identified the updated field mappings and started implementing the fix. To avoid any risk of inaccurate reporting after go-live, we need to complete full regression checks across all client dashboards. Therefore, I kindly request a 3-day extension so we can deliver the verified build by Friday.\n\nPlease let me know if this revised timeline works for you or if you would like a quick status walkthrough today.\n\nBest regards,\nRohan Mehta\nSoftware Engineer"
       }
     ],
     "reasoning": [
@@ -711,17 +864,17 @@
       },
       {
         "id": "rea-6",
-        "topic": "Coding-Decoding",
+        "topic": "Coding-Decoding (Chinese Coding)",
         "difficulty": "easy",
-        "question": "If CLOUD = 55 in a code where A = 1, B = 2, ..., Z = 26, what is the code for SMART?",
+        "question": "In a certain code language:\n• \"sky is blue\" is written as \"pa ki lo\"\n• \"blue water clear\" is written as \"lo re ma\"\n• \"clear sky bright\" is written as \"ma pa tu\"\nWhat is the code for \"water\"?",
         "options": [
-          "71",
-          "73",
-          "70",
-          "68"
+          "lo",
+          "ma",
+          "re",
+          "pa"
         ],
-        "correctIndex": 0,
-        "solution": "S(19) + M(13) + A(1) + R(18) + T(20) = 71."
+        "correctIndex": 2,
+        "solution": "\"blue\" is common to statements 1 and 2 → lo. \"clear\" is common to statements 2 and 3 → ma. Remaining word \"water\" in statement 2 corresponds to \"re\"."
       },
       {
         "id": "rea-7",
@@ -823,31 +976,31 @@
       },
       {
         "id": "rea-14",
-        "topic": "Visual Reasoning",
+        "topic": "Puzzles (Height Comparison)",
         "difficulty": "easy",
-        "question": "How many squares of all sizes are there in a standard 4 × 4 grid?",
+        "question": "Five friends P, Q, R, S and T have different heights. P is taller than Q but shorter than R. S is taller than T, and Q is taller than S. Who is the second shortest among them?",
         "options": [
-          "30",
-          "16",
-          "32",
-          "24"
+          "Q",
+          "P",
+          "S",
+          "T"
         ],
-        "correctIndex": 0,
-        "solution": "Total squares = 1^2 + 2^2 + 3^2 + 4^2 = 1 + 4 + 9 + 16 = 30."
+        "correctIndex": 2,
+        "solution": "Ordering from tallest to shortest: R > P > Q > S > T. Hence S is the second shortest."
       },
       {
         "id": "rea-15",
-        "topic": "Visual Reasoning",
+        "topic": "Non-Verbal Reasoning (Paper Folding)",
         "difficulty": "easy",
-        "question": "A triangle has 3 straight lines drawn from the top vertex to distinct points on the base. How many triangles are formed in total?",
+        "question": "A square piece of paper is folded in half vertically from right to left, and then folded in half horizontally from bottom to top. A single circular hole is punched near the center of the folded square. When completely unfolded, how many circular holes will appear?",
         "options": [
-          "10",
-          "12",
-          "6",
+          "2",
+          "3",
+          "4",
           "8"
         ],
-        "correctIndex": 0,
-        "solution": "There are 5 rays from the apex (2 outer sides + 3 inner lines). Triangles = C(5, 2) = 10."
+        "correctIndex": 2,
+        "solution": "Two successive half-folds produce 2² = 4 overlapping layers. One punch through all layers leaves 4 circular holes when unfolded."
       },
       {
         "id": "rea-16",
@@ -879,61 +1032,61 @@
       },
       {
         "id": "rea-18",
-        "topic": "Linear Seating",
+        "topic": "Floor Arrangement",
         "difficulty": "medium",
-        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nWho sits third from the left end?",
+        "question": "Directions: Six friends A, B, C, D, E and F live on six different floors of a building numbered 1 (bottom) to 6 (top), not necessarily in that order.\n• D lives on floor 6.\n• Only two people live between D and B.\n• E lives immediately below B.\n• C lives on an even-numbered floor.\n• A lives above F.\n\nWhich floor does A live on?",
         "options": [
-          "F",
-          "D",
-          "B",
-          "E"
+          "Floor 1",
+          "Floor 4",
+          "Floor 5",
+          "Floor 2"
         ],
-        "correctIndex": 1,
-        "solution": "Unique order (left → right): A – B – D – E – F – C. Position 3 is D."
+        "correctIndex": 2,
+        "solution": "Floor order (top to bottom): 6-D, 5-A, 4-C, 3-B, 2-E, 1-F. Thus A lives on floor 5."
       },
       {
         "id": "rea-19",
-        "topic": "Linear Seating",
+        "topic": "Floor Arrangement",
         "difficulty": "medium",
-        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nWho are the immediate neighbours of E?",
+        "question": "Directions: Six friends A, B, C, D, E and F live on six different floors of a building numbered 1 (bottom) to 6 (top), not necessarily in that order.\n• D lives on floor 6.\n• Only two people live between D and B.\n• E lives immediately below B.\n• C lives on an even-numbered floor.\n• A lives above F.\n\nWho lives on the ground floor (floor 1)?",
         "options": [
-          "F and C",
-          "D and F",
-          "B and F",
-          "A and F"
+          "E",
+          "F",
+          "B",
+          "C"
         ],
         "correctIndex": 1,
-        "solution": "Unique order (left → right): A – B – D – E – F – C. E is at position 4, between D and F."
+        "solution": "Floor order (top to bottom): 6-D, 5-A, 4-C, 3-B, 2-E, 1-F. Thus F lives on floor 1."
       },
       {
         "id": "rea-20",
-        "topic": "Linear Seating",
+        "topic": "Floor Arrangement",
         "difficulty": "medium",
-        "question": "Directions: Six friends A, B, C, D, E and F sit in a straight row facing North.\n• A sits at the extreme left end, and exactly 4 people sit between A and C.\n• F does not sit at either end, and E sits immediately to the left of F.\n• B sits immediately to the left of D, and D is not next to C.\n• B sits somewhere to the left of E.\n\nHow many people sit between B and F?",
+        "question": "Directions: Six friends A, B, C, D, E and F live on six different floors of a building numbered 1 (bottom) to 6 (top), not necessarily in that order.\n• D lives on floor 6.\n• Only two people live between D and B.\n• E lives immediately below B.\n• C lives on an even-numbered floor.\n• A lives above F.\n\nHow many people live between C and F?",
         "options": [
-          "3",
-          "2",
-          "0",
-          "1"
+          "One",
+          "Two",
+          "Three",
+          "None"
         ],
         "correctIndex": 1,
-        "solution": "Unique order (left → right): A – B – D – E – F – C. B is at 2 and F is at 5, so 2 people (D and E) sit between them."
+        "solution": "C is on floor 4 and F is on floor 1. The two people between them are B (floor 3) and E (floor 2)."
       }
     ],
     "advanced_qr": [
       {
         "id": "adv-1",
-        "topic": "Modular Arithmetic",
+        "topic": "Set Theory",
         "difficulty": "medium",
-        "question": "Find the remainder when 3^47 is divided by 7.",
+        "question": "In a group of 120 students, 72 speak English, 58 speak Hindi, and 18 speak neither language. How many students speak both English and Hindi?",
         "options": [
-          "3",
-          "2",
-          "6",
-          "5"
+          "24",
+          "26",
+          "28",
+          "30"
         ],
-        "correctIndex": 3,
-        "solution": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7). 47 = 6×7 + 5, so 3^47 ≡ 3^5 = 243 ≡ 5 (mod 7)."
+        "correctIndex": 2,
+        "solution": "|E ∪ H| = 120 − 18 = 102. Using inclusion-exclusion: |E ∩ H| = 72 + 58 − 102 = 28."
       },
       {
         "id": "adv-2",

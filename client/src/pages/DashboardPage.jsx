@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { useGet, mcq, role, roleClass, BANDS } from '../lib';
+import { useGet, mcq, role, roleClass, BANDS, TOTAL_MCQ, TOTAL_DURATION_MIN } from '../lib';
 
 export default function Dashboard() {
   const { data, error } = useGet('/mocks');
@@ -50,9 +50,11 @@ export default function Dashboard() {
                       )}
                     </div>
                     <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
-                      {!m.isSmokeTest && <span>80 MCQ + 2 Coding · 190 min</span>}
+                      {!m.isSmokeTest && (
+                        <span>{TOTAL_MCQ} MCQ + 8 Recall + 1 Email + 2 Coding · {TOTAL_DURATION_MIN} min</span>
+                      )}
                       <span className="tabular-nums">
-                        Attempts: {m.used}/{m.max} ({m.remaining} left)
+                        {m.max == null ? `Attempts: ${m.used} (Unlimited)` : `Attempts: ${m.used}/${m.max} (${m.remaining} left)`}
                       </span>
                     </div>
                   </div>
@@ -61,7 +63,7 @@ export default function Dashboard() {
                     <Link className="btn primary" to={`/exam/${active.attemptId}`}>
                       Resume Exam
                     </Link>
-                  ) : m.remaining > 0 ? (
+                  ) : m.max == null || m.remaining > 0 ? (
                     <Link className="btn primary" to={`/instructions/${m.id}`}>
                       Start Attempt {m.used + 1}
                     </Link>
@@ -97,7 +99,7 @@ export default function Dashboard() {
                               </td>
                               <td className="px-4 py-2.5 text-slate-700 tabular-nums">
                                 {a.scores
-                                  ? `MCQ ${mcq(a.scores)}/80 · Code ${a.scores.coding}/2`
+                                  ? `MCQ ${mcq(a.scores)}/${TOTAL_MCQ} · Code ${a.scores.coding}/2`
                                   : <span className="text-amber-700">In progress</span>}
                               </td>
                               <td className="px-4 py-2.5">

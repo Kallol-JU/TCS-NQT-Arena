@@ -31,7 +31,7 @@ app.get('/api/mocks', async (req, res) => {
     const all = list.filter(a => a.mockId === id && a.user);
     const used = all.filter(a => String(a.user._id) === req.userId).length;
     return {
-      id, title: m.title, isSmokeTest: !!m.isSmokeTest, used, remaining: Math.max(0, MAX_ATTEMPTS_PER_MOCK - used), max: MAX_ATTEMPTS_PER_MOCK,
+      id, title: m.title, isSmokeTest: !!m.isSmokeTest, used, remaining: MAX_ATTEMPTS_PER_MOCK == null ? null : Math.max(0, MAX_ATTEMPTS_PER_MOCK - used), max: MAX_ATTEMPTS_PER_MOCK,
       attempts: all.map(a => ({
         username: a.user.username, mine: String(a.user._id) === req.userId, attemptId: String(a.user._id) === req.userId ? a._id : undefined,
         attemptNumber: a.attemptNumber, status: a.status, startedAt: a.createdAt, completedAt: a.completedAt,

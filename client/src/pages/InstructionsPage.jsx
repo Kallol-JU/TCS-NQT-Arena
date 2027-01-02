@@ -1,13 +1,21 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { api, message, BANDS } from '../lib';
+import { api, message, BANDS, TOTAL_DURATION_MIN, TOTAL_MCQ } from '../lib';
 
 const ROWS = [
   ['Part A', 'Numerical Ability', '20 MCQs', '25 min', true],
-  ['Part A', 'Verbal Ability', '25 MCQs', '25 min', false],
+  ['Part A', 'Verbal Ability (New Format)', '20 SC + 8 Recall + 1 Email', '34 min', false],
   ['Part A', 'Reasoning Ability', '20 MCQs', '25 min', false],
   ['Part B', 'Advanced Quantitative & Reasoning', '15 MCQs', '25 min', true],
   ['Part B', 'Advanced Coding', '2 problems', '90 min', false],
+];
+
+const VERBAL_ROWS = [
+  ['Sentence Completion', '20', '25 sec / question (8m 20s)'],
+  ['Instruction', '1', '25 sec'],
+  ['Passage Recall (2 passages)', '4 + 4', '120 sec / item (30s read, text hidden, 90s write)'],
+  ['Instruction', '1', '15 sec'],
+  ['Email Writing', '1', '540 sec (9 min)'],
 ];
 
 export default function Instructions() {
@@ -38,7 +46,7 @@ export default function Instructions() {
         <div>
           <h1 className="text-xl font-semibold tracking-tight text-slate-900">Exam Instructions</h1>
           <p className="mt-1 text-sm text-slate-500">
-            Exact TCS NQT pattern · 80 MCQs + 2 Coding · 190 minutes total
+            Updated TCS NQT pattern · {TOTAL_MCQ} MCQs + 8 Passage Recall + 1 Email + 2 Coding · {TOTAL_DURATION_MIN} minutes total
           </p>
         </div>
 
@@ -48,7 +56,7 @@ export default function Instructions() {
               <tr>
                 <th className="px-4 py-2.5">Part</th>
                 <th className="px-4 py-2.5">Section</th>
-                <th className="px-4 py-2.5">Questions</th>
+                <th className="px-4 py-2.5">Items</th>
                 <th className="px-4 py-2.5">Time</th>
                 <th className="px-4 py-2.5">Calculator</th>
               </tr>
@@ -73,14 +81,40 @@ export default function Instructions() {
           </table>
         </div>
 
+        <div className="overflow-hidden rounded-lg border border-blue-200 bg-blue-50/40">
+          <div className="border-b border-blue-100 px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-blue-800">
+            New Verbal Ability Breakdown (34 min)
+          </div>
+          <table className="w-full text-left text-xs">
+            <thead className="bg-blue-50/60 font-medium text-blue-700">
+              <tr>
+                <th className="px-4 py-2">Sub-section</th>
+                <th className="px-4 py-2">No. of Items</th>
+                <th className="px-4 py-2">Duration per Item</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-blue-100/80 text-slate-700">
+              {VERBAL_ROWS.map(([sub, items, dur]) => (
+                <tr key={sub + dur}>
+                  <td className="px-4 py-2 font-medium text-slate-800">{sub}</td>
+                  <td className="px-4 py-2 tabular-nums">{items}</td>
+                  <td className="px-4 py-2">{dur}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
         <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
           <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-600">Rules before you start</h2>
           <ul className="mt-2 space-y-1.5 text-sm text-slate-700">
             <li>• <strong>No negative marking</strong> — attempt every question before time runs out.</li>
             <li>• <strong>Strict section locking</strong> — sections run in order and you cannot return once locked.</li>
+            <li>• <strong>Per-question timers in Verbal Ability</strong> — each item auto-advances at 00:00 with no backtracking.</li>
+            <li>• <strong>Passage Recall</strong> — you have 30 seconds to read the passage, then it disappears for the 90-second writing phase.</li>
             <li>• <strong>Server-side timer</strong> — the clock continues even if you close or refresh the tab.</li>
             <li>• <strong>Coding output</strong> — print only the exact expected output (no extra prompts).</li>
-            <li>• Starting uses <strong>1 of your 3 attempts</strong> for this mock.</li>
+            <li>• <strong>Unlimited attempts</strong> — every run is saved as a new numbered attempt.</li>
           </ul>
         </div>
 

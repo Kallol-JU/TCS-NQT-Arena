@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-import { useGet, role, roleClass, NAMES, BANDS } from '../lib';
+import { useGet, role, roleClass, NAMES, BANDS, TOTAL_MCQ } from '../lib';
 
 const better = (x, y) => y.scores.coding - x.scores.coding || y.mcq - x.mcq;
 const avg = v => (v.length ? +(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1) : '—');
@@ -36,7 +36,7 @@ export default function Leaderboard() {
 
   const rows = [
     ['Mocks completed', u => u.picks.length],
-    ['Average MCQ / 80', u => avg(u.picks.map(p => p.mcq))],
+    [`Average MCQ / ${TOTAL_MCQ}`, u => avg(u.picks.map(p => p.mcq))],
     ['Coding pass rate', u => (u.picks.length ? `${Math.round((u.picks.reduce((n, p) => n + p.scores.coding, 0) / u.picks.length) * 50)}%` : '—')],
     [
       'Best mock',
@@ -171,13 +171,13 @@ export default function Leaderboard() {
       </div>
 
       <div className="box space-y-3 p-5">
-        <h2 className="text-sm font-semibold text-slate-900">MCQ Score Trend (out of 80)</h2>
+        <h2 className="text-sm font-semibold text-slate-900">MCQ Score Trend (out of {TOTAL_MCQ})</h2>
         {chart.length > 0 ? (
           <ResponsiveContainer height={260}>
             <LineChart data={chart} margin={{ top: 8, right: 16, left: -12, bottom: 0 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
               <XAxis dataKey="id" tick={{ fontSize: 12, fill: '#64748b' }} stroke="#cbd5e1" />
-              <YAxis domain={[0, 80]} tick={{ fontSize: 12, fill: '#64748b' }} stroke="#cbd5e1" />
+              <YAxis domain={[0, TOTAL_MCQ]} tick={{ fontSize: 12, fill: '#64748b' }} stroke="#cbd5e1" />
               <Tooltip
                 contentStyle={{
                   borderRadius: '8px',
